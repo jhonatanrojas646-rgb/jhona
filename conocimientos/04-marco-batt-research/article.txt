@@ -1,0 +1,97 @@
+Before we make a single ad for a brand, we already know what their buyer wants to hear.
+Imagine opening your laptop on Monday to 10 ad ideas that came straight from your own customers.
+Now imagine knowing which of your competitors' ads are actually making them money, and which ones they left running just to fool you.
+This is the research process we run for every brand we work with, step by step.
+You can start it today with your reviews, a simple survey and an ad spy tool.
+How the whole thing works
+Three sources go in, one page comes out.
+Your customers: reviews, surveys and comments. They tell you why people buy and what almost stopped them.
+Your competitors: the ads they're putting real money behind.
+Your own account: the ads that won, and the ones that lost.
+All of it ends up on one persona card per buyer type. Every ad we make starts from a line on that card.
+ 
+Step 1: Mine your reviews (1 afternoon)
+Export every review you have, from Shopify, Trustpilot, Amazon or wherever they live. The more the better.
+For some brands we go through more than 10,000.
+Then split them into two piles:
+4 and 5 stars: why people buy. These become your hooks.
+1 and 2 stars: what almost stopped them, or what they regret. These become the objections your ads need to answer.
+Now count. Look for the short phrases that show up again and again.
+A phrase your customers wrote 2,000 times will beat the cleverest line you can come up with yourself.
+Paste this into Claude or ChatGPT with your reviews:
+ 
+What you get is a ranked list of reasons to buy and reasons to hesitate.
+For a meal kit brand we work with, taste was the top reason to buy and saving time came second, while most of the 1-star reviews were about delivery.
+So the ads led with the hours people get back every week, and the delivery worry was answered with real customer photos of the box on arrival.
+ 
+Step 2: Ask your customers directly (1 week)
+A survey lets you ask the exact questions your reviews never answer.
+Send it to two groups: active customers, and people who stopped buying in the last few months.
+Keep it to 10-15 minutes and mix open questions with a few multiple choice ones. The open answers are where your ad copy comes from.
+These are the questions we use:
+Tell us a little about yourself. (Age, where you live, who you live with, what a normal day looks like.)
+What makes [brand] stand out for you, compared to [the alternatives]? Write down everything that comes to mind.
+How often do you [use this kind of product]? (Multiple choice.)
+What made you decide to try us for the first time?
+What were you hoping it would change for you?
+Had you tried anything else before us? Which one, and why did you switch?
+What convinced you to trust us over the alternatives?
+When you use it, how does it make you feel?
+Was anything holding you back before your first order?
+If a friend asked why you love [brand], what would you say?
+Two of these do most of the work.
+Question 9 gives you every objection in the buyer's own words, and question 10 hands you a testimonial script your customer already wrote.
+Step 3: Find the competitor ads that actually make money (10 minutes per competitor)
+Open GetHookd or Atria, pull up your top 5 competitors and check every ad in this order:
+Impression rank. The more people an ad reaches, the more money is behind it.
+Reuse. Check how many ad sets the same ad is running in. Brands only reuse what's making them money.
+Iterations. If they keep making new versions of one idea, that idea is working.
+Running time, last. Some brands keep losing ads live on $1 a day for months, just so competitors copy the wrong one.
+For every winner you find, write down the angle and why it works for that buyer.
+Leave the ad itself alone. You want the reason it works, so you can build your own version from your persona card.
+ 
+Step 4: Read the comments (30 minutes)
+Go through the comments under your own ads and under your competitors' ads.
+People say things in comments they would never write in a review, and believe me, sometimes they're a bit too honest:
+"Is this a scam?"
+"Does it work if I have [problem]?"
+"Way too expensive for what it is."
+Every question that keeps coming back is an objection. Your next ad should answer it before anyone has to ask.
+Step 5: Learn from your own winners and losers (every 2 weeks)
+Every two weeks we go through every ad that went out.
+For the winners, we write down what they had in common: the buyer type, the reason to buy, the format and the first 3 seconds.
+A winner for us has spent at least your average order value or 2x your average CPA, and still beats the account's average CPA.
+Then we look at the losers the same way, so we know which angles to stop spending on.
+On top of that, we scan competitors' new ads every week, so fresh ideas land in our inbox every Monday.
+You can do this by hand: block 30 minutes every Monday and repeat Step 3.
+Step 6: Fill in one persona card per buyer (1 afternoon)
+Everything from steps 1 to 5 goes onto one card per buyer type. Most brands have 2 or 3.
+WHAT: what they actually want from your product, in one sentence.
+WHO: age, life situation, where they live, which apps they spend their time on.
+WOW: how they feel when it works, in their words.
+WHY: the product reasons, ranked by how often customers mention them.
+WHY NOT: every objection, each with the answer you'll use.
+Here's part of one for that meal kit brand:
+WHO: 32, lives in a big city, busy job, orders takeout more than she'd like to admit.
+WOW: "No more 6pm 'what's for dinner?' panic."
+WHY NOT: "The subscription feels like too much commitment." Answer: skip or pause any week from the app.
+ 
+Now turn every WHY NOT into an ad.
+That subscription objection became a simple ad showing someone pausing a week in the app in three taps.
+It answers the doubt before the buyer even reaches checkout.
+The WHY NOT ads are the ones your competitors usually skip, which makes them some of the easiest wins in the account.
+What you have now
+Every reason people buy, ranked, in their own words
+Every objection, each with the answer
+The competitor ads that are actually making money, and the traps
+What your own winners have in common
+2 or 3 persona cards full of ad ideas
+That's enough for a full month of ads.
+We make around 30 a month per brand from these cards, 3 versions of each idea with a different visual and opening line, so Meta's Andromeda treats them as different ads, and we aim for 3 winners.
+Start today
+Do Step 1 tonight. Export your reviews, paste them into the prompt above, and you'll have your first 5 hooks written by your own customers before bed.
+—
+Btw, If you're spending $30K+ a month on Meta and you'd rather have us run this whole process for you, it's the first thing we do for every brand before we make a single ad.
+And if we don't beat your CPA, we work for FREE.
+Book a call 👇🏻
+ohmycreatives.com/book-a-call/?utm_source=twitter
