@@ -1,0 +1,134 @@
+Right now, everyone is obsessed with the latest video ad formats and tactics:
+AI dramas, RomComs, AI yappers, agentic editing.
+Now that's nothing new and I'm not denying video is king...
+...But the real question is: why are the top-spending ads of so many DTC giants static ads??
+Well, I've made 1,000+ high-intent static ads at this point (probably).
+I also recently helped achieve the all-time top-spending static for a 9-figure brand (you know their name).
+And for another brand, I helped double their MRR in 6 months, to the point where they were able to exit last year.
+Most of their top spenders were statics, and they became the number 1 in their market on Meta.
+So in this article, I'm breaking down step by step exactly how I make them.
+And if you apply what I'm about to share, there's a good chance your next top spender won't be a video at all.
+Let errrrrrr rip:
+Part 1: The Fundamentals
+1. Stop Swiping Your Direct Competitors
+Swiping is the first thing EVERYBODY does.
+They tell Claude, "Find my competitors' top-performing static ads on Atria/GetHookd and redesign them for our product," yet wonder why their ads don't scale.
+Well...
+As Eugene Schwartz said, swiping from your direct competitor is the worst thing you can do in advertising.
+Because your market has already seen that ad, and now they're seeing it again from you. And you blindly swiped without knowing why.
+So just like I would with video ads, I find adjacent lesser-known brands that share 3 things with you:
+An overlapping ICP
+Similar market sophistication (especially around the mechanism and how the product is explained)
+A similar price point
+For example, one of the top-spending ads at a 9-figure telehealth brand I worked with was a static I swiped from Onnit (a nootropic supplement company).
+I kept the design the same, changed the copy, changed our product image, and it ripped for months and months.
+Why?
+Because: overlapping ICP, similar price point, and similar market sophistication.
+Here was that winning ad:
+ 
+...Oops wrong image.
+Nah but I can't share that EXACT ad because of client privacy. You get the point though.
+But finding the right ad to swipe is only half the battle.
+If you don't know why it's working, your statics will still shit the bed...
+2. Analyze Winning Statics Mechanically
+Every bit of copy is 1 of 6 things:
+Pain,
+Promise,
+Proof,
+Constraints,
+Conditions,
+Curiosity.
+So when you swipe a static, break down the purpose behind every part of it.
+Why do they have the specific bullet copy they have?
+What about the headline?
+Is this copy adding proof to back up the headline and build trust?
+Look at it within the context of the entire ad, not as isolated variables.
+AKA: how does the headline impact what copy you need for the rest of the ad?
+ 
+Alright.
+That now leads me to probably my most controversial part of this whole shebang...
+3. There's ALWAYS A Reason An Ad Works
+A lot of creative strategists look at a static that's spending like crazy and go:
+"I have no fcking clue why this works, but hey it works."
+...But that's just because you haven't figured out WHY yet.
+The market is the ultimate decider. It worked for SOME reason.
+If you can figure out what that reason is, you can start making more winners like it.
+So go back to breaking it down and come up with a valid hypothesis.
+Now, the fundamentals are out of the way.
+So let's get to the secret juice...
+
+Part 2: The Tactical Stuff
+4. The Simpler The Better
+Image ads nowadays are getting destroyed because Claude adds a million variables to them.
+But the basics of marketing never go away: in almost all cases, the simpler the better.
+It's the same concept as funnels:
+Oftentimes, the longer your headline is and the longer your page is, the worse it performs.
+There's a lot of nuance to this, so don't take it at face value.
+...But yeah, it's the same concept with statics.
+The less there is to focus on, the easier it is for each element to grab attention and stand out in the feed.
+ 
+5. Proven Static Structures
+Here's just a bit of what I'm seeing work right now for the copy structures on statics.
+1. Novelty Shock
+Ahhhh, an old classic.
+Keep in mind, novel and "breaking" news is still the most published content from mainstream on the internet (I think... something like that).
+You can do this not only with the classic "breaking" format, but also "viral" as well. And many others, just get creative and iterate.
+ 
+2. Timeline
+Just like how timeline videos are so proven, it's the same with statics (there's a lesson in that ;)
+Pretty self-explanatory: visually demonstrate the outcome someone can achieve with the product.
+You can do these in direct ways (literally show the exact thing it changes) and indirect ways (imply the changes)
+For example:
+Direct -
+ 
+Indirect -
+ 
+3. Comparison & Ranking
+Same as the previous structure: this is working on videos as well.
+This crushes MOFU especially.
+Make it stupid fcking simple why your product beats competitors.
+You can do this directly (comparison table) or indirectly (other creative designs).
+Direct -
+ 
+Indirect -
+ 
+...And of course, there are plenty more proven static structures (ex. reverse psychology, symptom callout, and BOFU deal stuff).
+But for now, let's get to the next point...
+6. Make Every Static A Full "Ad Unit"
+This is a HUGE one.
+Yes, the creative still does most of the heavy lifting.
+BUT...
+With statics, there's less context, so people often read the primary text way more than they would on a video ad.
+Let's take a look at what most brands do (read the primary text):
+ 
+The primary text is... sloppy copy, AI slop, slop-fest.
+Is it bad because it's slop? Maybe. But mainly because it's not actually adding anything to the creative.
+Congruency increases the conversions and performance of your ads, so treat it like true direct response.
+That's why you want to create "Ad Units"
+Ad Unit: when the headline, primary text, and creative are all aligned around 1 angle and 1 persona.
+Here's a better example:
+ 
+...And there's no excuse anymore not to do this btw
+Even if you barely edit the copy, Claude can one-shot somewhat decent primary text.
+It's not gonna be perfect (that's fine) because the priority is still the creative... but it takes no time, so not making your copy congruent is just an excuse.
+This is really key.
+But how long should the copy be?
+BOFU: short-form, 50-250 words.
+TOFU/MOFU: medium-form, 250-500 words, written like true direct response, with an attention-grabbing headline and a hook that's short, punchy, and to the point. Unless you're doing native ads, in that case much longer.
+Think of the copy as a complementary hook to the static, like a jab before the right hook.
+ 
+If you scrolled to the bottom, go back up and read mf. But here's the summary:
+Swipe from adjacent brands
+Know why every part of an ad is there
+Trust the market & don't give in to personal bias
+Keep it stupid simple
+Make every static a full ad unit
+If this helped, send it to a brand owner, copywriter, friend, family member, dog, not a cat, or a creative strategist.
+...
+P.S. But wait, could there be more?
+Yes there ALWAYS is.
+The one thing I didn't talk about here was "What do you do when you crack a winning static ad to squeeze the shit out of it and suck up more spend?"
+And that answer can be found through "Horizontal vs. Vertical Ad Iterations"
+Link → https://x.com/JJasperClark/status/2124590739644624917?a=bZkWDxeP0VY8L9YtHoo&s=20
+P.P.S. Lmk if you want my static ad swipe file with a quote repost, and perhaps I will drop that.
+P.P.P.S. Which famous static ad did I swipe to make the thumbnail for this article?
