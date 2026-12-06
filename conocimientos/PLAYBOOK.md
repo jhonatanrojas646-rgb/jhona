@@ -1,0 +1,240 @@
+# PLAYBOOK — Research y creativos para dropshipping (Meta / TikTok)
+
+Síntesis de 9 fuentes guardadas en esta carpeta. Fecha: 6 dic 2026.
+Cada afirmación dice de dónde sale. Lo que es mi interpretación va marcado como **[mi lectura]**.
+
+---
+
+## 0. La idea en 10 líneas
+
+1. Meta ya no te deja elegir el público con intereses: **lee el anuncio y decide a quién mostrarlo**. Por eso lo que decides es *qué dice y cómo lo dice* (Marco, 04).
+2. Por tanto el research (qué quiere oír tu comprador, con sus palabras) **es** la segmentación (Marco).
+3. Las palabras del anuncio deben ser las del cliente, no las de la marca (Marco, 04).
+4. Las dudas (los "por qué no") se convierten en anuncios. Los anuncios de precio/valor ganaron 43% frente al 35% promedio; "problema → solución" ganó solo 30% (Marco: 1.064 anuncios, 16 marcas).
+5. Una competencia directa **no se copia**. Se copian marcas vecinas (mismo cliente, mismo precio, misma sofisticación) y siempre entendiendo *por qué* funciona (Jasper, 05).
+6. Antes de escribir un guion se llena un documento fijo: avatar, ángulos, mecanismo, síntomas, creencias, momentos de transformación, oferta, pruebas y soluciones alternativas que fallaron (Idan, 01).
+7. Un guion ganador de otro producto se **reutiliza como esqueleto** (estructura de beats), no como texto (Idan).
+8. Para anuncios largos, lo que retiene es el entretenimiento: abrir con "chisme", un villano, pausas, producto tarde (Bogdan, 06).
+9. Cada tarea que se repite 3 veces se convierte en plantilla o automatización (Founder Thoughts, 08). Eso es lo que vamos a hacer con todo lo anterior.
+10. Nada de esto está probado en **tu** cuenta todavía. Son hipótesis hasta que tengas datos propios (ver sección 9).
+
+---
+
+## 1. Marco Batt — "Research is the new targeting" (04)
+
+Fuente: artículo + 3 láminas. Autor: agencia de creativos, dice $101M+ en gasto en Meta.
+
+### 1.1 Qué afirma
+- Meta lee palabras, persona en pantalla, escenario y problema del anuncio y busca a las personas más propensas a responder a *eso*.
+- Mismo producto, dos anuncios: "Recetas hechas por chefs, entregadas cada semana" (palabras de marca) frente a "Sabe mejor que pedir comida y me ahorro el pánico de las 6 pm" (palabras de cliente). El segundo llega a "gente ocupada cansada del domicilio", que es el comprador real.
+- Prueba de 5 minutos: lee en voz alta tus últimos 5 anuncios; si un cliente jamás diría esas palabras, Meta no tiene nada con qué emparejarlos.
+
+### 1.2 Datos que da
+| Ángulo | Tasa de acierto | Muestra |
+|---|---|---|
+| Precio / valor | 43% | 36 de 83 |
+| Todos los anuncios | 35% | 369 de 1.064 |
+| Problema → solución | 30% | 101 de 339 |
+Tasa = ganadores ÷ (ganadores + perdedores), según sus etiquetas. Solo anuncios hechos por ellos. El precio ganó en 5 de 9 marcas comparables, así que lo llaman "una inclinación para probar", no una ley.
+
+### 1.3 El proceso (6 pasos, con tiempos)
+1. **Reseñas** (1 tarde): separar 4-5★ (por qué compran → ganchos) y 1-2★ (qué casi los frena → objeciones). Contar las frases que más se repiten. Usan un prompt de IA para sacar el ranking.
+2. **Encuesta** (1 semana): a clientes activos y a los que dejaron de comprar; 10-15 min. Las 10 preguntas están en `04-marco-batt-research/article.txt`. Las dos que más rinden: la 9 ("¿algo te frenaba antes del primer pedido?") y la 10 ("si un amigo te pregunta por qué amas la marca, ¿qué dirías?").
+3. **Anuncios de la competencia** (10 min por competidor), en este orden: ranking de impresiones → reuso del mismo anuncio en varios conjuntos → iteraciones (versiones nuevas de la misma idea) → **tiempo corriendo, al final**. Aviso importante: algunas marcas dejan anuncios perdedores vivos con $1 al día durante meses para que la competencia los copie.
+4. **Comentarios** (30 min): los de tus anuncios y los de la competencia. Cada pregunta que se repite es una objeción.
+5. **Tus ganadores y perdedores** (cada 2 semanas). Definición de ganador: gastó al menos tu ticket promedio o 2× tu CPA **y** sigue por debajo del CPA promedio de la cuenta. Anotar tipo de comprador, razón de compra, formato y los primeros 3 segundos.
+6. **Tarjeta de persona** (1 tarde por comprador, normalmente 2-3 compradores): QUÉ quiere, QUIÉN es, WOW (cómo se siente cuando funciona, con sus palabras), POR QUÉ compra (ranking), POR QUÉ NO (cada objeción con su respuesta).
+
+### 1.4 Producción
+~30 anuncios al mes por marca = ideas × 3 versiones (distinto visual y distinta primera línea, para que Meta los trate como anuncios distintos). Objetivo: 3 ganadores.
+
+### 1.5 Frecuencia de refresco
+Competencia y comentarios: cada semana. Ganadores/perdedores: cada 2 semanas. Reseñas: cada mes. Encuesta y tarjeta de persona: cada 3 meses o después de un lanzamiento grande.
+
+### 1.6 Mi lectura **[mi lectura]**
+- Es una agencia que vende el servicio; los porcentajes son suyos y de sus etiquetas, no de un estudio independiente. Úsalo como hipótesis.
+- "Problema → solución" gana menos precisamente porque *todos* lo hacen. Tu documento de Shilajit es casi 100% problema → solución.
+
+---
+
+## 2. Idan Frenkel — clase en vivo de 2h51m (01)
+
+Idan dirige una agencia de creativos con foco en animaciones con IA. Graba, sin cortes, cómo pasa de **cero a un guion ganador** para una marca (Primal Queen: cápsulas de órganos de res para mujeres). Transcripción completa en `01-idan-frenkel-video-2h51/transcripcion.txt`. Lo que sigue es lo que se ve en el video, no lo que él resume.
+
+### 2.1 La plantilla de research (la hace desde cero en un Google Doc)
+Campos, en el orden que los nombra: **avatar, ángulos, mecanismo, UMP + UMS** (mecanismo único del problema y de la solución), **features/benefits, prueba, oferta, soluciones alternativas que fallaron**. Durante el video añade: **síntomas, creencias, momentos de transformación, emoción ganadora, etapa de sofisticación del mercado**.
+
+### 2.2 Cómo hace el research (00:00–01:12)
+1. Abre una herramienta de espionaje de anuncios (Atria) y busca la marca. Filtra **anuncios de parte alta del embudo, ganadores y lo más recientes posible**.
+2. Transcribe cada anuncio a mano o con IA y va clasificando cada frase en un campo:
+   - Frase de síntoma ("fingía para no discutir", "nos sentíamos como compañeros de cuarto") → **síntomas**.
+   - "Si te falta esa chispa, quizá no es tu matrimonio, son tus hormonas" → **creencia a cambiar** ("falta de chispa = mal matrimonio" → "son tus hormonas").
+   - "De una vez al mes a todos los días", "no tener que tomarme dos copas de vino para estar cerca de mi esposo" → **momentos de transformación**.
+   - "Probé hierro, aceite de pescado, limpiezas, gomitas" → **soluciones alternativas fallidas**.
+   - 365 días de garantía, regalos, 4,4★ con 12.539 reseñas → **oferta** y **prueba**.
+3. Regla que repite: **usar las palabras del cliente, no las suyas** ("looking dull" lo anota tal cual y se queja de que no lo entiende).
+4. Distingue **ángulo** de **avatar**: "usuaria de GLP-1" es un avatar, no un ángulo. "Amiga hippie que recomienda" es un formato de historia.
+5. Detecta que la marca tiene **varios mecanismos** (libido, pérdida de peso, perimenopausia, energía) y decide: **elegir uno solo ("hiperenfocarse en libido") o se cae en parálisis por análisis**. Esta decisión es una de las más importantes de toda la clase.
+6. Ve los formatos que funcionan para esa marca: **historia personal** y **amiga que recomienda**. Anota que casi no hay animación con IA en su cuenta y que esos dos formatos no se pueden hacer en animación, así que cambia a otro esqueleto.
+
+### 2.3 Sofisticación del mercado
+- Su sospecha: **etapa 3** (el mercado ya conoce el mecanismo; hay que diferenciar el mecanismo). Dice: "libido suele ser un tema de etapa 4 por lo general".
+- Los anuncios que más le gustan hacen: un personaje **Oráculo** (un amigo/doctor) que explica *por qué pasa* (UMP) y luego *qué lo arregla* (UMS).
+- Ejemplo del UMP que encuentra: "tu análisis de sangre sale normal porque mide hemoglobina, no ferritina; la ferritina es tu cuenta de ahorros de hierro y estás en bancarrota". Valida con Claude qué es la ferritina antes de usarlo. **[mi lectura]** Esto es lo que hace un mecanismo útil: una explicación nueva y simple de por qué fallaron las otras soluciones.
+
+### 2.4 Cómo convierte un guion ganador en uno para otro producto (01:12–02:50)
+1. Toma como **inspiración** un guion que su agencia ya hizo y le fue bien: "un hombre que come comida rápida 7 veces por semana aceptó usar el producto 30 días; esto pasó", contado en tercera persona con progresión por días (Día 1 → Día 15 → Día 30). Se llama **goal gradient** (gradiente de meta): "30 días con esto lleva a esto".
+2. Prueba su propio sistema de IA ("Stefan Brain") con el guion de inspiración + el research. **El resultado le sale mal** y lo dice: mezcla ángulos, mezcla mecanismos y no entiende la sofisticación. Causa que identifica: **"nuestro research es una porquería porque tenemos todo en el mismo archivo"** (varios ángulos/avatares mezclados).
+3. Lo rehace a mano: parte el guion original en **beats** (Día 1 / pago instantáneo, Día 7 / primera transformación, Día 15, Día 30 / transformación completa, resumen, oferta) y rellena cada beat con elementos del research:
+   - **Día 1:** nada cambia → "se sintió estafada". (Dice que muchos guiones van así.) La objeción "no huele mal" entra aquí como sorpresa positiva.
+   - **Día 7:** "empezó a sentir de nuevo"; creencia derribada ("pensaba que faltaba la chispa por un mal matrimonio").
+   - **Día 15:** "volvió la libido", seguridad, intimidad varias veces por semana; luego el giro "la libido no fue lo único que volvió": mente clara, más energía, el peso empezó a bajar (**prueba social/beneficios secundarios**).
+   - **Día 30:** hormonas equilibradas; "de una vez al mes a todos los días"; "se sentía más sexy que a los 20".
+   - **Cierre:** "ella creía que el matrimonio había secado su intimidad; ahora cree que su intimidad salvó su matrimonio" (reencuadre de la creencia). Luego oferta (365 días de garantía + oferta de bienvenida).
+4. Intercala **pruebas, soluciones fallidas y objeciones** *dentro* de la historia ("algo que las gomitas jamás podrían hacer" derriba una alternativa; "no huele" derriba una objeción).
+5. Pide a Claude que *acorte y mejore* frases concretas, no que escriba el guion completo.
+6. Una advertencia práctica: una línea del guion hay que quitarla "porque Meta nos va a bloquear". No dice cuál (no se entiende en el audio).
+7. **Hooks** (3 variantes, con la misma historia):
+   - "Una mujer que evita la intimidad aceptó probar [producto] durante 30 días. Esto pasó."
+   - "Una mujer le recomendó a su amiga probar [producto] para arreglar su libido. Esto pasó en 30 días."
+   - "Una mujer con un matrimonio roto probó [producto] durante 30 días. Esto pasó."
+   Lo clave: se mantiene "30 días" y **cómo se logra no importa tanto** en el gancho.
+8. Instrucciones al editor: animación con IA contando la historia de **otra persona**, con un viaje de personaje "sin expresión → sonriente → radiante". Piensa en un **personaje distinto** (el "purple cow": algo inesperado como un hombre lobo o Mrs. Claus) porque destaca más, pero descarta Mrs. Claus por estigmas y se queda con una mujer normal. Dice que si funciona, después probará con otro personaje.
+
+### 2.5 Decisiones de criterio que se ven en el video
+- Prefiere **un solo ángulo + un solo avatar por guion**.
+- Cuando algo no se entiende, **vuelve a ver más anuncios** en vez de inventar.
+- Valida datos técnicos con IA antes de usarlos.
+- Si le sale un guion "cocinado" (mezclado), lo desarma en estructura y lo rearma en lugar de seguir parchando.
+- No tiene un procedimiento fijo ("no tengo un SOP para esto") y lo reconoce: es una sesión de trabajo real, no un método cerrado.
+
+### 2.6 Limitaciones de esta fuente
+- La transcripción tiene errores. Lo que está entre comillas viene de un reconocedor de voz.
+- No vemos el resultado final: el video termina cuando lo envía al editor.
+- Los números de Primal Queen (reseñas, garantías) los lee de sus anuncios; no verificados.
+
+---
+
+## 3. Jasper Clark — estáticos ganadores (05)
+
+(Artículo completo en `05-jasper-clark-statics/`.) Dice haber hecho el estático de mayor gasto de una marca de 9 cifras.
+
+**Fundamentos**
+1. No copies a la competencia directa: su mercado ya vio ese anuncio. Copia de **marcas vecinas** con (a) mismo cliente ideal, (b) misma sofisticación del mercado, (c) precio parecido. Ejemplo: un estático de Onnit llevó meses de gasto para una marca de telesalud: mismo diseño, otro texto, otra imagen de producto.
+2. Desarma cada elemento: todo el texto es **dolor, promesa, prueba, restricciones, condiciones o curiosidad**. Pregunta qué función cumple cada parte *dentro del anuncio completo*.
+3. "Siempre hay una razón por la que funciona." Si no la ves, aún no la encontraste. Escribe una hipótesis.
+
+**Tácticas**
+4. Cuanto más simple, mejor (menos variables → cada elemento destaca).
+5. Estructuras que ve funcionar: **novedad/"noticia"**, **línea de tiempo** (directa o implícita), **comparación/ranking** (fuerte para audiencias tibias). También menciona psicología inversa, mención de síntomas y ofertas para quien ya iba a comprar.
+6. **Unidad de anuncio**: titular + texto principal + creativo alineados a **un ángulo y una persona**. Longitud: oferta/BOFU 50-250 palabras; TOFU/MOFU 250-500 con un gancho corto.
+
+**[mi lectura]** Es el método más barato de aplicar porque no necesita producción de video: se puede hacer con tu pipeline de imágenes.
+
+---
+
+## 4. Bogdan — por qué se ve un anuncio que se sabe anuncio (06)
+
+(Artículo completo + lámina en `06-bogdan-unskippable-ads/`.) Aplica a **anuncios largos (3:42 a 14:35)**, que es justo lo que ya haces con los shorts animados de Nurea (aunque los tuyos son de ~30 s).
+
+Los 8 elementos que repiten los ganadores: (1) primera línea "de chisme", mitad de una escena personal, sin mencionar producto; (2) un personaje con el que tomar partido (villano que se quiere ver perder); (3) lo absurdo primero, educación después; (4) emoción antes que información (las canciones dramáticas funcionan, no ha visto una feliz que funcione); (5) pausas donde cae el sentimiento; (6) el cambio visto por los ojos de otra persona; (7) el producto llega tarde, entregado por un personaje; (8) la historia es el activo y sirve para varios productos.
+
+Fallos típicos: guion de ventas leído por dos actores, recortarlo a 20 s, cortar la escena con una animación técnica, copiar las promesas del competidor, entretener sin volver al producto.
+
+**Prompt de reescritura (de su lámina):** reescribe el anuncio como un drama que un extraño vería con el sonido encendido: abrir a mitad de escena con una línea hablada y sorprendente; una persona por la que apostar y otra a la que detestar; el problema aparece a través de ella; qué intentó y por qué falló; otro personaje le da la respuesta; nombrar el producto tarde; terminar con alguien más viendo el cambio; marcar 2-3 pausas; **no añadir afirmaciones nuevas**. Su regla final: "una historia hace que una afirmación suene más suave de lo que es, y la afirmación sigue siendo de la marca".
+
+**Cuidado [mi lectura]:** sus datos son de su agencia (vende producción de este tipo de anuncios) y de anuncios públicos de otras marcas. El "resultado" de sus propios anuncios (top spender, ROAS) no tiene cifras. Además dice que la mayoría de su set de prueba de octubre tenía menos de un mes, o sea que *no* demuestra que ganen.
+
+---
+
+## 5. Ann Nguyen / Volume — 10 formatos de gancho en TikTok (02)
+
+Datos de Volume (una herramienta de inteligencia de contenido), orgánico TikTok e Instagram, 3 dic 2026. "Alcance mediano frente al usual de la cuenta" en publicaciones que despegaron.
+
+| # | Formato | Alcance vs. usual | Publicaciones | Qué se ve (mayoría) |
+|---|---|---|---|---|
+| 1 | POV: tú [situación reconocible] | 11× | 342 | skit 30%, hablando a cámara 27% |
+| 2 | [Cosa] antes y después de [cambio] | 11× | 25 | cámara 52%, slideshow 24% |
+| 3 | Día [N] de [perseguir una meta] | 9,7× | 75 | cámara 60% |
+| 4 | Si tú [situación], escucha esto | 9,6× | 556 | cámara 49% |
+| 5 | Ranking de cada [opción] por [nivel] | 9,5× | 74 | cámara 65% |
+| 6 | Yo [hice esto] y [qué pasó] | 8,9× | 809 | cámara 53% |
+| 7 | ¿Por qué la gente [hábito común]? | 8,8× | 1.028 | cámara 60% |
+| 8 | Nadie te dice [dato oculto] | 8,7× | 210 | cámara 33%, video 27% |
+| 9 | Cómo [lograr el resultado] | 8,5× | 665 | cámara 54% |
+| 10 | [Producto] por menos de $[precio] | 8,4× | 357 | cámara 48% |
+
+**Importante:** son publicaciones **orgánicas**, no anuncios pagados. Sirven para ganchos de TikTok orgánico y como hipótesis de ganchos de anuncio, no como prueba de que conviertan. Tampoco hay en la lámina tasa de conversión.
+
+**Coincidencia con Idan [mi lectura]:** el formato #3 "Día N de…" es el mismo esqueleto goal gradient del guion de Primal Queen (Día 1 → 15 → 30).
+
+---
+
+## 6. Luca Valori — €1,32M en 30 días con un CBO amplio (03)
+
+Solo tengo la **primera publicación del hilo** (texto + 1 captura). El hilo con el "paso a paso" **no está**; el resto (qué contiene cada campaña, cuántos anuncios, cómo rota creativos) está pendiente.
+
+Lo que sí muestra la captura (Ads Manager, 18 sep–17 oct 2026):
+- Gasto total €1.320.219,78 · ROAS promedio **1,85** · **42.377 compras** · costo por compra **€31,15** · CPM promedio €28,43.
+- Las 2 campañas mayores concentran **€1,02M de ~€1,32M (≈77%)**: €621.269 (ROAS 1,84, 20.798 compras, €29,87 por compra) y €396.370 (ROAS 1,87, 11.833 compras, €33,50 por compra). Presupuestos diarios de €74.000 y €23.300.
+- Muchas campañas pequeñas tienen ROAS de 1,3 a 2,6; una llega a 0,94.
+
+**[mi lectura]** El ROAS 1,85 es **bruto**, no beneficio. Es ecommerce europeo con ticket y márgenes que no conocemos. No es comparable con COD en Colombia. Lo transferible es la *estructura* (pocas campañas grandes y amplias, sin intereses, el creativo hace la segmentación), que coincide con Marco, no el ROAS.
+
+---
+
+## 7. Johnny Kam (07), Moe (09) y Founder Thoughts (08)
+
+- **Johnny Kam:** hilo sobre pasar de $5,5k a $50k de gasto diario en 90 días. Promete tres factores: matriz de "cubos de gasto vs. awareness", por qué lo "net-new" se vuelve dañino a cierto nivel de gasto y su checklist para analizar mercados nuevos. **El contenido está en un video de YouTube que no pude abrir** (el host no está permitido); solo tengo el resumen del tweet. Pendiente.
+- **Moe (09):** imagen de "mejores marcas ecom para copiar anuncios". Solo es una lista de marcas en dos ejes; sin explicación. Útil como **lista de partida de marcas vecinas** (Resilia, Dr. Melaxin, Smooche, Ryze, Medicube, Koriderm, Lymphoria, Quasi, Primal Viking, Spartan, Dogfriendly Co…). Es la opinión de una persona, no una medición.
+- **Founder Thoughts (08):** resumen de un artículo de productividad ("The Lazy Genius"). Lo único aplicable a este proyecto: lista de **cosas que no haremos** y la regla **"a la tercera vez, plantilla"** → es la base del sistema automático.
+
+---
+
+## 8. Cómo encajan las fuentes (el flujo completo)
+
+```
+RESEARCH (Marco + Idan)                 PRODUCCIÓN (Jasper + Bogdan + Volume)
+─────────────────────                   ────────────────────────────────────
+reseñas, comentarios, chats  ──┐
+encuesta                        ├─► tarjeta de persona ─► ángulo ÚNICO ─► guion/estructura ─► 3 versiones
+anuncios de marcas vecinas   ──┘     (+ UMP/UMS, creencias,        │        (goal gradient,   (distinto visual
+(señales: copias, iteraciones,        alternativas fallidas)        │         drama, estático   y distinta
+impresiones; tiempo al final)                                       │         "unidad de        primera línea)
+                                                                    ▼         anuncio")
+                                                  MEDIR en tu cuenta (ganador = gasto ≥ ticket o 2×CPA y CPA < promedio)
+                                                  y volver al research cada 1-2 semanas
+```
+
+Decisiones que se repiten en las fuentes y que **sí** podemos aplicar tal cual:
+1. Un guion = un ángulo = un avatar. (Idan)
+2. El gancho dice *quién/qué/cuánto tiempo*, no *cómo*. (Idan)
+3. Las objeciones van dentro de la historia, no en un bloque aparte. (Idan, Marco)
+4. Tres versiones de cada idea. (Marco)
+5. Estáticos "de unidad de anuncio" para las ofertas y el MOFU. (Jasper)
+6. Para historias largas, abrir con chisme y dejar el producto para tarde. (Bogdan)
+
+---
+
+## 9. Reglas de cumplimiento (leer antes de aplicar a tus productos)
+
+Idan lo dice en el video: hay líneas que "Meta nos va a bloquear". Tu documento actual de Shilajit contiene afirmaciones que, si las publicas tal cual, ponen en riesgo la cuenta publicitaria (y varias son afirmaciones de salud que no se pueden sostener con el producto):
+
+| En tu documento | Problema | Cómo escribirlo |
+|---|---|---|
+| "+2–3 cm de bombeo / firmeza" | Promesa corporal concreta y sexual | No prometas medidas. Habla de energía y de la rutina |
+| "Aumenta tu testosterona natural", "duplica tu productividad" | Afirmación de salud/resultado no demostrada | "Apoyo a tu rutina diaria", sin cifras |
+| "Garantizado", "elimina toxinas" | Garantía de resultado / afirmación médica | Garantía de **devolución del dinero** sí; garantía de resultado no |
+| Casos "Juan/Rodrigo/Laura", "usuarios de Reddit reportan" | Testimonios inventados presentados como reales | Dramatización **declarada como ficción** (como ya hiciste en Nurea: tercera persona, ficticia) |
+| Frases que nombran una condición ("¿tu rendimiento íntimo sigue siendo un fracaso?") | Apuntar a un atributo personal sensible | Hablar de la situación, no de la persona ("cuando la energía baja a media tarde…") |
+
+No soy abogado ni conozco tu cuenta: **confirma tú las políticas actuales de Meta y TikTok** antes de publicar. Lo que sí debes hacer: que cada afirmación del anuncio esté en tu ficha de producto o en una fuente que puedas citar (como ya haces en `src/videos/nurea*/GUION.md`).
+
+---
+
+## 10. Lo que falta / lo que no sé
+
+- Resultado real de los anuncios que Idan manda al editor.
+- El hilo completo de Luca y el video de Johnny Kam.
+- Datos propios: tus anuncios, tus CPA, tu margen. Sin eso no podemos definir "ganador" para tu cuenta.
+- Si los formatos de Bogdan (largos) y de Volume (orgánicos) convierten en **Colombia con pago contra entrega**. Todas las fuentes son de EE. UU./Europa o de agencias.
