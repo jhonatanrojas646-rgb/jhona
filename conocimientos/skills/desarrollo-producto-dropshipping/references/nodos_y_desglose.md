@@ -74,7 +74,18 @@ Si una sección queda vacía, ahí hay un hueco: en tu entendimiento o en el anu
 
 Un gancho que funciona para una proteína no sirve palabra por palabra para un sérum. Se toma el ángulo y el concepto y se reconstruye para el producto, el avatar colombiano y las políticas de Meta y TikTok. Se mantienen las 6 respuestas de la ficha y se cambia una sola cosa por anuncio nuevo (ver los 9 ejes en la skill brief-videos-editor).
 
-## 6. Ojo con Colombia y LATAM
+## 6. Probar el mecanismo antes que el formato (Johnny Kam)
+
+Para entrar a un ángulo o mercado nuevo con el mismo producto:
+
+1. **Lista de ángulos posibles:** pide 10 o más que el ingrediente y la presentación puedan sostener de verdad. Sirve para descartar, no para elegir.
+2. **Elige el que ya tenga gasto ajeno:** entre esos, el que competidores o productos vecinos ya estén pautando. Inventar un mercado desde cero es el error caro.
+3. **Cuatro mecanismos, un formato:** busca los 4 mecanismos que más se repiten entre los ganadores de ese mercado, aunque sean de otro tipo de producto. Quédate solo con los que sean verdad para el tuyo y pásalos por un mismo formato que ya te haya funcionado. Así lo único que cambia es el mecanismo.
+4. **El que gane se prueba en otros conceptos**, y ahí sí se itera.
+
+Cuidado: si el ángulo nuevo se parece mucho al viejo, atrae a los mismos compradores y no suma clientes.
+
+## 7. Ojo con Colombia y LATAM
 
 - Los ejemplos de estas guías son de marcas de EE. UU. con prueba de 90 noches y devoluciones. En Colombia, el equivalente que baja el riesgo es pagar al recibir.
 - Buscar primero en mercados vecinos con comprador parecido (MX, EC, BR, ES) antes que en EE. UU.

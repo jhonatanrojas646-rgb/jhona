@@ -150,6 +150,7 @@ Si el veredicto es **rojo** (mercado saturado sin hueco, o sin demanda, o con pr
    - **Fracasos pasados:** qué intentó antes y por qué falló.
    - **Lo que NO la mueve / Lo que SÍ la mueve.**
    - **Nivel de consciencia esperado** (1–5) y qué tipo de hook funciona para ese nivel.
+   - **Orden de prueba:** cuál de los 3 avatares se pauta primero, empezando por el más consciente (ver "Por dónde empezar a pautar" en `references/niveles_consciencia.md`).
    - **Ángulo recomendado** para este avatar específico.
 4. Verificar que los 3 avatares sean genuinamente distintos (no variaciones cosméticas del mismo).
 

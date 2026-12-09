@@ -4,12 +4,13 @@ Este archivo respalda cada recomendación de la skill con los estudios y mecanis
 
 ## Índice
 1. Brecha de información y curiosidad (Loewenstein)
-2. Efecto Zeigarnik y loops abiertos
+2. Loops abiertos: Ovsiankina sí, Zeigarnik con cuidado
 3. Transportación narrativa (Green & Brock, van Laer)
 4. Neuroquímica del storytelling (Zak)
 5. Interrupción de patrón y atención en el feed
 6. Benchmarks de retención (contexto 2026)
 7. Cómo se conectan los mecanismos
+8. Qué emociones se comparten (Berger y Milkman)
 
 ---
 
@@ -30,11 +31,17 @@ Este archivo respalda cada recomendación de la skill con los estudios y mecanis
 
 ---
 
-## 2. Efecto Zeigarnik y loops abiertos — Bluma Zeigarnik (años 1920)
+## 2. Loops abiertos: Ovsiankina sí, Zeigarnik con cuidado
 
-**El origen:** Zeigarnik observó en un café de Viena que los meseros recordaban perfectamente los pedidos impagos pero los olvidaban apenas se pagaban. Su investigación mostró que el cerebro recuerda mejor las tareas **incompletas** que las completas.
+**Corregido el 8 dic 2026.** Antes esta sección decía que el cerebro recuerda mejor lo incompleto. Esa parte no se sostiene.
 
-**El mecanismo:** una tarea/historia/pregunta sin cerrar permanece "activa" en la memoria de trabajo, generando una tensión cognitiva que solo se libera al cerrar el loop. Lo terminado se archiva; lo abierto sigue consumiendo atención.
+**Son dos efectos distintos de los años 20:**
+- **Zeigarnik (memoria):** lo inconcluso se *recuerda* mejor. El metaanálisis de Ghibellini y Meier (2025, *Humanities and Social Sciences Communications*, doi 10.1057/s41599-025-05000-w) concluye que no tiene validez universal.
+- **Ovsiankina (conducta):** lo interrumpido se tiende a *retomar*. El mismo metaanálisis concluye que sí es una tendencia general.
+
+**Qué cambia en la práctica:** el loop abierto se justifica porque la gente quiere terminar lo que empezó. No se justifica diciendo que así recordará la marca. Para que recuerden el producto, usa emoción y repetición del nombre.
+
+**Límite de la evidencia:** los estudios son de tareas interrumpidas, no de videos. Llevarlo a retención de video es una extrapolación razonable, no un resultado medido.
 
 **Aplicación — loops encadenados:** el contenido más adictivo abre un loop en el gancho y, antes de cerrarlo, abre el siguiente. Así el espectador nunca llega a un punto natural de salida. Es la mecánica de los cliffhangers de series (Lost, 24) y del autoplay de Netflix.
 
@@ -126,12 +133,22 @@ No son islas. El contenido adictivo los apila:
 
 - **Pattern interrupt** abre la puerta (atención) →
 - **Brecha de información** crea la pregunta (dopamina de anticipación) →
-- **Loop abierto (Zeigarnik)** mantiene la tensión sin punto de salida →
+- **Loop abierto (Ovsiankina)** mantiene la tensión sin punto de salida →
 - **Transportación** sumerge y baja la resistencia crítica →
 - **Neuroquímica de Zak** (cortisol→oxitocina→dopamina) hace que se *sienta* algo, lo que fija la memoria y motiva acción →
 - **Loop de recompensa final** cumple la promesa y siembra el próximo (replay o siguiente video).
 
 La regla que unifica todo: **la atención es tensión cognitiva administrada.** Abres tensión (curiosidad, conflicto, loop), la sostienes con arco y ritmo, y la liberas a tiempo. El video que retiene nunca deja al espectador ni sin tensión (aburrido, se va) ni con tensión sin resolver que rompa la confianza. Ese equilibrio, repetido, es lo que crea "adicción".
+
+---
+
+## 8. Qué emociones se comparten (Berger y Milkman, 2012)
+
+Analizaron unos 7.000 artículos del New York Times para ver cuáles entraban a la lista de los más enviados por correo. Lo que activa (asombro, rabia, ansiedad) se comparte más y lo que apaga (tristeza) se comparte menos. Lo positivo se compartió más que lo negativo en general.
+
+Cifras que trae la lámina de VibeMarketer, atribuidas al estudio (cambio en la probabilidad al subir una desviación estándar): rabia +34 %, asombro +30 %, utilidad práctica +30 %, interés +25 %, ansiedad +21 %. La dirección está confirmada en otras fuentes; los porcentajes no los verifiqué en el paper.
+
+**Límite:** son artículos de prensa enviados por correo, no videos ni ventas. Sirve para contenido orgánico.
 
 ---
 

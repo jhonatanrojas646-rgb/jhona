@@ -51,6 +51,17 @@ La comunicación real no es simétrica. Permite (con medida) una frase más larg
 - Estructuras calcadas del inglés: "No es X, es Y" en cada párrafo, preguntas retóricas seguidas de su respuesta en fragmento ("¿El resultado? Increíble.").
 - Negritas, emojis o bullets donde una persona escribiría prosa normal (en copys de ads y chatbot se usan solo si el formato de la otra skill los pide).
 
+## El fondo antes que la forma
+
+Un texto puede cumplir todo lo de arriba y seguir siendo genérico, porque la forma estaba bien pero no decía nada propio. Antes de pulir frases, revisa esto:
+
+1. **Un solo lector.** Escríbele a una persona que puedas imaginar, con su etapa de vida y su preocupación. Anota en una línea qué cree ya (lo correcto y lo equivocado) y qué le falta saber. El texto vive en ese hueco.
+2. **Una sola idea, y que se pueda discutir.** "El cuidado de la piel" es un tema. "La crema no te sirve porque te la pones sobre la piel seca" es una idea, porque alguien podría decir que no. Si nadie podría estar en desacuerdo, todavía está muy floja. En un texto de venta, esa idea tiene que ser verdad para el producto.
+3. **La prueba de pegar.** Toma cada párrafo y pregúntate si se podría pegar en el texto de otra marca del mismo tema sin cambiarle nada. Si se puede, es relleno, aunque esté bien escrito: se quita o se le mete algo propio (un dato real, una escena, una objeción que sí le hacen, una característica que solo tiene ese producto). Si todo el texto es relleno, falta información y no redacción, así que pídele al usuario el dato que falta. Nunca lo inventes.
+4. **La prueba del conector.** Entre dos frases cortas seguidas, intenta meter "porque", "aunque" o "así que". Si uno encaja, escríbelo. Si ninguno encaja sin inventarse la relación, esas dos ideas no estaban conectadas y toca reescribir.
+5. **Fuente con nombre o nada.** "Estudios demuestran" y "los expertos recomiendan" no se usan. O se nombra la fuente real, o se dice como experiencia de quien habla, o se quita.
+6. **Decir qué pasa, no que es importante.** "Clave", "fundamental", "revolucionario", "transformador" y "potente" piden que el lector se impresione sin contarle nada. Se cambian por lo que ocurre.
+
 ## Instrucción base para redactar
 
 Antes de escribir, aplica esto como regla interna:
@@ -66,11 +77,16 @@ Relee el texto como si lo leyeras en voz alta y verifica:
 3. ¿Queda alguna raya o em-dash? Elimínala.
 4. ¿Dos frases seguidas arrancan igual? Cambia una.
 5. ¿Los párrafos tienen todos el mismo largo y la misma forma? Rompe la simetría.
-6. Prueba de fuego: ¿alguien diría esto así hablando con otra persona? Si no, reescribe esa parte.
+6. ¿Algún párrafo serviría igual para otra marca? Quítalo o ponle algo propio.
+7. ¿El arranque es una escena, un dato, una pregunta o una afirmación fuerte? Si es una definición o un anuncio de lo que vas a decir, bórralo y empieza en la frase siguiente.
+8. ¿El final es un punto concreto? Si repite lo ya dicho o cierra con una frase ingeniosa, corta antes.
+9. Después de recortar, ¿quedó frío? Devuélvele un detalle humano de los que quitaste.
+10. Prueba de fuego: ¿alguien diría esto así hablando con otra persona? Si no, reescribe esa parte.
 
 No expliques al usuario que aplicaste estas reglas ni muestres la revisión, solo entrega el texto ya corregido.
 
 ## Excepciones
 
-- Si otra skill exige un formato corto por naturaleza (ganchos de TikTok de menos de 100 caracteres, headlines de Meta, títulos), respeta ese límite, pero dentro de él sigue sin rayas, con verbo y sin fragmentos telegráficos.
+- Si otra skill exige un formato corto por naturaleza (ganchos de TikTok de menos de 100 caracteres, headlines de Meta, títulos), respeta ese límite, pero dentro de él sigue sin rayas, con verbo y sin fragmentos telegráficos. De "El fondo antes que la forma" aplica solo la prueba de pegar.
+- En textos de venta, terminar en un punto concreto quiere decir terminar en la oferta o el siguiente paso, no quitar el llamado a la acción.
 - Si el usuario pide explícitamente otro estilo (formal, técnico, en inglés), su pedido manda.

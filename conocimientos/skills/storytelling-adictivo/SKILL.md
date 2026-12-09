@@ -48,8 +48,8 @@ El cerebro escanea el feed en piloto automático. Solo despierta cuando algo **r
 El motor central de la curiosidad. **Loewenstein (1994)** demostró que la curiosidad nace del hueco entre lo que sabes y lo que quieres saber, y ese hueco produce una tensión física incómoda que el cerebro **necesita** cerrar. Estudios de fMRI (Kang et al., Gruber et al.) muestran que ese estado activa el circuito dopaminérgico de recompensa — el mismo de la comida, el dinero y el sexo. Por eso "la curiosidad engancha": literalmente pica.
 > *Cómo se aplica:* das lo suficiente para que se den cuenta de que les falta una pieza, pero no la pieza. "Dejé de hacer X y me pasó esto" obliga a seguir. La brecha debe ser **mediana**: muy pequeña no intriga, demasiado grande frustra y se van.
 
-### 3. Loops abiertos / Efecto Zeigarnik — "no puedo con lo inconcluso"
-**Zeigarnik (años 20)** observó que recordamos mejor lo inconcluso que lo terminado. Un loop abierto (una promesa, una pregunta, una historia a medias) crea una tensión que solo se libera al cerrarlo. El contenido más adictivo **encadena loops**: abre uno en el gancho, y antes de cerrarlo abre el siguiente, así el espectador nunca llega a un punto natural para irse. Netflix lo hace con el autoplay; las series con cliffhangers.
+### 3. Loops abiertos / Efecto Ovsiankina — "necesito terminar lo que empecé"
+Cuando algo queda a medias, sentimos el impulso de retomarlo hasta terminarlo (**Ovsiankina, 1928**). Un metaanálisis de 2025 (Ghibellini y Meier) confirmó esa tendencia, pero no encontró que lo inconcluso se **recuerde** mejor, que era la parte famosa de Zeigarnik. O sea: un loop abierto sirve para que se queden hasta el final, no para que se acuerden del producto. Un loop abierto (una promesa, una pregunta, una historia a medias) crea una tensión que se libera al cerrarlo. El contenido más adictivo **encadena loops**: abre uno en el gancho, y antes de cerrarlo abre el siguiente, así el espectador nunca llega a un punto natural para irse. Netflix lo hace con el autoplay; las series con cliffhangers.
 > *Regla:* cierra siempre lo que abres (si no, matas la confianza), pero abre el siguiente loop *antes* de cerrar el anterior.
 
 ### 4. Transportación narrativa — "me metí en la historia"
@@ -107,6 +107,8 @@ Señala explícitamente dónde abrir cada loop, dónde cerrarlo, y dónde meter 
 ### Paso 5 — Cierre y CTA orgánico
 Diseña un cierre que cumpla la promesa **y** deje una razón para comentar, guardar o ver el siguiente. El CTA no se pega; se teje en la narrativa.
 
+Si el objetivo es que lo **compartan** (contenido orgánico), cierra en una emoción que active: asombro, indignación con el villano o un dato útil que quede bien mandar al grupo. La tristeza sola se comparte menos, así que una historia triste necesita giro. En anuncios pagos manda la venta y no los compartidos.
+
 ---
 
 ## Estructuras de storytelling probadas (para video corto)
@@ -132,6 +134,7 @@ La más poderosa para conexión emocional y venta suave. Usa *una* persona, deta
 **5. Lista con tensión escalonada**
 `"3 cosas que… la #3 me cambió todo" → 1 → 2 → 3 (guarda la mejor para el final).`
 Cada ítem cierra un mini-loop y el "la #3…" mantiene un loop grande abierto hasta el final. Evita enterrar lo mejor al inicio.
+**Que suba como escalera:** cada ítem supera al anterior en la misma medida (más raro, más caro, más difícil, más días), para que den ganas de ver hasta dónde llega. MrBeast lo hace con fuegos artificiales de 1 a 100.000 dólares. La promesa de lo grande va en el gancho y lo grande va al final, así no se entierra el lede. Guarda además una cosa que no se vea venir, porque cuando el final se adivina, la gente se va.
 
 **6. Pregunta que se identifica (self-identifying)**
 `"¿Te pasa que…? [dolor específico]" → validación → solución.`

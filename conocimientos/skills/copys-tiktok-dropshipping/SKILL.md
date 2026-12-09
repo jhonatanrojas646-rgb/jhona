@@ -221,3 +221,5 @@ Lee cada copy como alguien que no conoce la marca y va bajando rápido:
 5. ¿El video la cumple?
 
 Si hay que explicar el gancho para que se entienda, no pasa.
+
+**Prueba de pegar:** si la misma descripción sirve para cualquier otro producto del nicho ("Nadie te dice esto sobre tu piel"), es genérica. Cámbiale una palabra vaga por un detalle de este ángulo: la hora, el lugar, la prenda o lo que la persona ya probó. Sigue contando los caracteres.

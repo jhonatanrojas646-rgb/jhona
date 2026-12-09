@@ -200,6 +200,32 @@ Ya decidió. **No necesita más copy.** Necesita el botón de comprar, claro y r
 
 ---
 
+## Por dónde empezar a pautar: de lo fácil a lo amplio (Johnny Kam)
+
+La pirámide de arriba dice dónde hay más gente. Esto dice en qué orden atacarla. Un público más consciente es más fácil de convertir, pero aguanta menos gasto; uno inconsciente aguanta mucho gasto y es el más difícil. Las marcas grandes ya pagan por educar a los de abajo, así que una cuenta más pequeña gana primero con los que ya están buscando.
+
+Kam parte los 5 niveles en 7, porque "consciente de la solución" mezcla públicos distintos:
+
+| Orden | Público | Qué piensa | Formatos que le sirven |
+|---|---|---|---|
+| 1 | Consciente del producto | Conoce este producto, o marcas parecidas | Producto en la mano, oferta, por qué este y no el otro |
+| 2 | Consciente del mecanismo | Conoce el ingrediente, u otro para lo mismo | Comparación de ingredientes, demostración |
+| 3 | Consciente de alternativas | Conoce otras soluciones | Ranking de soluciones, línea de tiempo por días |
+| 4 | Consciente de la causa | Cree saber por qué le pasa | Causa nueva al lado de la que ya cree |
+| 5 | Consciente del síntoma | Siente algo, no sabe qué es | Síntoma con nombre y escena |
+| 6 | Inconsciente | No ve el problema | Drama, canción, historia larga |
+
+El séptimo, consciente de la marca, es retargeting y casi no aguanta gasto.
+
+Kam recomienda ranking y línea de tiempo para cuentas pequeñas y deja el drama para el final; los demás formatos de la tabla son una adaptación.
+
+**Cómo usarlo:**
+- Producto nuevo o país nuevo: arranca en 1, 2 o 3, aunque la cuenta ya gaste mucho con otro producto. Cuando eso venda, baja un escalón.
+- Si nadie conoce el producto ni el ingrediente en Colombia, los escalones 1 y 2 están casi vacíos: arranca en el 3.
+- Es la experiencia de una persona con cuentas de EE. UU. No uses sus montos de gasto por nivel. Si los datos del usuario muestran que un drama ya le vende en frío, mandan sus datos.
+
+---
+
 ## Cheat sheet: qué decir según el nivel
 
 | Nivel | Estado mental | Tu trabajo | Apertura modelo |

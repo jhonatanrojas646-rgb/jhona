@@ -185,7 +185,7 @@ Lo que sí muestra la captura (Ads Manager, 18 sep–17 oct 2026):
 
 ## 7. Johnny Kam (07), Moe (09) y Founder Thoughts (08)
 
-- **Johnny Kam:** hilo sobre pasar de $5,5k a $50k de gasto diario en 90 días. Promete tres factores: matriz de "cubos de gasto vs. awareness", por qué lo "net-new" se vuelve dañino a cierto nivel de gasto y su checklist para analizar mercados nuevos. **El contenido está en un video de YouTube que no pude abrir** (el host no está permitido); solo tengo el resumen del tweet. Pendiente.
+- **Johnny Kam:** hilo sobre pasar de $5,5k a $50k de gasto diario en 90 días. Promete tres factores: matriz de "cubos de gasto vs. awareness", por qué lo "net-new" se vuelve dañino a cierto nivel de gasto y su checklist para analizar mercados nuevos. **El contenido está en un video de YouTube que no pude abrir** (el host no está permitido); solo tengo el resumen del tweet. **Resuelto el 8 dic: ver §24.**
 - **Moe (09):** imagen de "mejores marcas ecom para copiar anuncios". Solo es una lista de marcas en dos ejes; sin explicación. Útil como **lista de partida de marcas vecinas** (Resilia, Dr. Melaxin, Smooche, Ryze, Medicube, Koriderm, Lymphoria, Quasi, Primal Viking, Spartan, Dogfriendly Co…). Es la opinión de una persona, no una medición.
 - **Founder Thoughts (08):** resumen de un artículo de productividad ("The Lazy Genius"). Lo único aplicable a este proyecto: lista de **cosas que no haremos** y la regla **"a la tercera vez, plantilla"** → es la base del sistema automático.
 
@@ -235,7 +235,7 @@ No soy abogado ni conozco tu cuenta: **confirma tú las políticas actuales de M
 ## 10. Lo que falta / lo que no sé
 
 - Resultado real de los anuncios que Idan manda al editor.
-- El hilo completo de Luca y el video de Johnny Kam.
+- El hilo completo de Luca. (El video de Johnny Kam ya está en §24.)
 - Datos propios: tus anuncios, tus CPA, tu margen. Sin eso no podemos definir "ganador" para tu cuenta.
 - Si los formatos de Bogdan (largos) y de Volume (orgánicos) convierten en **Colombia con pago contra entrega**. Todas las fuentes son de EE. UU./Europa o de agencias.
 
@@ -436,3 +436,94 @@ Las copias mejoradas están en `conocimientos/skills/`. El commit anterior guard
 - **Ejemplos tuyos dentro de las skills:** necesito 2 o 3 copys o guiones que te hayan vendido, con su CPA, para cada skill de copy. Es lo que más mejora el resultado, según 17 y 18.
 - **Sección de correcciones por skill:** se llena con lo que me corrijas de aquí en adelante.
 - **Umbrales de métricas:** CTR 1,5 %, thumbstop 30 % y hold 35 % son de agencias de EE. UU. Hay que confirmarlos con tus datos de Meta.
+
+---
+---
+
+# PARTE 3 · 8 dic 2026 (noche, hora Colombia) · 2 fuentes nuevas y 1 pendiente resuelto
+
+Los 18 links de X del 6 y 7 de diciembre ya estaban en las carpetas 04 a 20, así que no se repitieron.
+
+## 22. VibeMarketer: 6 palancas para que la gente entre, se quede y cuente (21)
+
+Fuente: 7 láminas y el artículo completo. Está escrito para apps y cuentas de X, no para contraentrega. Dice que ha hecho crecer marcas de ecommerce, sin cifras.
+
+| Palanca | Qué afirma | Qué tan firme es | Para qué te sirve **[mi lectura]** |
+|---|---|---|---|
+| 1. Probar | La gente no hace clic si no sabe qué pasa después. Lo más fuerte va en la primera línea | Lo de que el inicio pesa "30 %" no trae fuente | Decir junto al botón qué pasa al pedir |
+| 2. Elegir | Caben unas 4 cosas en la cabeza. Más opciones estorban a quien no sabe qué quiere | Sólido con matiz: Chernev 2015 (99 observaciones, 7.202 personas). Otro metaanálisis de 2010 halló un efecto promedio casi nulo, o sea que depende del caso | Una sola acción por copy y por página |
+| 3. Desear | Se persigue lo que no es seguro. Subir como escalera y guardar una sorpresa | El "50/50" sale de laboratorio; aplicarlo a anuncios es extrapolar | Listas que escalan, con lo mejor anunciado al inicio y mostrado al final |
+| 4. Volver | Lo inconcluso empuja a terminarlo. No arrancar a la gente en 0 % | Sólido: metaanálisis de 2025. Corrige lo que decía tu skill (abajo) | Loops en video. En recompra, un plan de uso ya empezado |
+| 5. Quedarse | Un hábito tarda de 18 a 254 días, unos 66 en promedio. Se ata a un momento del día | Lally 2010, con 96 personas | Recompra: atar el producto al tinto o a la mesa de noche |
+| 6. Mostrar | Se comparte lo que deja bien parado a quien lo manda. Rabia, asombro y utilidad más; tristeza menos | Berger y Milkman 2012, artículos de prensa y no ventas | Solo contenido orgánico |
+
+**Corrección importante:** la skill storytelling-adictivo decía que recordamos mejor lo inconcluso (Zeigarnik). El metaanálisis de Ghibellini y Meier (2025) concluye que eso no tiene validez universal, y que lo que sí se sostiene es el impulso de *retomar* lo interrumpido (Ovsiankina). Los loops siguen sirviendo para retener, no para que recuerden la marca. Leí el resumen del estudio, no el texto completo.
+
+**No entró a ninguna skill:** hábito, recompra y progreso ya empezado. Son de posventa y ninguna de estas skills trata eso. Queda como idea para tus mensajes de WhatsApp después de la entrega.
+
+Fuentes revisadas: [Ghibellini y Meier 2025](https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html), [Chernev 2015](https://www.kellogg.northwestern.edu/academics-research/research/detail/2015/when-product-assortment-leads-to-choice-overload-a-conceptual/), [Scheibehenne 2010](https://abcwest.cogs.indiana.edu/pmwiki/pdf/scheibehenne.options.2010.pdf), [Berger y Milkman 2012](https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf).
+
+## 23. Addy Osmani, resumido por Founder Thoughts: escribir bien con o sin IA (22)
+
+**Idea central:** la IA resuelve la mecánica. Lo que no puede poner es lo tuyo: lo que pasó, lo que mediste, en qué te equivocaste y qué defiendes. Si solo pones el prompt, sale el mismo texto que le sale a cualquiera.
+
+**Lo que se puede usar como prueba:**
+1. **Un lector:** qué sabe bien, qué sabe mal y qué le falta. El texto vive en ese hueco.
+2. **Una idea que se pueda discutir.** Un tema se riega; una afirmación obliga a convencer.
+3. **Prueba de pegar:** si el párrafo cabe en el artículo de otro, es relleno.
+4. **Prueba del conector:** meter "porque", "aunque" o "así que" entre dos frases cortas. Si ninguno encaja, no había relación.
+5. **Fuente con nombre,** nunca "estudios demuestran".
+6. **Reescribir es reordenar:** subir la idea real, quitar la parte de la que uno está más orgulloso y devolver la vida que se perdió al recortar.
+7. **Arranque:** dato, escena, número, afirmación o pregunta. **Final:** un punto concreto y parar.
+
+**Límites:** es la práctica de una persona y guías de estilo clásicas, sin estudios. Habla de artículos, no de anuncios. En un copy el final sí lleva llamado a la acción.
+
+**[mi lectura]** Refuerza lo pendiente de §21: lo que más falta en tus skills de copy son tus ejemplos que vendieron, con su CPA. Ninguna regla reemplaza eso.
+
+## 24. Johnny Kam: de 5.500 a 49.500 USD diarios en 90 días (07, pendiente resuelto)
+
+Fuente: video de 17:50 con subtítulos automáticos y sus láminas. Las cifras son suyas y de un solo cliente, sin verificar.
+
+**Factor 1, la matriz de consciencia.** Mientras más consciente el público, más fácil convertirlo y menos gasto aguanta. Su error más visto: cuentas pequeñas haciendo dramas y canciones para público inconsciente, donde compiten con Resilia o Lymphoria. Los gigantes ya educaron ese mercado; la cuenta pequeña debe recoger a los que ya están buscando, con ranking y línea de tiempo.
+
+| Nivel | Gasto diario que le asigna (USD, EE. UU.) |
+|---|---|
+| Inconsciente | 30.000 a 100.000 |
+| Síntoma | 10.000 a 30.000 |
+| Causa | 10.000 a 20.000 |
+| Alternativas | 5.000 a 10.000 |
+| Mecanismo | 3.000 a 5.000 |
+| Producto | 500 a 3.000 |
+| Marca | sin cifra |
+
+**Factor 2, iterar.** Hacia 20.000 o 30.000 USD diarios, sacar solo ideas nuevas sube costos y baja el acierto. Un ganador se exprime de tres formas:
+- **Volver a contar la historia:** formato, narrador, historia, público o versión para gente más tibia.
+- **Recortar el inicio:** tomas nuevas, primera línea nueva, el pico al segundo 0 u otro editor.
+- **Cambiar ingredientes:** cara, lugar, voz o idioma.
+
+**Factor 3, abrir un mercado nuevo.** No inventar: ir donde otros ya gastan. Probar 4 mecanismos en un mismo formato ganador. Arrancar otra vez por el público más consciente, porque un mercado nuevo es como una marca nueva.
+
+**Choque con otras fuentes [mi lectura]:**
+- **Contra Bogdan (§4) y EVOLVE (§14):** ellos empujan el drama y la historia. Kam no dice que no funcionen, dice que no son lo primero.
+- **Contra tu referencia de niveles de consciencia:** dice que la oportunidad está en el 80 % inconsciente. Dejé las dos cosas: una dice dónde hay más gente y la otra en qué orden atacarla.
+- **Colombia:** si nadie conoce el producto ni el ingrediente, los niveles fáciles están casi vacíos. Ahí el arranque es el público que ya probó otras soluciones.
+
+## 25. Qué cambió en tus skills (parte 3)
+
+| Skill | Qué se agregó | Fuente |
+|---|---|---|
+| escritura-humana-espanol (nueva en el repo) | Sección "El fondo antes que la forma" y 4 preguntas más en la revisión final | 23 |
+| copys-meta-dropshipping | La idea del copy en una oración, una sola acción, qué pasa después del clic y prueba de pegar | 22, 23 |
+| copys-tiktok-dropshipping | Solo la prueba de pegar para la descripción | 23 |
+| storytelling-adictivo | Corrección de Zeigarnik, lista en escalera y emociones que se comparten (orgánico) | 22 |
+| brief-videos-editor | 5 cambios baratos para un ganador y versión para público tibio | 24 |
+| desarrollo-producto-dropshipping | Orden de ataque por consciencia y 4 mecanismos en un formato | 24 |
+| landing-dropshipping-colombia (en el Mac, no en este repo) | Una sola decisión y qué pasa al tocar el botón | 22 |
+
+Los .zip actualizados están en `entregas/skills-2026-12-08-parte3/` y reemplazan a los de `skills-2026-12-09/`.
+
+## 26. Lo que sigue pendiente
+
+- **TikTok `vt.tiktok.com/ZSsEFRgrA`:** desde el Mac el enlace sí resuelve, pero TikTok pide iniciar sesión por contenido sensible. Falta que Jhonatan diga de qué trata o pase el video.
+- Los dos ajustes de la skill de TikTok ("Escena, no resumen" y "¿El video la cumple?"): no se tocaron, esperan confirmación.
+- Ejemplos propios con CPA, correcciones con fecha y umbrales de Meta: igual que en §21.

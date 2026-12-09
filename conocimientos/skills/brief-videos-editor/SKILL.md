@@ -90,6 +90,13 @@ Para **cada ad ganador**, genera el número de variaciones pedido (default 3). R
   7. **Mecanismo:** otra razón verdadera de por qué funciona.
   8. **Nicho más angosto:** de "dolor de cuello" a "dolor de cuello en quienes duermen de lado".
   9. **Nicho más amplio:** de "dolor de cuello" a "despertar descansado".
+- Además de los 9 ejes hay **5 cambios baratos**, que casi siempre salen del material que ya existe. Úsalos primero cuando el ad ya vende y se está cansando:
+  1. **Tomas nuevas al inicio, mismas palabras:** se cambia solo lo que se ve en los primeros segundos.
+  2. **Arrancar por el mejor momento:** se mueve al segundo 0 la parte más fuerte del video. Si el usuario tiene la curva de retención, es donde menos gente se va; si no, pregúntale cuál es o propón una y dilo.
+  3. **Otro narrador:** la misma historia contada por otro personaje (el esposo, la hermana, la amiga que no creía). Cambian el punto de vista y las frases, no los hechos.
+  4. **Otra voz:** mismo guion palabra por palabra con otra voz en off.
+  5. **Otro editor:** el mismo brief a otra persona, si el usuario tiene más de un editor.
+- **Versión para quien ya conoce el producto:** del mismo ganador se puede sacar una más directa, con el producto y la oferta desde el inicio. Cuenta como una variación.
 - Escribe cada variación como **instrucción directa al editor**, con este nivel de detalle:
   - Qué se mantiene ("mismo guion", "misma estructura")
   - Qué se cambia exactamente ("cambiar la modelo por una doctora", "voz en off masculina")

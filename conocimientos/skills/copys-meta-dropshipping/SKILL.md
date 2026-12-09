@@ -67,6 +67,7 @@ Si el usuario ya pasó producto + dolor + avatar, NO preguntes más. Lo que falt
    - Lo que cuesta esperar: otro mes con lo mismo.
    No uses contadores falsos ni "últimas unidades" si no es verdad.
 9. **Prueba y oferta reales** listas para el cierre.
+10. **La idea del copy en una oración.** Antes de escribir cada copy, resume lo que sostiene en una oración que alguien podría discutir ("la mancha vuelve porque la crema solo trabaja por encima"). "Crema para manchas" es un tema y no sirve. Un copy lleva una sola idea, sale del mecanismo del punto 1 y tiene que ser verdad para el producto.
 
 ### Nivel de consciencia del público → tipo de copy
 
@@ -116,6 +117,8 @@ Si el usuario no tiene creativos validados o va a usar imagen estática, sube a 
 - El cierre escrito coincide con el botón: con Comprar ahora el texto cierra con "Pídelo hoy" o "Toca Comprar ahora"; con Más información cierra con "Conoce…" o "Mira cómo funciona".
 - Si los creativos ya están validados, el test es de copy: mismo botón dentro de cada conjunto para que la única variable sea el texto.
 - Siempre incluir el link del producto cuando el usuario lo da.
+- **Una sola acción por copy.** No se pide comprar, escribir al WhatsApp y seguir la página en el mismo texto.
+- **Que sepa qué pasa después del clic.** Quien no sabe qué sigue, no toca el botón. En copys que cierran con oferta, dilo en una línea con los pasos reales de la tienda ("Llenas tus datos, te llega a la casa y ahí pagas"). No agregues pasos ni tiempos de entrega que el usuario no haya confirmado.
 
 ## Paso 3: estructuras
 
@@ -221,6 +224,8 @@ Lee solo la primera línea de cada copy y contesta:
 5. ¿Un cliente diría esas palabras en voz alta?
 
 Si alguna respuesta es no, reescribe esa primera línea.
+
+Después pasa el copy completo por la **prueba de pegar**: cambia el nombre del producto por el de un competidor. Si el texto sigue funcionando igual, es genérico. Métele el mecanismo, la escena o el dato que solo le sirve a este producto.
 
 ## Referencia
 
