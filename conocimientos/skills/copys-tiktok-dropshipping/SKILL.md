@@ -32,6 +32,12 @@ Antes de escribir, asegúrate de tener (si falta algo crítico, pregúntalo en *
 
 Si el usuario ya pasó producto + ángulo + público, **NO preguntes nada más**. Procede directo.
 
+### Si hay videos, la descripción sale del video
+
+- **Si el usuario indica la carpeta de los videos o ya la dio en la conversación:** antes de escribir, lee la transcripción de cada video (suelen estar en `trabajo/transcripciones/` dentro de la carpeta del producto). Si no existe, transcríbelo. Escribe las descripciones **para ese video**, con su misma promesa y sus mismas palabras, y entrégalas agrupadas por nombre de archivo. La cantidad por defecto es por video.
+- **Si el video promete algo que las políticas de TikTok no dejan escribir,** conserva la idea y suaviza las palabras.
+- **Si no hay videos o no puedes abrirlos** (por ejemplo, en el chat de claude.ai), usa la transcripción que pegue el usuario. Si tampoco hay, trabaja con producto y ángulo y avisa en una línea que no pudiste comprobar que la descripción coincida con el video.
+
 Por defecto entrega **5 copys**, salvo que pidan otra cantidad.
 
 ## La regla de oro: el presupuesto de caracteres
@@ -66,7 +72,7 @@ Si falta una de las tres, el gancho queda flojo.
 ### Escena, no resumen
 
 - Muerto: "Antes vivía cansada todas las tardes."
-- Vivo: "Me desperté a las 2 de la tarde con la cara sobre el teclado y el tercer tinto ni había hecho efecto."
+- Vivo: "Me dormí sobre el teclado a las 2 de la tarde, y eso que ya iba por el tercer tinto del día." (92)
 
 El gancho vivo abre en un momento concreto de cambio, sin contexto previo.
 
@@ -218,7 +224,7 @@ Lee cada copy como alguien que no conoce la marca y va bajando rápido:
 2. ¿Está claro para quién es?
 3. ¿Hay tensión o es solo un tema?
 4. ¿La promesa es concreta?
-5. ¿El video la cumple?
+5. ¿El video la cumple? Compruébalo con la transcripción, no de memoria.
 
 Si hay que explicar el gancho para que se entienda, no pasa.
 

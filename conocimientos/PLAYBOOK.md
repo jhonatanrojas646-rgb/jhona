@@ -525,5 +525,5 @@ Los .zip actualizados están en `entregas/skills-2026-12-08-parte3/` y reemplaza
 ## 26. Lo que sigue pendiente
 
 - **TikTok `vt.tiktok.com/ZSsEFRgrA`:** desde el Mac el enlace sí resuelve, pero TikTok pide iniciar sesión por contenido sensible. Falta que Jhonatan diga de qué trata o pase el video.
-- Los dos ajustes de la skill de TikTok ("Escena, no resumen" y "¿El video la cumple?"): no se tocaron, esperan confirmación.
+- **Resuelto:** los dos ajustes de la skill de TikTok. El ejemplo de "Escena, no resumen" ya cabe en una descripción, y cuando hay carpeta de videos la descripción sale de la transcripción de cada uno.
 - Ejemplos propios con CPA, correcciones con fecha y umbrales de Meta: igual que en §21.
