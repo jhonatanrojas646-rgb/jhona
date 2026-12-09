@@ -35,7 +35,12 @@ Si el usuario ya pasó producto + ángulo + público, **NO preguntes nada más**
 ### Si hay videos, la descripción sale del video
 
 - **Si el usuario indica la carpeta de los videos o ya la dio en la conversación:** antes de escribir, lee la transcripción de cada video (suelen estar en `trabajo/transcripciones/` dentro de la carpeta del producto). Si no existe, transcríbelo. Escribe las descripciones **para ese video**, con su misma promesa y sus mismas palabras, y entrégalas agrupadas por nombre de archivo. La cantidad por defecto es por video.
-- **Si el video promete algo que las políticas de TikTok no dejan escribir,** conserva la idea y suaviza las palabras.
+- **Si la transcripción es una canción o no habla del producto,** la promesa está escrita en pantalla. Saca fotogramas cada 2 segundos, míralos y trabaja con ese texto. Nunca escribas a partir de la letra de la canción. Si el video sí tiene voz, mira igual los fotogramas para saber qué se ve y qué dice la pantalla.
+- **Si dos videos tienen el mismo guion,** júntalos y entrega una sola tanda para los dos, mencionando solo lo que se ve en ambos. Entre videos distintos no repitas la misma frase de arranque ni el mismo remate ("mira esta…").
+- **No inventes hechos del video ni testimonios.** Si hablas en primera persona, lo que cuentas tiene que salir en ese video. Si necesitas una escena que no sale, escríbela en segunda persona ("Te sueltas el botón del jean debajo de la mesa").
+- **Si el video promete algo que las políticas de TikTok no dejan escribir,** conserva la idea y suaviza las palabras. Si no se puede suavizar sin cambiarla ("quema grasa"), usa otra promesa del mismo video.
+- **Si el video afirma un dato que la ficha no confirma** ("sin azúcar", "sin cafeína"), no lo pongas en la descripción.
+- **Avisos:** después de las listas, una línea por cada video que tenga en la voz o en pantalla una frase que TikTok pueda rechazar o un dato sin confirmar. La descripción limpia no arregla el video.
 - **Si no hay videos o no puedes abrirlos** (por ejemplo, en el chat de claude.ai), usa la transcripción que pegue el usuario. Si tampoco hay, trabaja con producto y ángulo y avisa en una línea que no pudiste comprobar que la descripción coincida con el video.
 
 Por defecto entrega **5 copys**, salvo que pidan otra cantidad.
@@ -169,11 +174,11 @@ Además de los copys, genera **5 variaciones** de título de producto. Reglas:
 
 Ejemplo de las 5 variaciones para "Rainbow Light":
 ```
-1. Rainbow Light - Apoya la energía (33)
-2. Rainbow Light - Más enfoque cada día (37)
-3. Rainbow Light - Para la calma diaria (37)
-4. Rainbow Light - Vitalidad natural (34)
-5. Rainbow Light - Tu día con más foco (36)
+1. Rainbow Light - Apoya la energía (32)
+2. Rainbow Light - Más enfoque cada día (36)
+3. Rainbow Light - Para la calma diaria (36)
+4. Rainbow Light - Vitalidad natural (33)
+5. Rainbow Light - Tu día con más foco (35)
 ```
 
 ## Estructura de salida (entregar SIEMPRE así)
@@ -195,7 +200,8 @@ Ejemplo de las 5 variaciones para "Rainbow Light":
 ```
 
 - Numerados, uno por línea, con el conteo de caracteres al final.
-- Sin explicación larga antes ni después de la lista (máximo 1 línea de intro).
+- Si hay varios videos, los títulos van una sola vez y la lista de copys se repite con el nombre de cada archivo encima.
+- Sin explicación larga antes ni después de la lista (máximo 1 línea de intro). Los avisos por video sí van.
 - Si el usuario lo pide, agrega debajo de cada copy una nota de 1 línea explicando qué palanca usa.
 
 ## Cierre del mensaje
@@ -224,7 +230,7 @@ Lee cada copy como alguien que no conoce la marca y va bajando rápido:
 2. ¿Está claro para quién es?
 3. ¿Hay tensión o es solo un tema?
 4. ¿La promesa es concreta?
-5. ¿El video la cumple? Compruébalo con la transcripción, no de memoria.
+5. ¿El video la cumple? Compruébalo con lo que dice la voz o el texto en pantalla, no de memoria.
 
 Si hay que explicar el gancho para que se entienda, no pasa.
 
