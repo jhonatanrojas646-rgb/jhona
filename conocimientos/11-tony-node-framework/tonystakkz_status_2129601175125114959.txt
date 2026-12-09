@@ -1,0 +1,132 @@
+AUTOR: Tony (@Tonystakkz) likes 87 guardados 138
+
+https://x.com/i/article/2129407245850923008
+
+ARTÍCULO: How to Find Untapped Winning Meta Ads as a Creative Strategist in 2027 (Using This Simple Framework)
+When I was a child, I knew I was different from most people. 
+
+If there was one thing that made me different, it was rationality, just having common sense.
+And when I look at how creative strategists find winning ads, they have no rationality. It's the same shit every time.
+They will:
+1. open the same spy tools
+1. filter by the same competitors
+1. sort by the same days running
+1. save the same winners to their swipe files
+The tools are good, but when everyone searches the same places the same way, everyone finds the same ads, so the whole market ends up running the same thing. YOU'RE FUCKED.
+[media]
+So I built a simpler way to do it instead. It's called the Node Framework, and I use it to map out a whole niche so I don't miss the winners everyone else scrolls straight past.
+I'm not going to promise you'll build Rome in a day. 
+
+Most claims you read online are bullshit and I don't build my life around them. 
+
+But by the end of this you'll have a repeatable system for finding winning ads that goes further than just using ad tools.
+Here's how it works.
+## What a node tree actually is
+In computer science there's an algorithm called depth-first search. It's the same idea web crawlers use to work through websites link by link without missing a page.
+You start at the top, which is called the root. You pick one path and go as deep down it as you can. 
+
+At each node you ask one question, is there anything left to explore here? 
+
+If there is, you keep going. 
+
+If there isn't, you step back one level and move on to the next node.
+
+You will eventually go through every node until there's nothing left.
+
+Here it is below.
+[media]
+The reason this matters for ads is simple. Spy tools are brilliant at showing you what's winning in the places you already look. What they don't do is tell you where else to look, so most people become comfortable by staying in their own niche and massaging their competitors' backs.
+
+The Node Framework forces you to go down every branch, which is where the winners are hiding.
+
+Almost nobody does this. 
+
+And I'll promise you one thing, do it properly once and you'll find ads nobody in your niche is running.
+## The node tree for Meta ads
+Here's how I set the nodes up for a brand. Say the client sells skincare.
+1. The root is your niche, skincare in this case.
+1. The first branches are adjacent niches. These aren't just similar products, they're niches where the buyer thinks the same way. A skincare buyer cares about looking after themselves, so supplements, haircare and fitness apparel all sell to the same kind of person.
+1. Under each niche go the search terms. Ten to twenty keywords you'll type into your ad spy tool, like gut health, collagen or morning routine.
+1. Under each search term go the brands. You open the ones that are clearly running a lot of ads.
+1. Under each brand go their ads. You go through their active ads and save the winners.
+[media]
+Then you step back. When a brand's done, you open the next brand. When a search term runs dry, you move to the next term. When the niche is done, you move to the next niche.
+You don't stop at the first good ad you see. You stop when there's nothing left to explore.
+For search terms, think about what the buyer is dealing with, not what the product is. That means problems like bloating or acne, desires like glowing skin or more energy, ingredients like collagen or magnesium, and routines like a morning routine or night routine. Those are the words brands actually put in their ads, so they're the words that pull up the brands that are spending.
+## Use your spy tools inside the Node Framework
+This isn't the Node Framework versus spy tools. You use both.
+The Node Framework is the plan, it tells you where to look and makes sure you don't skip a branch. The spy tool is how you search faster inside each branch, filtering by days running, saving winners to boards and tagging them.
+Most people only have the tool, so they keep searching the same corner of the market. When you start using the Node Framework, the same tool takes you into niches your competitors never open.
+And this is why it works. When you find a winner in an adjacent niche, you're not guessing anymore. That angle has already been tested on the same kind of buyer, with real money, for months. You still run it for your brand, because that's the job, but you're starting from something proven instead of starting from zero.
+## How to spot a winner when Meta won't show you the numbers
+Meta doesn't tell you how well another brand's ad is doing. The Ad Library shows you every ad, winners and losers mixed together, with no results attached.
+So you judge an ad by what the brand is doing with it, because most brands switch off ads that don't make money and keep paying for the ones that do.
+These are the signals I look at:
+- How long it's been running. As a rule of thumb, 30 days is a good sign and 60 days or more is a strong one.
+- How that compares to the brand's normal. If most of their ads die within a week and one has been live for three months, that's your outlier. This matters more than the number on its own.
+- How many versions there are. When the Ad Library shows lots of ads using the same creative, the brand is putting money behind it.
+- Iterations. If the brand keeps launching new ads with the same angle or concept, just with new hooks or new creators, that concept is winning, because brands don't keep paying to remake a loser.
+[media]
+One warning though. A long run time on its own can lie, because some brands just forget to turn ads off or run them on a tiny budget. So I only trust an ad when it hits at least two of these at once, like 60 days live with ten versions running. One signal by itself is weak.
+## Where the untapped winners actually are
+This is the part most people miss. Some of the best ads for your brand aren't in your niche at all, they're in the niches next to it.
+If you only look at your direct competitors, you end up making the same ads they're making. Everyone's copying everyone and the whole niche starts to look identical.
+But once you've gone through a few adjacent niches, you start seeing patterns. The same hook keeps winning for a supplement brand, a haircare brand and a fitness apparel brand, and nobody in skincare has tried it yet. That's an untapped winner. It's already proven with the same kind of buyer, it just hasn't reached your niche.
+My rule is three. When the same angle is winning in three or more adjacent niches, it's not luck anymore, it's what this buyer wants.
+[media]
+This matters more now than it used to. Meta's newer system rewards ads that are actually different from each other, and small tweaks to the same idea get treated like one ad. So bringing in a proven concept from another niche gives you something genuinely new to test, not another version of what everyone's already running.
+## Break every winner down
+Finding a winning ad is only half the job. What you actually want to know is why it won, because that's the part you can take back to your brand.
+So every winner I save gets broken down into five things:
+- Topic, what the ad is about, like bloating or low energy.
+- Angle, the reason the viewer should care, like "you've tried everything and nothing's worked."
+- Concept, the idea that carries the angle, like a before and after, or a list of things someone stopped doing.
+- Hook, the first line or the first three seconds.
+- Format, UGC, founder to camera, static, a podcast clip and so on.
+[media]
+On its own, one breakdown doesn't tell you much. But after twenty or thirty winners across a few niches, you'll see the same angle or concept winning again and again for different products. That's when you stop copying ads and start understanding what this kind of buyer responds to.
+So the pattern is what you're actually looking for. The ad itself doesn't matter that much, it's the angle underneath it that nobody in your niche has picked up on yet.
+Say you're doing skincare. You find a supplement brand that's had "I tried everything for my bloating" running for 90 days with ten versions. Then you see the same "I tried everything" angle working for a haircare brand and a fitness apparel brand. Nobody in skincare is running it. So you make "I tried everything for my acne" and keep the before and after. It's the same angle, you've just made it for skincare, and you already know this kind of buyer likes it because it's working in three other niches.
+## Any node can become a new root
+And it doesn't stop there. When you find a winner, the search doesn't end.
+Every angle or concept you break down can become a new root, with its own nodes underneath it. Take "I tried everything" from the example above. Make that the root, search the phrase in your spy tool, and you'll see every niche it's winning in, the brands running it and how long they've had it live. Then look for the niche where it's missing. If that's yours, you've found your untapped winner from the other direction.
+Concepts work the same way. If a "day 1 vs day 30" timeline is winning for hair loss and joint pain, make the timeline the root and check which niches haven't tried it yet.
+It also shows you when something's crowded. If an angle is already running in every niche, yours included, there's no gap left, so you move on.
+So the Node Framework never really runs out, because every winner you find is the start of your next search.
+## How people break it
+The method works. When it doesn't, it's always one of these, so here's how people break it and how you avoid it.
+- Forgotten ads. Some brands just never switch anything off, so every ad on their page looks like a winner. If everything's been running for months, the run time tells you nothing about that brand.
+- Tiny budgets. An ad can run for 90 days on a few dollars a day. That's why you look for versions and iterations too, not run time alone.
+- Big brands with thousands of ads. Don't try to go through all of them. Stick to active ads and start with the ones that have the most versions.
+- Copying instead of translating. A hook that works for a protein powder won't work word for word for a face serum. You take the angle and the concept, then rebuild it for your product.
+- Going too wide. Adjacent means the buyer thinks the same way, not that the product's vaguely related. If you can't explain why the buyer overlaps in one sentence, it's not adjacent.
+## Start using the Node Framework today
+You can do this with whatever spy tool you already use and a Google Sheet.
+1. Write down your niche and five adjacent niches where the buyer thinks the same way.
+1. Pick the closest one and come up with ten search terms for it.
+1. Search the first term, open the first brand that's clearly running a lot of ads, and go through every active ad on their page.
+1. Save anything that hits at least two winning signals, with the link, how long it's run and what the hook is.
+1. When that brand's done, step back and open the next one. When the search term's done, move to the next term.
+The sheet I use
+Set up these columns before you start, one row per winner:
+[media]
+Start small
+1. Pick one adjacent niche.
+1. Choose three search terms.
+1. Open five brands.
+1. Save every ad that hits at least two winning signals.
+1. Break down your best two.
+That's enough to save your first winners from outside your niche. Do it in three niches and you'll start seeing the patterns nobody else in your niche has spotted.
+## How to make it fast
+Doing all of this by hand every single time would take forever. You don't need to.
+1. Build your nodes once. Your niche and your adjacent niches barely change. Write them down once and reuse the same nodes every week, so you're only ever adding new search terms and brands.
+1. Let the spy tool do the digging. The nodes tell you which branch you're on. Inside that branch, filter by days running and versions so you only look at ads that already pass the signals.
+1. Give every session a limit. One niche, a few search terms, a set number of brands. When time's up you pause, and next time you pick up from the same branch, because the nodes show you where you were.
+1. Hand the boring part to an AI agent. An agent with a browser can run the searches for a branch, open the brands and log the long-running ads into your sheet while you do something else. Check what it saves, because agents can misread a page, and do the breakdown yourself, that's the part that needs your judgement.
+1. Do your market research on purpose. If you can, call your own customers, it's the best source there is because nobody else can see what they tell you. After that it's Facebook groups, Amazon reviews and the comments on your competitors' ads. Go in looking for something specific and drop what you find into the angle column, instead of scrolling and hoping.
+Less time searching means more time testing. More good tests is how brands find their next winner faster, and how creative strategists get clients better results, which is what gets them paid.
+Not shitting in the toilet for 5 hours scrolling Reels.
+The first time takes longer while you learn it. After that, it's quick, because you always know exactly where to look next.
+While most people doom scroll, you can use the Node Framework to find untapped winning ads.
+
+Hope this helped...

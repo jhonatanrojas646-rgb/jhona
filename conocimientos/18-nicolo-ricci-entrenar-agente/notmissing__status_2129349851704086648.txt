@@ -1,0 +1,87 @@
+AUTOR: Nicolò Ricci (@notmissing_) likes 16 guardados 16
+
+The complete guide to training your AI agent to be good at anything, with the prompt I use included https://x.com/i/article/2129216539102744576
+
+ARTÍCULO: How to train AI agents to be good at anything
+Your AI knows a bit about everything but not about how you want things, how to match it to your style and to be original...
+So it writes and does things like everyone else's and gives you the same generic answers it gives everyone...
+I'd fix that the same way I'd train a new hire:
+> show it how you do the task
+> give it your best examples
+> correct it while it's working
+Until it learns exactly how to do it..
+Save that as a skill and it does the task your way in every chat after
+Do this for each task that matters and your AI gets good at anything you need, and you can keep updating it with corrections
+This article includes:
+-  how training works
+- how to do it step by step
+- the different methods
+- what to use it for
+[media]
+## 1. How training works
+[media]
+Training your AI basically just means you write down how to do a task and let it work on it. Then you correct its mistakes, and at the end you turn it into a skill so it remembers what it did wrong
+So next time you give it the same task, the results are a lot closer to what you want than before
+The skill is like the handbook you'd give a new employee:
+> what the task is and when to do it
+> how you do it, step by step
+> 2 or 3 examples of it done well
+> the mistakes to avoid
+You save it and after that, every time you ask for that task, your AI pulls out the right handbook and follows it. You can have dozens and it only opens the one it needs
+[media]
+## 2. Where to find them
+[media]
+Claude and ChatGPT use the same open format (Agent Skills), so a skill you build in one can be installed in the other
+[media]
+## 3. How to train it
+1. Pick one task
+Start with something you do every week and keep explaining to AI. One task per skill
+2. Teach it
+There are 3 ways to do this. Pick the one that fits the task:
+[media]
+Way 1: turn a good chat into a skill (fastest)
+Use this when you've already corrected the AI until it got something right. That chat holds every fix you made, so don't let it go to waste. Paste this at the end of it:
+[media]
+Way 2: build it from scratch
+Use this for work you know by heart but never gave to AI. Just ask for a skill and describe how you do the task. Claude and ChatGPT both have a built-in skill creator that kicks in, asks you questions about your process, and writes the skill for you
+The more detail you give, the better. Explain it like you would to someone who has never done the job
+Way 3: record your screen
+Use this for tasks that are mostly clicking around, like filling in a spreadsheet or pulling a report.
+> open Cowork in Claude for Mac
+> click "+" and pick "Record a skill"
+> do the task once, talking through why you do each step
+> click "Done" and save the skill Claude suggests
+> Heads up: this only works in the Claude app on a Mac, and you need a paid plan (Pro, Max, Ultra or Team). Close anything private before you start, because it records everything on your screen.
+3. Give it your best examples
+Attach 2 or 3 examples of work you're happy with. This one is pretty important and will give you a better result than any rule you give
+4. Correct it and update the skill
+The first version won't be perfect, and that's fine. When the output is off, fix it and tell it: "Update the skill so this doesn't happen again."
+> One tip: write the skill's description like a trigger, for example "Use when I paste meeting notes." It's the only part the AI reads before deciding to use the skill
+[media]
+## 4. What to use it for
+[media]
+A task is worth training your AI on when:
+> you do it every week or more
+> you can tell good output from bad in a few seconds
+> you keep giving the AI the same instructions
+Skip it for one off tasks, or for things the output is supposed to be a lot different each time
+Some of the most popular skills people use right now:
+1. Animations and video (Remotion): Claude makes videos with code, so you can describe a clip and get an animated video back. One of the most installed video skills
+1. AI slop remover (Humanizer): rewrites anything AI wrote so it stops sounding like AI. Over 33K stars on GitHub
+1. Websites that don't look AI-made (frontend-design): Anthropic's own design skill, with over 1M installs
+1. Grill me: before you build anything, it questions your plan until the holes show up. Over 1.7M installs
+1. Ads and copywriting: the most installed skill in the marketing category. Feed it your best ads and it writes new ones in the same style
+1. Reel editing: cutting pauses, adding captions, pacing. Nobody edits the same way, so this one is best trained on your own edits
+You can install the popular ones in a minute, then train them on your own examples so they work your way
+[media]
+## Summary
+> your AI is generic until you train it on how you work
+
+> training = show it the task, give it examples, correct it, save it as a skill
+
+> 3 ways to teach it: turn a good chat into a skill, build one from scratch, or record your screen
+
+> every time it gets something wrong, update the skill
+
+> start with one task you do every week, then add the next
+Do this for a few weeks and your AI starts doing the work the way you would

@@ -61,6 +61,8 @@ Sigue las fases en orden. No saltes a la Fase 2 sin completar la 1, ni a la 3 si
    - Si hay 0 anuncios → producto sin validar; advertir al usuario.
    - Si hay 5+ tiendas con anuncios viejos → producto saturado; advertir y ofrecer alternativa de ángulo.
 
+   - **Además, mira fuera de la competencia directa.** Carga `references/nodos_y_desglose.md` y recorre al menos un nicho vecino, donde el comprador piensa igual, con 3 términos y 5 marcas. Guarda solo los anuncios que cumplen dos señales de ganador a la vez. Desarma los 2 mejores con la ficha de 1 página: quién, creencia, dolor, quién trae el producto, por qué esto sí y por qué hoy. Un ángulo que gana en 3 nichos vecinos y nadie usa en el tuyo es el hueco más fuerte que puedes reportar.
+
 3. **Google Trends.** Buscar el término en Colombia, últimos 12 meses. Reportar:
    - Tendencia (subiendo, plana, bajando).
    - Picos estacionales (ej. diciembre para regalos, enero para fitness).
@@ -131,6 +133,13 @@ Si el veredicto es **rojo** (mercado saturado sin hueco, o sin demanda, o con pr
    - **Por estrato/región:** estrato 3 Bogotá vs. estrato 4 Medellín vs. estrato 3 Costa.
    - **Por etapa de vida:** mamá joven con hijos pequeños vs. mujer 40+ con hijos adolescentes vs. adulto mayor cuidando padres.
    - **Por instinto LF8 dominante:** uno movido por aprobación social vs. uno por protección de seres queridos vs. uno por libertad del miedo.
+   - **Por deseo central y capa (David Shamon):** se elige el deseo central del producto, que es uno de seis: salud, pareja o sexo, estatus, pertenencia, control o comodidad. Cada avatar lo cruza con una capa distinta:
+     - Conducta o solución fallida: "Ya hice dieta de la sopa y nada".
+     - Experiencia que lo disparó: "Me preguntaron si estaba embarazada".
+     - Emoción: "Me da pena quitarme la camiseta en el paseo de olla".
+     - Demografía: "Tengo 38 años y tres hijos".
+
+     Es la forma más directa de que salgan tres avatares distintos y no tres versiones del mismo. Además deja listo el test: se mantiene el ángulo y el formato ganadores y el sub-avatar es la única variable.
 3. Para cada avatar, llenar **todos los bloques** de la plantilla:
    - **Identidad base:** nombre, edad exacta, ciudad, estrato, estado civil, hijos, ocupación, ingreso mensual aprox.
    - **Instinto LF8 dominante + secundario** con justificación.
@@ -176,6 +185,7 @@ Estos archivos NO se cargan automáticamente al disparar la skill. Se cargan cua
 | Archivo | Cargar cuando… |
 |---|---|
 | `references/investigacion_mercado.md` | Inicia Fase 1 (cómo usar Meta Ads Library, Google Trends, reviews) |
+| `references/nodos_y_desglose.md` | Fase 1, paso 2 (buscar ganadores en nichos vecinos y desarmarlos) |
 | `references/formula_hormozi.md` | Inicia Fase 2 (aplicación de la fórmula al contexto colombiano) |
 | `references/construccion_avatares.md` | Inicia Fase 3 (LF8, 3 niveles de dolor, plantilla completa) |
 | `references/angulos_venta.md` | Final de Fase 1 (diagnóstico Schwartz) y Fase 2 (elegir ángulo) |

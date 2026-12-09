@@ -54,6 +54,38 @@ El cerebro decide en milisegundos si sigue scrolleando. Un buen gancho activa un
 
 Toca **una sola** de estas por copy. Mezclar varias diluye el gancho.
 
+### La fórmula que revisa cada gancho
+
+**Persona + tensión + promesa.**
+- **Persona:** para quién es, dicho en voz alta.
+- **Tensión:** el hueco, el riesgo, la sorpresa o la historia a medias.
+- **Promesa:** lo que gana si se queda, y que el video sí cumple.
+
+Si falta una de las tres, el gancho queda flojo.
+
+### Escena, no resumen
+
+- Muerto: "Antes vivía cansada todas las tardes."
+- Vivo: "Me desperté a las 2 de la tarde con la cara sobre el teclado y el tercer tinto ni había hecho efecto."
+
+El gancho vivo abre en un momento concreto de cambio, sin contexto previo.
+
+### Regla 80/20
+
+Da el 80 % del contexto para que se entienda qué está en juego y guarda el 20 % para que tenga que quedarse. Si el gancho dice el producto y toda la explicación, ya no hay nada que esperar. Si es tan vago que no se entiende, también se van.
+
+### El gancho según cuánto sabe la persona
+
+| Qué sabe | Qué abre el gancho | Ejemplo |
+|---|---|---|
+| No sabe que tiene el problema | Escena humana o tensión familiar, el producto después | "Mi suegra me estaba ajustando el vestido y se quedó callada." |
+| Siente que algo anda mal | El síntoma con nombre concreto | "Esa hinchazón que aparece a las 4 de la tarde aunque comas poquito." |
+| Busca solución | Prueba, demostración o comparación | "No compres otro colágeno sin hacerle esta prueba en un vaso de agua." |
+| Conoce el producto | El producto en la mano, en un lugar real | "Llevo 3 semanas con esto en la mesita de noche." |
+| Ya lo quiere | La oferta clara | "El 2x1 de este se acaba el domingo." (solo si es verdad) |
+
+Por defecto, en una tanda de 5, cubre al menos tres niveles distintos.
+
 ## Tono: que parezca UGC (persona real), no anuncio
 
 - Habla en **primera persona** o como amiga que cuenta algo ("Llevaba meses con…", "Te juro que…").
@@ -92,6 +124,15 @@ Si el usuario te da una lista específica de palabras de poder, **priorízalas**
    "Recuperé el control de mis nervios sin volverme loca."
 6. **Confesión incómoda**
    "Me daba pena decir que ya no me concentraba en nada."
+
+7. **Hice lo contrario**
+   "Hice lo contrario de lo que me dijeron con el pelo y por fin dejó de caerse en la almohada."
+8. **Hay una razón**
+   "Hay una razón por la que las cremas de farmacia no te funcionan, y no es tu piel."
+9. **El error que cuesta**
+   "No te gastes otros 100 mil en cremas antes de saber esto de tu almohada."
+10. **Lo que me dijeron (experiencia)**
+   "Una señora en el bus me preguntó si estaba embarazada. Ahí fue cuando dije ya."
 
 Entrega copys de **fórmulas distintas** entre sí. Cinco variaciones de la misma fórmula = mal trabajo.
 
@@ -168,3 +209,15 @@ Después de los copys, **siempre** termina con una línea ofreciendo ajustes:
 - ❌ No humillar a la persona para tocar su dolor; empatía, no insulto.
 - ❌ No pedir más información si ya hay producto + ángulo + público.
 - ❌ No olvidar la línea de cierre con ofrecimiento de ajustes.
+- ❌ No prometer en el gancho algo que el video no muestra. Pasa los 3 segundos, pero la gente se va a mitad del video y la próxima vez no se detiene.
+
+## Prueba de los 2 segundos (antes de entregar)
+
+Lee cada copy como alguien que no conoce la marca y va bajando rápido:
+1. ¿Me detendría?
+2. ¿Está claro para quién es?
+3. ¿Hay tensión o es solo un tema?
+4. ¿La promesa es concreta?
+5. ¿El video la cumple?
+
+Si hay que explicar el gancho para que se entienda, no pasa.

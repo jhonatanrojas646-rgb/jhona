@@ -47,8 +47,38 @@ Si el usuario ya pasó producto + dolor + avatar, NO preguntes más. Lo que falt
    - El sistema o los consejos inútiles ("es tu piel", "es la edad", "exfóliate", el profesional que despacha).
    - La injusticia comparativa (a otros no les pasa, no los juzgan o les resuelven en 20 minutos).
    - La vergüenza interna, que se desactiva con "no es tu culpa, no eres descuidada, es el método".
-4. **Matriz de puertas de entrada.** El mecanismo no cambia; lo que cambia es la puerta: causa o disparador, zona del cuerpo, avatar (mujer, hombre, pareja, edad) y situación (piscina, pareja, viaje, ginecólogo). Así se sacan muchos copys sin quemar el mensaje. En cada tanda de 5, cubre al menos 3 puertas distintas.
-5. **Prueba y oferta reales** listas para el cierre.
+4. **Matriz de puertas de entrada.** El mecanismo no cambia; lo que cambia es la puerta: causa o disparador, zona del cuerpo, avatar (mujer, hombre, pareja, edad) y situación (piscina, pareja, viaje, ginecólogo). Así se sacan muchos copys sin quemar el mensaje. En cada tanda de 5, cubre al menos 3 puertas distintas. Otra forma de abrir puertas es el **deseo central** (salud, pareja, estatus, pertenencia, control, comodidad) cruzado con una de cuatro capas:
+   - Conducta: "Ya me gasté 200 mil en cremas de farmacia".
+   - Experiencia: "Una vecina me preguntó si estaba embarazada".
+   - Emoción: "Me da pena quitarme la camiseta en el paseo".
+   - Demografía: "Tengo 42 años y tres hijos".
+   Cada cruce es un sub-avatar y un copy distinto para el mismo mecanismo.
+5. **Creencia de entrada.** Escribe en una línea lo que el lector ya cree que causa su problema ("es la edad", "es el estrés", "es genético", "ya lo probé todo"). El copy le da la razón primero y después pone el producto al lado como la causa que sí puede arreglar desde hoy. Nunca se le corrige de frente, porque si el texto pelea con la historia que la persona lleva años contándose, sigue de largo.
+6. **Dolor ruidoso y dolor silencioso.** El ruidoso es el momento que duele mañana ("otra noche dando vueltas y mañana toca madrugar"). El silencioso es el que lleva años ("hace rato que no duermes de corrido"). Los copys medios y el advertorial tocan los dos.
+7. **Quién trae el producto.** Decide quién lo menciona, porque la misma frase pesa distinto según quién la diga:
+   - Alguien con autoridad.
+   - Alguien que la toma prestada ("la dermatóloga me dijo…").
+   - Alguien que va en el mismo camino del lector y le lleva ventaja.
+   - Alguien que investigó a fondo.
+   La autoridad solo se usa con afirmaciones que se puedan respaldar.
+8. **Por qué hoy, sin trucos.** En Colombia hay tres razones honestas:
+   - La oferta real: 2x1, envío gratis o el combo.
+   - Pagar al recibir, que deja el riesgo en cero.
+   - Lo que cuesta esperar: otro mes con lo mismo.
+   No uses contadores falsos ni "últimas unidades" si no es verdad.
+9. **Prueba y oferta reales** listas para el cierre.
+
+### Nivel de consciencia del público → tipo de copy
+
+| Nivel | Qué abre el copy | Tipo de la tabla del Paso 2 que mejor le sirve |
+|---|---|---|
+| No sabe que tiene el problema | Escena humana o tensión familiar sin mencionar el producto | Advertorial |
+| Sabe que algo anda mal | El síntoma con nombre concreto y visible | Medio de escena |
+| Busca solución y compara | Mecanismo, demostración o comparación ("haz esta prueba de 5 segundos antes de comprar otro") | Reframe o medio de otra puerta |
+| Conoce el producto | El producto en la mano, qué trae, cómo se compra | Ficha + oferta |
+| Ya lo quiere | La oferta clara y una fecha real | Ficha + oferta, retargeting |
+
+Si el usuario no dice a quién le habla, asume tráfico frío y cubre por lo menos tres niveles en la tanda de 5.
 
 ## Marco psicológico (se mantiene)
 
@@ -57,6 +87,10 @@ Si el usuario ya pasó producto + dolor + avatar, NO preguntes más. Lo que falt
 - **Loss aversion**: lo que la persona deja de vivir (la piscina, el short, la pareja) vende más que la promesa.
 - **Mecanismo único** y **reframe**: reatribuir la causa justo donde el producto es la solución.
 - **Dimensionalizar**: vender la vida que el producto desbloquea en escenas cotidianas y específicas.
+- **Cifras en vez de adjetivos**: "3 semanas" o "1.200 pedidos en Colombia" se creen; "rápido" o "miles de clientes" no. Solo cifras que el usuario confirme.
+- **Un porqué en cada pedido**: con un "porque" detrás, la gente acepta más. En el estudio de Langer (1978) el sí pasó de 60 % a 94 %. "Pídelo hoy porque pagas cuando te llegue" rinde más que "Pídelo hoy".
+- **Admitir una debilidad**: decir algo menor que no es perfecto ("no huele a perfume, huele a planta") hace creíble lo demás.
+- **La objeción como gancho**: la duda más grande puede abrir el copy ("Aunque ya hayas probado de todo…").
 
 ## Paso 2: balance de largos (no todo largo)
 
@@ -175,6 +209,18 @@ Una línea con qué puerta de la matriz probar después y la oferta de títulos,
 - No usar rayas ni fragmentos telegráficos.
 - No inventar escenas que un colombiano no viviría.
 - No olvidar link, contraentrega y CTA coherente con el botón.
+- No copiar el texto de un anuncio ganador de otra marca. Se toma por qué funciona (a quién le habla, qué creencia acepta, quién lo dice, por qué esto sí, por qué hoy) y se escribe de nuevo para este producto y este avatar.
+
+## Revisión antes de entregar
+
+Lee solo la primera línea de cada copy y contesta:
+1. ¿Pararía de bajar si no conociera la marca?
+2. ¿Se entiende para quién es?
+3. ¿Hay tensión o solo un tema?
+4. ¿La promesa es concreta y el copy la cumple?
+5. ¿Un cliente diría esas palabras en voz alta?
+
+Si alguna respuesta es no, reescribe esa primera línea.
 
 ## Referencia
 

@@ -1,0 +1,44 @@
+AUTOR: arc. (@arceyul) likes 1883 guardados 2847
+
+Lista de Skills que MÁS uso.
+
+crea código de más calidad, mejores interfaces, código con menos errores.
+
+🎨 Frontend Design — Mejora el diseño visual y la experiencia de usuarios
+
+➡️ https://github.com/anthropics/claude-code/blob/main/plugins/frontend-design/skills/frontend-design/SKILL.md
+
+🧱 Interface Design — Estructura layouts, jerarquía visual y componentes
+
+➡️ https://skills.sh/dammyjay93/interface-design/interface-design
+
+⚛️ React Best Practices — Aplica patrones modernos y buenas prácticas en React
+
+➡️ https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices
+
+💡 Brainstorming — Genera ideas estructuradas con pros, contras y enfoques 
+
+➡️ https://github.com/obra/superpowers
+
+🐛 Systematic Debugging — Depura paso a paso con hipótesis y pruebas
+
+➡️ https://github.com/obra/superpowers
+
+📝 Changelog Generator — Convierte cambios y commits en changelogs profesionales
+
+➡️ https://skills.sh/composiohq/awesome-claude-skills/changelog-generator
+
+🧠 API Design Principles — Diseña APIs claras, consistentes y mantenibles
+
+➡️ https://github.com/wshobson/agents
+
+⚠️ Error Handling Patterns — Implementa manejo de errores robusto y limpio
+
+➡️ https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md
+
+🐘 PostgreSQL — Ayuda a modelar bases de datos y consultas eficientes
+
+➡️ https://github.com/wshobson/agents/blob/main/plugins/database-design/skills/postgresql/SKILL.md
+
+🧩 Prompt Engineering Patterns — Mejora cómo la IA estructura tareas complejas
+→ http://github.com/wshobson/agents

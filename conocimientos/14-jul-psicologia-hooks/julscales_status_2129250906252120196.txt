@@ -1,0 +1,241 @@
+AUTOR: jul (@julscales) likes 235 guardados 585
+
+https://x.com/i/article/2127664331059863552
+
+ARTÍCULO: The Psychology Behind Addictive Hooks.
+## A Masterclass On Why Your Brain Can't Scroll Past Certain Videos and Slideshows.
+[media]
+
+my first slideshows for my app were "decent".
+clean design. nice screenshots. every feature explained. i spent way too long on each one.
+
+nobody cared. they died at 500 views.
+
+then i stopped trying to make them pretty and copied a format that was already going viral. same structure, my app worked in, cta on slide 3.
+I set my focus to the hooks.
+
+## post #20 did 900k+ views.
+
+the app didn't change. the design didn't get better. all i changed was the first slide.
+since then i've posted ~6 slideshows a day across 2 accounts, $0 on ads. and the biggest thing i learned is this:
+content people can't scroll past has very little to do with how good it looks, and a lot to do with what the first 3 seconds do inside their brain.
+
+## that's the hook.
+[media]
+
+[media]
+## the 2-second decision
+[media]
+
+people don't "give your content a chance".
+
+they are mid-scroll, thumb already moving, feed already offering the next thing. in under 2 seconds they decide if this is worth stopping for.
+it's not personal. the brain is lazy on purpose. it looks for a reason to keep going, because keeping going is cheaper than paying attention.
+
+so a hook isn't a trick.
+
+it's a reason to stay.
+
+if you don't give them one immediately, they never see the rest of your video, your slideshow, or your app.
+
+[media]
+
+[media]
+## the 5 reasons people actually stop
+[media]
+these aren't growth hacks. they're instincts.
+you don't need all 5 in every post. you need one that's strong enough.
+[media]
+[media]
+## 1. curiosity gap
+[media]
+your brain hates a missing piece. if you hint that there's information it doesn't have yet, it wants to close the gap.
+
+that's the curiosity gap. you name a specific thing, and you hold the answer back just long enough.
+
+strong hook:
+"nobody told me this about app store screenshots…"
+
+weak hook:
+"here are some screenshot tips"
+
+the strong one creates a hole. the weak one sounds like a blog post.
+
+how to use it:
+be specific about the topic, vague about the answer. if they can already predict the payoff, the gap is gone.
+[media]
+
+[media]
+## 2. pattern interrupt
+[media]
+the feed trains people into a rhythm. same fonts, same "wait for it", same talking-head start.
+
+a pattern interrupt breaks that. something unexpected in the first moment: a line they didn't see coming, a visual that doesn't look like the rest of the feed, a quiet sentence in a loud scroll.
+
+strong hook:
+"i deleted the landing page."
+
+weak hook:
+"this marketing trick will blow your mind"
+
+one is a specific surprise. the other could be anyone's video.
+
+how to use it:
+change one thing they expect. the first line, the first frame, or the tone. if the hook could belong to a thousand other posts, it isn't interrupting anything.
+[media]
+[media]
+## 3. loss aversion / fomo
+[media]
+people feel the pain of a loss more than the pleasure of a gain. that's why "don't make this mistake" hits harder than "do this right".
+
+strong hook:
+"don't launch with a soft paywall"
+
+weak hook:
+"here's how to price your app"
+
+one warns you that you're about to lose something. the other is a tutorial you can save for later, which means you won't.
+
+how to use it:
+say what they'll lose if they get it wrong. be concrete. fake urgency ("do this before it's too late") is just noise.
+[media]
+
+[media]
+## 4. identification & self-reference
+[media]
+people stop for anything that feels like it's about them.
+"if you're X…" works because the brain does a quick check: is this me? if yes, they stay. if the hook is for "everyone", it's for no one.
+
+strong hook:
+"if you have a 9-5 and you build at night, read this"
+
+weak hook:
+"tips for entrepreneurs"
+
+how to use it:
+name the person in the first line. the more specific, the more it sticks for the right people. you'll lose some viewers. that's the point.
+
+[media]
+[media]
+## 5. open loops & the zeigarnik effect
+[media]
+unfinished things stay in your head. that's the zeigarnik effect.
+it's why a cliffhanger holds people until the end, and why a hook that previews the whole payoff often doesn't.
+
+strong hook:
+"there's one reason most slideshows die on slide 2."
+
+weak hook:
+"today i'll cover hooks, retention, and ctas"
+
+the strong one opens a loop and doesn't close it yet. the weak one hands you the table of contents, so there's nothing left to wonder about.
+
+how to use it:
+open one specific loop early. close it later, after they've stayed. if you explain everything in the first sentence, they have no reason to keep watching.
+[media]
+
+[media]
+## video vs slideshow
+[media]
+the mechanism is the same. the format isn't.
+video has sound, pace, a face, and an instant visual hit. you can interrupt the pattern with a look, a cut, or a first line they hear before they even read.
+
+slideshows work differently. the first swipe is already a micro-commitment. slide 1 is the promise. slide 2 has to start delivering immediately, or they bounce. each swipe gives a little sense of progress, which is why carousels can hold people if the loop stays open.
+
+> what both need: a clear promise in the first moment.
+
+if slide 1 is vague, nobody swipes. if the first 3 seconds of a video are vague, nobody stays.
+one thing i learned the hard way: put the cta on slide 3, not at the end.
+
+a lot of people never reach the last slide. by the time you ask them to do something, they're already gone. slide 3 is where they're still in it.
+
+[media]
+
+[media]
+
+a hook isn't enough
+a good hook only buys you time.
+
+if the middle is slow, or the ending doesn't pay off, people leave anyway. and they trust you less the next time.
+
+> think of it as three parts:
+
+hook → hold → payoff
+
+the hook gets the stop.
+the hold keeps them there: re-hooks in the middle, a change of pace, a mini cliffhanger before the next point.
+the payoff has to be the thing you promised. not a related tip. the thing.
+
+if you hooked them with "the one reason slideshows die on slide 2", you have to actually give them that reason.
+otherwise you get drop-off, and you taught them that your hooks are empty.
+
+[media]
+
+[media]
+## curiosity isn't clickbait
+[media]
+this part matters, and most hook threads skip it.
+
+curiosity is "i know something specific, stay and i'll show you."
+clickbait is "stay, and maybe i'll show you something."
+
+one opens a real loop and closes it.
+the other oversells and then ducks.
+
+keeping the promise is not just "being a good person". it's how you keep reach over time. people come back to accounts that deliver. they scroll past accounts that baited them once.
+
+if your hook has to lie to work, the content isn't strong enough yet.
+
+[media]
+
+[media]
+## the framework
+[media]
+you can stop guessing and just use this:
+
+> audience + tension + promise = hook
+
+audience: who this is for, said out loud.
+tension: the gap, the risk, the surprise, the open loop.
+promise: what they get if they stay. something you can actually deliver.
+
+if one of the three is missing, the hook usually feels weak.
+
+[media]
+[media]
+## 5 hooks you can steal
+[media]
+
+swap in your topic. don't copy them word for word if they don't fit. the structure is the point.
+
+1. "nobody told me this about [X]…"
+2. "i did the opposite of [common advice]."
+3. "don't make this mistake when you [X]"
+4. "if you're a [specific person], read this"
+5. "there's one reason [X] fails."
+
+[media]
+[media]
+## the 2-second test
+[media]
+before you post, look at only the first line or the first slide. be honest.
+
+- would i stop if i didn't know the account?
+- is it clear who this is for?
+- is there tension, or just a topic?
+- is the promise specific?
+- can i actually deliver it by the end?
+
+if you have to explain the hook for it to make sense, it doesn't pass.
+
+[media]
+
+[media]
+
+> hooks work because they hook into instincts, not because they're loud.
+
+you don't need a bigger caption, a hotter take, or more text on slide 1. you need a reason to stay, and a payoff that was worth it.
+
+I put a lot of work into this article.
+if this helped in any way, follow along, repost it so it actually reaches people and save it so you always come back to it once you need adivce for your hooks.
+thank you

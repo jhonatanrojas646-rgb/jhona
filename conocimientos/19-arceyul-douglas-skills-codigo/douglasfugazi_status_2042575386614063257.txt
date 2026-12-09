@@ -1,0 +1,6 @@
+AUTOR: Douglas Fugazi (@douglasfugazi) likes 2 guardados 3
+
+@arceyul Uyyyyy no, toda una lista de Skills y ninguno para Testing, es un proyecto incompleto y seguro con bugs.
+
+Siempre debes de implementar Testing.
+https://skills.sh/fugazi/test-automation-skills-agents/playwright-e2e-testing

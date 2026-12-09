@@ -238,3 +238,201 @@ No soy abogado ni conozco tu cuenta: **confirma tú las políticas actuales de M
 - El hilo completo de Luca y el video de Johnny Kam.
 - Datos propios: tus anuncios, tus CPA, tu margen. Sin eso no podemos definir "ganador" para tu cuenta.
 - Si los formatos de Bogdan (largos) y de Volume (orgánicos) convierten en **Colombia con pago contra entrega**. Todas las fuentes son de EE. UU./Europa o de agencias.
+
+---
+---
+
+# PARTE 2 · 9 dic 2026 · 13 fuentes nuevas (carpetas 10 a 20)
+
+Mismo criterio que la parte 1: cada idea dice de dónde sale y lo que es interpretación mía va como **[mi lectura]**. Todo lo que aplica a Colombia y LATAM ya quedó dentro de las skills (ver §20).
+
+## 11. Andrei Shemet: desarmar un anuncio ganador en 4 pasos (10)
+
+**Idea central:** si copias cómo se ve un anuncio y saltas por qué vende, fracasa. "Buen gancho y buen CTA" no explica nada, porque los perdedores también tienen gancho y CTA.
+
+**Cuáles estudiar:** activos y con muchos meses al aire, o con varias versiones ("Este anuncio tiene varias versiones"). Pesan más que lo que la marca lanzó la semana pasada.
+
+**Los 4 pasos:**
+1. **A quién le habla.** Escríbelo en una frase: "Una [edad o etapa] que [tiene el problema], ya probó [esto] y quiere [aquello]". Lo que esto vence es la primera objeción: "esto no es para mí". El ejemplo es "Si estás con GLP-1, ya sabes…", que nombra a su persona en 5 palabras.
+2. **Qué cree ya.** El anuncio le da la razón a su historia ("tu almohada, lesiones pasadas o años de malos hábitos") y pone el producto al lado como la causa que sí puede arreglar esta noche. Además toca dos dolores:
+   - El ruidoso: mañana amaneces adolorido.
+   - El silencioso: años de dormir mal.
+3. **Quién trae el producto.** Tres formas de darle confianza:
+   - La persona es la autoridad.
+   - Toma prestada la autoridad de otro ("mi neuróloga apuntó el nombre").
+   - Investigó a fondo.
+
+   Es el test más fácil: mismo anuncio y solo cambia quién lo dice.
+4. **Por qué esto sí.** Una razón nueva de por qué lo anterior falló, que le quita la culpa a la persona, más el mecanismo (verdadero, concreto, fácil de imaginar). Luego, por qué hoy:
+   - Oferta real.
+   - Garantía.
+   - Lo que cuesta esperar.
+
+**Ficha de 1 página:** quién, creencia, dolor, quién lo dice, por qué funciona y por qué hoy. Si una sección queda vacía, ahí hay un hueco.
+
+**9 ejes para iterar, uno por anuncio:** gancho, situación, personaje, lugar, formato, quién lo trae, mecanismo, nicho más angosto y nicho más amplio.
+
+**Reglas de test que da:**
+- Un concepto por conjunto y un archivo por anuncio.
+- Iterar una versión cuando gasta 1.000 USD y se mantiene en el objetivo.
+- Apagar a 3 veces el CPA objetivo.
+- Antes de botar un ángulo, mira cómo va en todos sus anuncios.
+
+**[mi lectura]** Es lo que más le faltaba a tu proceso: hoy partimos de anunciantes con muchos anuncios (radar), pero no los desarmábamos con un formato fijo. El umbral de 1.000 USD es de cuentas grandes de EE. UU.; para ti el equivalente es algo como "gastó 3 veces tu CPA objetivo".
+
+## 12. Tony: Node Framework para encontrar ganadores que nadie trae (11)
+
+**Idea central:** todos abren la misma herramienta espía, filtran a los mismos competidores y ordenan por días corriendo, así que todos corren lo mismo.
+
+**El árbol** (búsqueda en profundidad): nicho → nichos vecinos donde el comprador piensa igual → 10 a 20 términos por nicho (problemas, deseos, ingredientes, rutinas) → marcas → anuncios. Se recorre una rama hasta el fondo antes de pasar a la siguiente.
+
+**Señales de ganador:**
+- Días corriendo: 30 es bueno, 60 es fuerte.
+- Comparado con lo normal de esa marca.
+- Versiones.
+- Iteraciones.
+
+**Solo vale si cumple dos a la vez**, porque un anuncio olvidado o con 1 USD al día también dura meses.
+
+**Regla de tres:** si un ángulo gana en tres o más nichos vecinos y en el tuyo no está, es un ganador sin explotar. Cualquier ángulo encontrado puede volverse una raíz nueva.
+
+**Ficha por ganador:** tema, ángulo, concepto, gancho y formato. Hoja de seguimiento: Nicho, Término, Marca, Link, Días, Versiones, Iteraciones, Tema, Ángulo, Concepto, Gancho y Formato.
+
+**[mi lectura]** Encaja con la sección «Anunciantes de salud y belleza» del radar: hoy miramos tiendas con más anuncios por país. El siguiente paso natural es recorrer nichos vecinos con los mismos filtros de Dropkiller (`collationCount` son las versiones y `get_ad_hooks` muestra las iteraciones). No lo hice: requiere tu visto bueno porque cambia el proceso semanal y gasta cupo de Dropkiller.
+
+## 13. Nolan / Resilia: un gancho para cada nivel de consciencia (12)
+
+| Nivel | Qué hace el gancho | Ejemplos reales de Resilia (orégano y ajo) |
+|---|---|---|
+| No sabe | Drama humano, escena familiar, el problema después | Una suegra ajusta un vestido de novia. Una esposa sonríe cuando entra el esposo cansado. |
+| Problema | Nombrar el síntoma de forma visual y concreta | Mascota esqueleto con la bolsa de ajo: "lo que pasa de verdad". Mascota médico junto a una mujer en el baño. |
+| Solución | Mecanismo, prueba, demostración o comparación | "Te mentimos. Si compraste Resilia antes…". "No pagues por ajo añejado hasta hacer esta prueba de 5 segundos en agua." |
+| Producto | El producto en manos reales, en un lugar real | Señor en su cocina con la bolsa. Mujer abriendo una caja con 3 bolsas. |
+| Muy consciente | Oferta concreta y urgencia | "Lleva 2, el tercero gratis. 70 % de descuento." "Última oportunidad, la promo termina hoy." |
+
+**[mi lectura]** Resilia usa mascotas 3D hechas con IA para niveles 2 y 5. Es un formato barato de producir con tu pipeline de Blender y Magnific.
+
+## 14. Suleiman / EVOLVE (Spencer Pawliw): cómo se escribe un anuncio que cuenta una historia (13)
+
+- **Ley:** historia = conflicto. Hay que separar tres capas: posicionamiento (qué es), historia (por qué existe) y storytelling (cómo meter ese porqué con una escena).
+- **Bloques:**
+  1. Cambio inesperado, abriendo en acción. "Me desperté a las 2 p. m. con la cara en el teclado" está vivo; "Antes vivía cansada" está muerto.
+  2. Retener información, con la regla 80/20.
+  3. Lo que está en juego, alto.
+  4. Columna con PERO y ENTONCES, nunca con "y".
+  5. Causa y efecto, con la culpa puesta en el método viejo o en la industria.
+- **Arco con tiempos:**
+
+  | Segundos | Bloque |
+  |---|---|
+  | 0–3 | Gancho |
+  | 3–8 | Puente: subir problema, deseo, autoridad, dato nuevo o plazo |
+  | 8–18 | Alternativas fallidas y villano |
+  | 18–30 | Mecanismo |
+  | 30–40 | Prueba y objeción volteada |
+  | 40+ | CTA según el público |
+- **Para desarmar objeciones:** hechos que se comprueban, "porque", culpa reasignada y objeción volteada en titular.
+- **Métricas en orden de prioridad:** ROAS o CPA, luego CTR (> 1,5 %), luego thumbstop (> 30 %), luego hold de 15 s sobre 3 s (> 35 %). Trampa: si para mucha gente pero nadie compra, la detuvo la curiosidad y el anuncio no califica al comprador.
+
+## 15. Jul: la psicología de los ganchos (14)
+
+- El cerebro decide en menos de 2 segundos y busca una excusa para seguir bajando, porque seguir es más barato que prestar atención.
+- Las 5 razones por las que alguien se detiene:
+  1. Hueco de curiosidad: específico en el tema, vago en la respuesta.
+  2. Romper el patrón.
+  3. Aversión a la pérdida: "no cometas este error" pega más que "hazlo bien".
+  4. Identificación: "si eres…". Pierdes gente, y esa es la idea.
+  5. Bucle abierto.
+- **Gancho → sostener → pagar.** El pago tiene que ser exactamente lo prometido.
+- **Curiosidad no es clickbait:** la curiosidad es "sé algo, quédate y te lo muestro"; el clickbait promete y no cumple.
+- **Fórmula:** público + tensión + promesa.
+- **En carruseles:** el CTA en la lámina 3, no al final.
+- **Prueba de los 2 segundos**, en 5 preguntas.
+
+## 16. David Shamon: avatares por deseo (15)
+
+- Seis deseos centrales: salud, sexo, estatus, pertenencia, control y comodidad.
+- Sub-avatares que salen de cruzar el deseo con una de cuatro capas: conducta o solución fallida, experiencia, emoción y demografía.
+- Para testear, se mantienen el ángulo y el formato ganadores y el sub-avatar es la única variable.
+- Dice que con esto llevó 1,2M USD de gasto en 40 días entre sus marcas. Es una cifra suya, no verificada.
+
+## 17. Daniele Sgarbini: 10 leyes que llevan 100 años (16)
+
+1. Gana el titular. Escribe el gancho primero y haz 10 versiones.
+2. Sé específico. Números en vez de adjetivos, y muestra el proceso (Hopkins con Schlitz).
+3. Da un porqué. En el estudio de Langer, "porque" subió el sí de 60 % a 94 %; dale una razón a cada CTA y di por qué ahora.
+4. Adueñate de una palabra.
+5. Admite la debilidad (Avis: "Somos los N.º 2").
+6. Muestra a otros usándolo (prueba social).
+7. Escasez real.
+8. Vende la sensación del después.
+9. Da valor primero.
+10. Que te reconozcan a la vista: el mismo visual y un formato propio.
+
+**[mi lectura]** Las leyes 2, 3, 5 y 8 entraron a las skills de copy. Las leyes 4 y 10 son de marca (LUVIEN): conviene definir tu palabra y tu formato fijo, pero eso lo decides tú.
+
+## 18. Agentes y skills: Greg Isenberg, Nicolò Ricci, DanMisks, arceyul y Douglas (17, 18, 19, 20)
+
+Todos dicen lo mismo con otras palabras: lo que hace bueno a un agente es lo que le escribes alrededor, no el modelo.
+
+1. **Brief tipo empleado nuevo:**
+   - Objetivo y por qué.
+   - Contexto y archivos.
+   - Cómo se ve terminado.
+   - Qué evitar, incluido lo que ya probaste y no sirvió.
+   - Cómo revisarlo.
+   - "Hazme hasta 5 preguntas".
+2. **Memoria en archivos:**
+   - Quién eres.
+   - Voz.
+   - Hechos.
+   - Decisiones.
+   - Proyectos.
+   - Gusto: ejemplos que amas y que odias, con una línea de por qué.
+3. **Skills:** una tarea por skill y una página. La descripción se escribe como disparador con tus propias palabras. Llevan 2 o 3 ejemplos buenos, porque enseñan más que cualquier regla, y una sección de "errores que ya corregí", con fecha.
+4. **Evals:**
+   - De 20 casos reales con su resultado bueno, al menos un tercio difíciles.
+   - Se califican con pasa o no pasa, de 3 a 6 preguntas.
+   - El juez es otro modelo.
+   - Se cambia una cosa a la vez y se deja solo si sube el puntaje.
+   - Se guardan 5 casos sin tocar para comprobar al final.
+5. **Revisión nocturna:** cada noche se leen las sesiones del día y se proponen cambios a la memoria y a las skills. No se aplican sin tu aprobación.
+6. **Lo que el agente puede hacer solo y lo que siempre te pregunta:** pagar, enviar y borrar siempre se preguntan.
+7. **Skills de código** (arceyul): Frontend Design e Interface Design, que ya están aplicadas en `luviencol-equipo/CLAUDE.md`. **Testing** (Douglas): también aplicado allá, con pruebas, Playwright y check.
+8. **El prompt de DanMisks** (captura): auditoría de lo que repites, registro de correcciones, mapa de las 5 skills que más horas ahorran, diseño, prueba real y bucle de aprendizaje.
+
+**[mi lectura]** Tus skills de copy ya tienen buena parte de esto: disparadores claros, una tarea por skill y reglas tuyas. Les faltan dos cosas que no puedo inventar:
+- 2 o 3 ejemplos tuyos que hayan vendido.
+- Una sección de correcciones con fecha.
+
+Ver §21.
+
+## 19. UGC con IA: checklist de realismo (captura, fuente pages.dev sin autor visible) (20)
+
+1. La cámara tiene que estar en algún lado: o en la mano o apoyada en algo visible.
+2. Piel y pelo imperfectos.
+3. El diálogo como habla la gente, nunca texto de anuncio.
+4. El gancho en los primeros 2 segundos, dicho y escrito.
+5. Un clip, una idea; un video largo son 2 o 3 clips unidos.
+6. El producto idéntico en todos los clips, con una foto como segunda referencia.
+
+Entró a brief-videos-editor con muletillas colombianas.
+
+## 20. Qué cambió en tus skills
+
+Las copias mejoradas están en `conocimientos/skills/`. El commit anterior guarda la versión original para comparar.
+
+| Skill | Qué se agregó | Fuente |
+|---|---|---|
+| copys-meta-dropshipping | Creencia de entrada, dolor ruidoso y silencioso, quién trae el producto, por qué hoy honesto (contraentrega), puertas por deseo y capa, tabla de nivel de consciencia, cifras, "porque", admitir debilidad, objeción como gancho, regla de no copiar y revisión de la primera línea | 11, 13, 15, 16, 17 |
+| copys-tiktok-dropshipping | Persona + tensión + promesa, escena en vez de resumen, regla 80/20, tabla de gancho por nivel de consciencia, 4 fórmulas nuevas y prueba de los 2 segundos | 12, 13, 14, 15 |
+| brief-videos-editor | Lectura de métricas (CTR, thumbstop, hold y su trampa), regla de pausa a 3 veces el CPA, los 9 ejes de variación y checklist de UGC con IA | 11, 13, 19 |
+| storytelling-adictivo | Arco EVOLVE con tiempos, PERO y ENTONCES, posicionamiento, historia y storytelling, 5 errores nuevos, cómo desarmar objeciones y métricas de anuncios pagos | 13, 14 |
+| desarrollo-producto-dropshipping | Búsqueda en nichos vecinos (archivo nuevo `references/nodos_y_desglose.md`, con Dropkiller), ficha de 1 página y avatares por deseo y capa | 11, 12, 15 |
+
+## 21. Lo que falta o no pude hacer
+
+- **El TikTok `vt.tiktok.com/ZSsEFRgrA`** no abre desde este entorno: el proxy bloquea tiktok.com. Si me dices de qué trata o me pasas el video, lo agrego.
+- **Ejemplos tuyos dentro de las skills:** necesito 2 o 3 copys o guiones que te hayan vendido, con su CPA, para cada skill de copy. Es lo que más mejora el resultado, según 17 y 18.
+- **Sección de correcciones por skill:** se llena con lo que me corrijas de aquí en adelante.
+- **Umbrales de métricas:** CTR 1,5 %, thumbstop 30 % y hold 35 % son de agencias de EE. UU. Hay que confirmarlos con tus datos de Meta.

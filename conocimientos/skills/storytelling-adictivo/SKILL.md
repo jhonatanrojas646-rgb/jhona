@@ -76,6 +76,7 @@ El cierre no es el final: es el gancho del próximo video. Un buen cierre da el 
 - **Ritmo:** micro-cortes (0.4–1.2s) en los primeros 2–3 planos para "despertar" al scroller; después corta cada 3–5s; resetea la atención cada 5–8s (cambio de ángulo, punch-in, dato en pantalla, pregunta).
 - **Diseño para sonido apagado:** >60% ve sin sonido en móvil. La promesa clave debe aparecer en texto en pantalla (4–7 palabras, alto contraste, zona central) en los primeros ~0.2s.
 - **No entierres el lede:** si tu punto más interesante está en el segundo 15–20, ~70% ya se fue. En corto, estructura al revés: empieza por el payoff y luego explica cómo llegaste.
+- **En anuncios pagos** se miden tres cosas: thumbstop (vistas de 3 s / impresiones, bueno > 30 %), hold (vistas de 15 s / vistas de 3 s, bueno > 35 %) y CTR (bueno > 1,5 %). Son umbrales de agencias de EE. UU.; ajústalos con los datos de la cuenta. Cuidado con la trampa: thumbstop alto con CTR y ventas bajos quiere decir que la gente paró por curiosidad pero el video no le habla a quien compra.
 - **Curva de retención = diagnóstico:** caída fuerte 0–3s = gancho débil. Acantilado a los 15–30s = el gancho no cumplió lo prometido. Declive gradual y parejo = sano. Repunte al final o >100% = están reviendo (la mejor señal).
 
 ---
@@ -136,6 +137,25 @@ Cada ítem cierra un mini-loop y el "la #3…" mantiene un loop grande abierto h
 `"¿Te pasa que…? [dolor específico]" → validación → solución.`
 Hace que el espectador se sienta visto ("esto es para mí" = relevance proof). Altísima retención cuando el dolor es específico y real.
 
+**7. Arco de anuncio de venta (EVOLVE, Spencer Pawliw)**
+Es la estructura para un anuncio que vende, no para contenido orgánico. Su única ley es que **historia = conflicto**: sin conflicto no hay historia, y una lista de beneficios unida con "y, y, y" no retiene.
+
+| Segundos | Bloque | Qué hace |
+|---|---|---|
+| 0–3 | Gancho | Arranca en acción, con emoción, un hueco de información y algo en juego. Se entiende sin sonido. |
+| 3–8 | Puente | Evita que se vayan antes de creer. Elige una: subir el problema, subir el deseo, meter una autoridad, anunciar un dato nuevo o poner un plazo ("en 3 semanas…"). |
+| 8–18 | Lo que ya probó y el villano | Valida lo que intentó, PERO falló. La culpa es de un método viejo, un ingrediente escondido o una industria, nunca de la persona. |
+| 18–30 | Mecanismo | ENTONCES aparece la forma nueva, nombrada o explicada de otra manera, para que este camino se sienta posible. |
+| 30–40 | Prueba y objeción | Un dato que se pueda comprobar, no una opinión, y la duda que queda volteada a favor ("mis hijos saben que trae verduras y igual me las piden"). |
+| 40+ | Cierre según el público | En frío, curiosidad o "mira cómo funciona". En tibio o caliente, riesgo cero (pagas al recibir) u oferta. |
+
+Columna vertebral: cada beat se une con **PERO** (aparece un obstáculo) o **ENTONCES** (avanza la acción), nunca con "y". Ejemplo: "El cacao tiene 40 veces los antioxidantes del arándano, PERO las marcas lo llenaron de azúcar, ENTONCES probamos endulzarlo con dátiles, PERO temíamos que supiera a cartón, ENTONCES hicimos 40 tandas hasta que supo mejor que un dulce."
+
+Para separar las tres capas antes de escribir:
+- **Posicionamiento** es qué es el producto.
+- **Historia** es por qué existe.
+- **Storytelling** es cómo se mete ese porqué en la cabeza de la persona, con una escena.
+
 ---
 
 ## Banco de ángulos de gancho (primeros 3 segundos)
@@ -164,6 +184,18 @@ Reglas del gancho: 4–7 palabras en texto en pantalla, alto contraste, zona cen
 - **Clickbait sin cumplimiento:** pasa los 3s pero tanquea la finalización y trae comentarios negativos.
 - **Personaje perfecto:** menos oxitocina. Muestra vulnerabilidad: el fallo, la duda, el "antes" feo.
 - **Sin reset de atención:** planos largos y parejos → la atención se cae. Corta y cambia cada 3–8s.
+- **Arranque con resumen en vez de escena:** "Antes vivía cansada" está muerto. "Me desperté a las 2 de la tarde con la cara sobre el teclado" está vivo. Abre en el momento del cambio, sin contexto previo.
+- **Lo que está en juego es bajo:** "El azúcar es malo" no mueve a nadie. Sube las consecuencias personales, de salud, de plata o sociales.
+- **Culpa en el cliente:** si el guion deja entender que la persona falló, se defiende y se va. El villano es el método viejo.
+- **Beats unidos con "y":** queda una lista de mercado. Cámbialos por PERO o ENTONCES.
+- **Producto dicho demasiado pronto:** si el nombre y la explicación completa llegan antes de abrir el hueco, la atención se muere. Da el 80 % del contexto y guarda el 20 %.
+
+## Cómo desarmar la objeción dentro del guion
+
+- **Hechos que se comprueban:** "Se agotó 4 veces este año" pesa más que "es buenísimo". Solo con datos reales del usuario.
+- **Porque:** cada afirmación con su razón lógica ("sabe a tinto de verdad porque…").
+- **Culpa reasignada:** lo que no le funcionó antes fue por el método, no por la persona.
+- **Objeción volteada:** la duda más grande se vuelve titular ("Baja la hinchazón aunque comas por fuera").
 
 ---
 

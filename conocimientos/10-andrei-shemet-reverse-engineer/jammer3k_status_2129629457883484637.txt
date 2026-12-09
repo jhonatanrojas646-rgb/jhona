@@ -1,0 +1,219 @@
+AUTOR: Andrei Shemet (@jammer3k) likes 85 guardados 95
+
+How to reverse engineer ANY winning Meta ad (TLDR):
+
+CITA de @jammer3k: https://x.com/i/article/2129323678408314880
+ARTÍCULO CITADO: How to reverse engineer ANY winning Meta ad in 4 steps (FULL GUIDE) 
+When a competitor's ad takes off, the first instinct is to copy it.
+Same hook, same type of creator, same script, with your product swapped in.
+Then it flops, and nobody can say why.
+The reason is simple.
+You copied what the ad looks like and skipped why it sells.
+This guide walks through a 4 step breakdown to run before you copy anything.
+By the end you'll have a 1 page breakdown of any winning ad, plus 9 ways to turn it into new ads of your own.
+[media]
+## Why "good hook, strong CTA" tells you nothing
+Read a typical ad breakdown on X or YouTube and it sounds like this:
+- the hook stops the scroll
+- it explains the product well
+- the before and after looks great
+- there's a strong CTA at the end
+Every winning ad has a hook and a CTA.
+So does every losing ad.
+A list like that describes the ad.
+It doesn't tell you why the viewer bought, and that's the only part you can reuse.
+A winning ad works because it lines up with what a specific person already believes about their problem.
+If you copy the surface and point it at a different person, or a person with a different belief, it stops working.
+So the breakdown has to go 1 level deeper.
+[media]
+## Where to find ads worth breaking down
+Start in the Meta Ad Library: facebook.com/ads/library
+Search a competitor's brand name, set your country and filter to active ads.
+Then look at 2 things on every ad.
+1. When it started running.
+An ad that's been live for months is very likely making money.
+Brands don't keep paying for ads that lose.
+2. Whether it has versions.
+Look for "This ad has multiple versions" or "2 ads use this creative and text".
+If a brand made several versions of the same ad, they found something worth building on.
+A real example.
+When I checked Nuzzle (a pillow brand) in the US Ad Library, they had about 410 active ads.
+Several of their problem-led ads started running in January 2026 and were still live in December.
+That's close to a full year of paying for the same ads.
+Those are the ones worth breaking down, more than whatever they launched last week.
+[media]
+## Step 1: Who is the ad talking to
+Read the first line of copy and watch the first 3 seconds.
+Then ask yourself who would stop scrolling for that.
+Nuzzle's longest running ads open with this:
+"Struggling with achy shoulders, neck pain and sleepless nights?"
+That's a person who wakes up sore, sleeps badly and probably has for a while.
+Now look at a very different ad.
+A creator page called SlowSlimmer runs ads for an electrolyte brand called Instant Hydration.
+The copy opens with "If you're on a GLP-1, you already know..."
+That ad names its person in the 1st 5 words.
+Anyone not on a GLP-1 scrolls past, and that's fine.
+The people who are on 1 feel like the ad was made for them.
+How to write it down:
+Write the viewer as 1 sentence.
+"A [age / life stage] who [has this problem], has already tried [these things] and wants [this outcome]."
+Be specific.
+"Women 25 - 55" is a targeting setting.
+"A side sleeper in her 40s who wakes up with a stiff neck and has already bought 2 pillows this year" is a person.
+If you can't write that sentence, you don't understand the ad yet.
+Why this step matters:
+This is objection 1 out of the way.
+Cold viewers think "this isn't for me" by default.
+The ad beats that by showing them someone with their exact problem, in their exact situation.
+[media]
+## Step 2: What do they already believe
+Every viewer comes in with a story about their problem.
+"It's my age."
+"It's an old injury."
+"I've tried everything and nothing works."
+You can't argue someone out of a story they've lived for years.
+If the ad pushes against it, they scroll.
+If the ad agrees first, they keep watching.
+Look at how Nuzzle handles this.
+The copy says the neck pain could come from "your pillow, past injuries, or years of bad sleep habits".
+The viewer already suspects the injury and the bad habits.
+The ad agrees with both.
+Then it puts the pillow right next to them, as the 1 cause they can fix tonight.
+The viewer never feels corrected.
+They pick up a new reason they hadn't thought about.
+Instant Hydration does the same thing in fewer words.
+"You already know how important it is..." agrees with the viewer before it says anything about the product.
+2 kinds of pain
+Good ads often hit 2 kinds of pain at once.
+The first is the loud pain, a sharp moment that hurts right now.
+The second is the quiet pain, something low level that's been there for years.
+Nuzzle's copy does both.
+"Years of bad sleep habits" is the quiet pain.
+"Another restless night leaves you sore, exhausted, and drained for the day ahead" is the loud pain, tomorrow morning.
+When an ad hits both, the viewer feels it twice.
+How to write it down:
+Write the belief the viewer walks in with.
+Then write the exact line where the ad agrees with it, and the line where it adds the new reason.
+[media]
+## Step 3: Who brings up the product
+The same claim lands completely differently depending on who says it.
+A random person holding a bottle saying "this changed my life" has no reason to be believed.
+So the person who brings up the product has to be planned.
+There are 3 ways to give them that trust.
+1. They are the authority.
+A doctor, a nutritionist, a coach, or someone with a visible result of their own.
+2. They borrow trust from someone the viewer already believes.
+"My doctor told me..."
+The speaker doesn't need credentials when someone in their story has them.
+3. They did the research.
+"I spent months looking into this..."
+This only works if they sound like they did the homework.
+Nuzzle's review ad uses option 2.
+It opens with a 5 star customer review where her neurologist wrote down the name of the pillow after hearing her pain was gone.
+The customer is the one talking.
+The neurologist is the trust.
+Then the ad stacks social proof on top: 4.6 stars on Trustpilot.
+SlowSlimmer uses a different version.
+The creator is on a GLP-1 herself, so she's in the exact same position as the viewer.
+She's ahead of them on the same road.
+The viewer thinks "if it helps her, it might help me."
+A warning on authority claims
+Nuzzle also runs a headline that says a doctor was shocked by how fast the pillow relieved years of neck pain.
+Lines like that can work, but big health claims are also the kind of wording that can get your ads reviewed or limited.
+If you use an authority, keep the claim to something you can back up.
+How to test it:
+This is 1 of the easiest tests you can run.
+Keep the whole ad the same and change only the person who brings up the product.
+Customer, expert, creator on the same journey.
+[media]
+## Step 4: Why it works when other things didn't
+This is the most important part of the breakdown.
+Your buyer has probably tried other things.
+Other pillows, other supplements, other routines.
+Deep down a lot of them think the problem is them.
+So a winning ad has to do 2 things.
+1. Give them a new reason the other things failed.
+The reason should take the blame off them.
+2. Show why this product goes after that reason.
+That's the mechanism.
+It has to sound smart enough to feel like a discovery, and simple enough to get on the 1st listen.
+Nuzzle's reason is the pillow itself.
+The viewer has been blaming their injury or their habits, and the ad tells them the thing under their head could be part of it.
+Then it removes the risk of being wrong again: 90 nights to sleep on it, full refund if it doesn't help.
+That line answers "what if this is another thing that doesn't work" without the viewer having to ask.
+Instant Hydration's reason is in the ingredients.
+Zero sugar, plus sodium, potassium and magnesium, with French Grey Sea Salt as the sodium source.
+The offer does the rest: "Try Risk Free for 50 Days + FREE GIFT".
+Keep the mechanism true
+The mechanism is where a lot of ads cross the line.
+Claims like "this cures X" or "you're not overweight, it's your gut" can get flagged, and if they're false, they should.
+The best mechanisms are true, specific and easy to picture.
+The reason to buy today
+Even a viewer who believes everything will think "I'll look later" and never come back.
+So the ad needs a reason to act now.
+There are 3 honest ways to do it:
+- a real offer, like a discount or bonus that's true
+- the guarantee or trial, so buying today costs nothing if it doesn't work
+- the cost of waiting, another month of the same problem
+Nuzzle uses all 3: up to 60% off, a 90 night trial, and the line about another restless night.
+[media]
+## The 1 page breakdown
+Once you've run the 4 steps, put it on 1 page.
+- Who: the 1 sentence viewer from step 1
+- Belief: what they walk in believing, and the line where the ad agrees
+- Pain: the loud pain and the quiet pain
+- Who brings it up: the person, and why the viewer trusts them
+- Why it works: the new reason, and the mechanism
+- Why today: the offer, the guarantee and the cost of waiting
+If a section is empty, that's a gap in your understanding of the ad, or a gap in the ad itself.
+Either way, you know where to look.
+[media]
+## The 9 things to change once you've broken it down
+Now you can make new ads.
+Keep the 4 answers the same.
+Change 1 thing per new ad, so you know what moved the number.
+1/ The hook
+Same ad, new opening line.
+"Struggling with neck pain?" becomes "I bought 3 pillows this year."
+2/ The situation
+Same problem, different moment.
+Waking up sore becomes turning over at 3am, or a stiff neck on a long drive.
+3/ The character
+Different age or life stage with the same problem.
+A side sleeper in her 40s becomes a new dad sleeping in bad positions.
+4/ The location
+Bedroom, office, car, hotel room.
+The setting changes who recognizes themselves in it.
+5/ The format
+Talking head, podcast clip, skit, static image.
+Same 4 answers, delivered a different way.
+6/ The person who brings up the product
+Customer, expert, creator on the same journey.
+This is step 3 turned into a test.
+7/ The mechanism
+A different true reason the product works.
+For Nuzzle that could be the fill, the support or the shape, as long as it's true.
+8/ Zoom into the niche
+Narrow the person.
+"Neck pain" becomes "neck pain for side sleepers."
+9/ Zoom out of the niche
+Widen the outcome.
+"Neck pain" becomes "waking up rested."
+That's 9 new ads that look completely different to the viewer, all built on the same reason the original sold.
+[media]
+## How to test the new versions
+A few rules keep the test clean.
+1 concept per ad set.
+If every ad in an ad set shares the same 4 answers, whatever Meta picks still tells you whether the idea works.
+1 media file per ad.
+That way you know exactly which video did the selling.
+Make new versions at $1K.
+Once a version spends $1K and holds your target, start on the next versions of it.
+Kill at 3x your target cost.
+That keeps losing versions from eating the budget your winners need.
+And when 1 version dies, check how the whole angle is doing across all its ads before you drop the idea.
+[media]
+By the way - We run research, creatives, media buying and analytics as 1 weekly loop, inside your own ad accounts.
+And your CPA or ROAS target goes into the contract.
+If you're growing your D2C brand, book a free audit call to find wasted spend and new opportunities to grow:
+Book a call with us here.

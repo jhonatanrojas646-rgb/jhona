@@ -55,6 +55,24 @@ Antes de escribir el documento, analiza los ads actuales:
   y el editor entiendan el *por qué* de las iteraciones. Ej: "La autoridad médica es el ángulo más
   fuerte: el AD 3 (médicos recomiendan) tiene el CPA más bajo".
 
+### Si el usuario da más métricas que ventas y CPA
+
+Léelas en este orden, de la más a la menos importante:
+
+1. **Negocio:** CPA por debajo del objetivo. Es lo único que dice si el ad es ganador.
+2. **Calidad del tráfico:** CTR. Por encima de 1,5 % se considera bueno. Dice si el ángulo atrae a quien compra.
+3. **Atención:** vistas de 3 s divididas entre impresiones (thumbstop). Por encima de 30 % se considera bueno. Dice si el gancho detiene.
+4. **Retención:** vistas de 15 s divididas entre vistas de 3 s (hold). Por encima de 35 % se considera bueno. Dice si el cuerpo sostiene después del gancho.
+
+Con eso se sabe qué cambiar:
+- **Thumbstop alto, CTR y ventas bajos:** la gente se detuvo por curiosidad, pero el ad no habla a quien compra. Cambia el ángulo, no el gancho.
+- **Thumbstop bajo, buen CPA:** cambia solo el gancho, porque el resto ya vende.
+- **Hold bajo:** el arranque del cuerpo (segundos 3 a 8) no sostiene. Cambia ese tramo.
+
+Los umbrales vienen de agencias de EE. UU. Ponlos en la Lectura rápida como referencia, no como ley. Si el usuario tiene sus propios promedios, mandan esos.
+
+Si el usuario da el gasto de cada ad: uno que gastó 3 veces el CPA objetivo sin bajar del objetivo se pausa y no se itera.
+
 ## Paso 2 — Construir las iteraciones (🟡 Objetivo 1)
 
 Para **cada ad ganador**, genera el número de variaciones pedido (default 3). Reglas:
@@ -62,6 +80,16 @@ Para **cada ad ganador**, genera el número de variaciones pedido (default 3). R
 - Cada variación cambia **UNA sola variable principal** (modelo, género de la voz, tipo de autoridad,
   gancho de apertura, orden de escenas). Si cambias todo, no se aprende nada del test.
 - Prioriza variaciones alineadas con el patrón ganador detectado en el Paso 1.
+- Elige la variable de esta lista de 9. Mientras haya ejes sin usar, no repitas eje entre las variaciones de un mismo ad:
+  1. **Gancho:** misma pieza con otra frase de arranque ("¿Te duele el cuello?" pasa a "Este año ya compré 3 almohadas").
+  2. **Situación:** mismo problema en otro momento (al despertar, a las 3 a. m., en el bus).
+  3. **Personaje:** otra edad o etapa de vida con el mismo problema (señora de 45, mamá primeriza, señor que maneja taxi).
+  4. **Lugar:** cuarto, oficina, cocina, carro, finca.
+  5. **Formato:** persona hablando a cámara, clip tipo podcast, sketch o imagen.
+  6. **Quién trae el producto:** cliente, profesional, o alguien que va en el mismo proceso.
+  7. **Mecanismo:** otra razón verdadera de por qué funciona.
+  8. **Nicho más angosto:** de "dolor de cuello" a "dolor de cuello en quienes duermen de lado".
+  9. **Nicho más amplio:** de "dolor de cuello" a "despertar descansado".
 - Escribe cada variación como **instrucción directa al editor**, con este nivel de detalle:
   - Qué se mantiene ("mismo guion", "misma estructura")
   - Qué se cambia exactamente ("cambiar la modelo por una doctora", "voz en off masculina")
@@ -84,6 +112,17 @@ Por cada referencia:
   por el nuestro").
 - Si el usuario dio contexto extra ("como el de neura store que estaba editando la vez pasada"),
   inclúyelo textual — el editor tiene ese contexto.
+
+### Si el formato es UGC hecho con IA
+
+Agrega estas instrucciones en 📌 Notas para el editor, porque son los 6 errores que delatan un video falso:
+
+1. **La cámara está en algún lado.** O la persona sostiene el celular y el fondo se mueve natural, o el celular está apoyado en algo que se ve. Una cámara flotando y quieta delata la IA.
+2. **Piel y pelo imperfectos.** Poros, pelitos sueltos y luz despareja, sin cara de filtro de belleza.
+3. **Diálogo como habla la gente en Colombia.** Frases cortas con muletillas reales ("o sea", "literal", "espere", "no, pues", "mija"), nunca texto de anuncio.
+4. **El gancho en los primeros 2 segundos**, dicho y escrito en pantalla.
+5. **Un clip, una idea.** Para un video largo se generan 2 o 3 clips desde fotogramas nuevos y se unen.
+6. **El producto no cambia entre clips:** misma etiqueta, color y tamaño. Usa una foto clara del producto como segunda referencia si la herramienta lo permite.
 
 ## Paso 4 — Crear el Google Doc
 
