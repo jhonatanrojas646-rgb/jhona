@@ -743,11 +743,11 @@ Esto se puede probar con la prueba A/B de autorespuesta de iComfly: una versión
 - **Tablas y prompts en imagen:** las del prompt de Lorenzo (§27) y las de Vlad (§29) no se pueden descargar desde aquí. Si los tienes en captura, los agrego. La hoja de §28 ya está completa en §35.
 - **Qué cuenta de Meta es de LUVIEN y cuál de Nuvia nica**, para pasar de plan a diagnóstico con datos.
 
-## 35. Lorenzo Pravata: la hoja de una página antes de subir presupuesto (29)
+## 35. Lorenzo Pravata: la hoja de una página antes de subir presupuesto · análisis profundo (29)
 
-Post del 12 dic 2026: cita el mismo artículo de §28 y trae la hoja completa como imagen (`29-lorenzo-pravata-hoja-escalar/hoja_una_pagina.jpg`). El post abre con la frase de una marca: "Cada vez que subimos el presupuesto, el costo de adquisición sube". Según Lorenzo, en Meta eso casi siempre es falta de creativos.
+**Fuente:** post de @lorenzo_pravata del 12 dic 2026. Cita el artículo de §28 y trae la hoja completa como imagen: `29-lorenzo-pravata-hoja-escalar/hoja_una_pagina.jpg`. Arranca con la frase de una marca: "Cada vez que subimos el presupuesto, el costo de adquisición sube".
 
-**Lo que agrega la imagen a §28**
+### 35.1 Qué dice la hoja (las 9 líneas)
 
 | # | Línea | Qué mide | Dónde la quiere | Alerta |
 |---|---|---|---|---|
@@ -759,60 +759,200 @@ Post del 12 dic 2026: cita el mismo artículo de §28 y trae la hoja completa co
 | 6 | Formatos activos | Cuántas apariencias distintas corre la cuenta | 3 o más por tanda | Ningún formato con más del 40 % |
 | 7 | Ganadores al mes | Anuncios que llegan al top 3 o 4 de gasto | Los que pagan el resto | |
 | 8 | Último ganador | Edad del más nuevo en el top 4 | Menos de un mes | Si es más viejo |
-| 9 | Costo por concepto nuevo | Producción por concepto | Conceptos con IA con tope de USD 100 | |
+| 9 | Costo por concepto | Producción por concepto | Conceptos con IA con tope de USD 100 | |
 
 **Otros datos de la imagen**
-- Volumen de referencia: el piso por cliente es 10 al mes. Las cuentas de los casos de estudio hicieron 20 a 40 al mes, y la app hizo 20 a 40 al mes por persona.
-- El caso de mascotas: el mapa de personas se rehízo por la condición de salud del perro.
-- La regla de presupuesto se lee en Triple Whale o en una hoja, nunca solo en Meta.
-- Fuente que cita: una cuenta de mascotas de Growthhub (datos de Meta, 60 días), su plan de conceptos por cliente y un conteo de 31 días de anuncios nuevos de 20 marcas DTC, noviembre 2026.
+- El piso es 10 conceptos al mes por cliente. Las cuentas de los casos de estudio hacen 20 a 40 al mes; la app, 20 a 40 al mes por persona.
+- La regla de presupuesto se lee "en Triple Whale o en una hoja, nunca solo en Meta".
+- Fuentes que cita: una cuenta de mascotas de Growthhub (60 días), su plan por cliente y un conteo de 31 días de anuncios de 20 marcas DTC (noviembre 2026).
 
-**La hoja con datos reales de la cuenta eXtreme Variety** (1147766923328300, COP, solo lectura, últimos 30 días hasta el 12 dic 2026)
-- Las campañas activas son 2 testeos ABO creados el 11 dic 2026, con "NI" en el nombre (Nicaragua):
-  - "Testeo #1 / Blood Sugar NI": 11 anuncios con gasto, todos reels.
-  - "Testeo #1 / Beet Root NI": 4 imágenes y 4 reels "Rosabella".
-- Además gasta poco una campaña vieja "CBO / ADVANTAGE+ | Combo 2x1", de noviembre de 2024, con estado "WITH_ISSUES".
-- Gasto del período: COP 174.427 (testeos COP 136.210 y campaña vieja COP 38.217).
-- Anuncio top: "(REELS) AD 2 - bs2 c2" con COP 27.327, es decir 15,7 % del gasto, 5 compras de píxel y COP 5.465 por compra.
-- Compras de píxel en los testeos: 13. Son compras de Meta, no pedidos entregados.
+### 35.2 Por qué funciona: el mecanismo
 
-| Línea | eXtreme Variety | Lectura |
-|---|---|---|
-| 1. Gasto | COP 174.427 en 30 días, casi todo en 1 o 2 días | Muy por debajo del umbral de Lorenzo |
-| 2. ¿Cuello de botella creativo? | No según Lorenzo: por debajo de USD 20–30K al mes, lo que manda es oferta, margen y producto | |
-| 3. Anuncio top | 15,7 % | Justo en el límite, pero con 1 día de datos no dice nada |
-| 4. Conceptos nuevos | No se puede contar desde Meta: los nombres (bs1–bs9, r1–r4, imágenes) no dicen qué es concepto y qué es gancho | Hay que etiquetarlo en el nombre |
-| 6. Formatos | 2 (reel e imagen) | Por debajo de 3 |
-| 7–8. Ganadores | Todavía no hay: los testeos tienen 1 día | |
+1. **La subasta compra personas a través de anuncios.** Cada anuncio le gusta a un tipo de persona. Meta reparte el presupuesto entre los anuncios y no entre públicos que tú elijas. Si todos los anuncios se parecen, el dinero extra va a buscar más gente del mismo grupo.
+2. **Ese grupo se acaba y el costo sube.** Primero compran los más dispuestos; después hay que mostrarle el anuncio a gente cada vez menos dispuesta, o repetírselo a la misma. Por eso el CPA sube con el presupuesto: no lo sube el presupuesto, lo sube el cansancio del grupo.
+3. **Un concepto nuevo abre otro grupo.** Una persona, un dolor o un formato distinto le habla a gente que el anuncio anterior no tocaba. Por eso Lorenzo cuenta aparte los conceptos y los ganchos: el gancho mejora la tasa dentro del mismo grupo, y el concepto trae un grupo nuevo.
+4. **Las alertas son síntomas de lo mismo:**
+   - Un anuncio con más del 15 % del gasto: la cuenta depende de un solo grupo.
+   - Menos de 10 conceptos: no entran grupos nuevos.
+   - Último ganador de más de un mes: la producción dejó de encontrar grupos.
+5. **La regla de presupuesto es un control de velocidad.** Compara ayer contra 3 días para no reaccionar a un mal día suelto. Los pasos son chicos (10–20 % arriba, 5–10 % abajo) para no sacar el conjunto de su ritmo.
+6. **No se apaga el anuncio que gasta.** Meta le da la plata a ese anuncio porque espera resultados de él. Su CPA aislado puede verse alto, pero ayuda a las compras que se atribuyen a otros anuncios.
 
-**[mi lectura] Cómo aplicarlo a Nuvia nica**
-- Con este gasto, lo primero de la hoja que importa es la línea 2: oferta, margen, landing y tasa de entrega. Los 65 anuncios al mes son para cuando un producto ya vende.
-- Lo que sí sirve ya:
-  - Nombrar cada anuncio con concepto y gancho (por ejemplo `BS-C1-G3`), para poder contar las líneas 4 y 7.
-  - Sumar un tercer formato.
-  - No apagar el anuncio que más gasta solo porque su CPA se ve alto.
-  - Aplicar la regla de presupuesto con pedidos entregados de iComfly, no con las compras del píxel.
-- Antes de subir presupuesto en un testeo, que el anuncio tenga al menos 3 días de datos: la regla compara ayer contra los últimos 3 días.
-- La campaña vieja de Combo 2x1 de 2024 está "WITH_ISSUES" y sigue gastando. No la toqué; revísala.
+### 35.3 Contraste con otras fuentes y dónde no aplica
 
-## 36. Ryoru: 8 patrones de agentes con Claude (30)
+- **CEO_Vlad (§29) llega a lo mismo por otro camino.** Según los datos de Motion, solo el 34 % de los anuncios top 10 sigue en el top 10 dos meses después, y cerca del 5 % de lo que se lanza llega a ganador. Esto respalda la línea 8: los ganadores se gastan y hay que reponerlos. Pero Vlad dice que **no existe un "puntaje de similitud" oficial**. Lo de "Meta trata como uno los anuncios parecidos" es la lectura de Lorenzo, no un dato que Meta haya publicado.
+- **Luca Valori (§6) usa un CBO amplio, igual que el caso de mascotas.** Tus testeos son ABO, con presupuesto fijo por conjunto. En ABO, el reparto entre anuncios pasa dentro de cada conjunto, así que la línea 3 hay que leerla por conjunto y también por cuenta.
+- **Pruebas:** brief-videos-editor pausa un anuncio cuando gastó 3 veces el CPA objetivo sin vender. Lorenzo dice no apagar el que gasta. No chocan: la regla de 3 veces el CPA es para el anuncio que gasta y no vende; la de Lorenzo es para el que gasta y vende caro.
+- **Dónde no aplica:**
+  - **Por debajo de unos USD 20.000 al mes**, lo dice la propia hoja en la línea 2.
+  - **En contraentrega:** una compra del píxel no es plata. Lorenzo lee en Triple Whale, que mide pedidos pagados. Tú tienes que leer pedidos **entregados**.
+  - **Los casos son de quien vende el servicio:** el post termina invitando a agendar una llamada. Un solo caso de mascotas no prueba que el método funcione siempre.
+  - **Meta no publica un umbral fijo para salir de aprendizaje.** Con presupuestos chicos, un conjunto puede quedarse en aprendizaje mucho tiempo, y eso hace más lenta la lectura de cualquier regla.
 
-Post de @Ryorugg (649 me gusta y 850 guardados al bajarlo). Son 8 láminas en español que, según el pie de cada una, están "basadas en la documentación de Anthropic". Es un resumen de un tercero, no un documento oficial. El post cita otro de @Nozelcode con 14 recursos gratis para aprender IA; la lista quedó en el .txt de la carpeta, pero no abrí esos enlaces.
+### 35.4 Tus datos reales: eXtreme Variety (1147766923328300, COP)
 
-| # | Patrón | Qué es | Modelo que sugiere | Regla de oro |
+Consulta de solo lectura del 12 dic 2026, últimos 30 días. **Corrección a lo que dije antes:** la campaña "CBO / ADVANTAGE+ | Combo 2x1" está **pausada**. Gastó COP 38.217 en noviembre, apuntaba a regiones de **Colombia** y no es de Nicaragua. Hoy todo el gasto de diciembre es de los 2 testeos de Nicaragua, creados el 11 dic 2026.
+
+**Por conjunto** (todos optimizan a compra, Advantage+ audiencia, país NI, edad 18–65, todos en "LEARNING")
+
+| Conjunto | Presupuesto diario | Gasto | CPM | CTR | Visitas a la página | Inicio de pago | Compras píxel | Costo por compra |
+|---|---|---|---|---|---|---|---|---|
+| Blood Sugar · C1 Videos 1 (9 videos) | COP 50.000 | 49.953 | 21.293 | 8,06 % | 109 | 18 | 4 | 12.488 |
+| Blood Sugar · C2 Videos 2 | COP 30.000 | 28.097 | 21.917 | 7,88 % | 52 | 8 | 5 | 5.619 |
+| Beet Root · C2 Videos Rosabella | COP 30.000 | 29.822 | 17.922 | 9,01 % | 77 | 6 | 2 | 14.911 |
+| Beet Root · C1 Imágenes ganadoras | COP 30.000 | 28.487 | 16.698 | 6,68 % | 43 | 2 | 2 | 14.244 |
+| **Total testeos** | **COP 140.000** | **136.359** | | | **281** | **34** | **13** | **10.489** |
+
+**Lo que dicen los números**
+- **El anuncio atrae; la página no cierra.**
+  - El CTR va de 6,7 a 9 % por conjunto y llega a 15,17 % en "(REELS) AD 3 - r3" y 13,48 % en "(IMG) AD 4 - Remolachas". Es muy alto.
+  - De 281 visitas solo 34 iniciaron el pago (12,1 %), y 13 terminaron en compra.
+  - Las imágenes son las que peor pasan a pago: 43 visitas y 2 inicios (4,7 %). En los videos de Blood Sugar C1 son 109 visitas y 18 inicios (16,5 %).
+  - Esto apunta a la línea 2: oferta, precio o página, no a falta de creativos.
+- **La línea 3, por cuenta:** "(REELS) AD 2 - bs2 c2" lleva COP 27.474, cerca del 20 % de los COP 136.359 de los testeos. Está por encima del 15 %, pero con un día y medio de datos no significa nada todavía.
+- **Las líneas 4 y 6:**
+  - Hay 2 formatos (reel e imagen). La hoja pide 3.
+  - Desde Meta no se puede contar cuántos conceptos hay: los nombres "bs1–bs9", "r1–r4" y "c2" no dicen si son conceptos o ganchos distintos.
+- **Un caso para la regla de pausa:** "(IMG) AD 1 - Pedi 2 lleva 3" gastó COP 13.579 con CTR 2,62 %, 7 visitas y 0 compras. Es la imagen que más gastó y la peor. Si el CPA objetivo fuera, por ejemplo, COP 10.000, todavía no llega a 3 veces el CPA. Hay que mirarla de nuevo mañana.
+- **Gasto proyectado:** COP 140.000 al día son unos COP 4,2M al mes. Es muy poco comparado con los USD 20.000 de Lorenzo (no consulté la tasa de cambio, pero a cualquier tasa razonable es menos del 10 %).
+
+**Lo que no puedo ver**
+- Precio, costo y margen de Nuvia nica.
+- La tasa de entrega en Nicaragua.
+- Cuántas de las 13 compras del píxel son pedidos reales.
+- El iComfly conectado aquí es solo de LUVIEN, Colombia. Para ver Nuvia, el conector tiene que estar en esa tienda.
+
+### 35.5 Qué hacer en Nuvia nica, en orden (propuesta; no cambié nada)
+
+1. **Sacar el CPA objetivo real.**
+   - CPA máximo por pedido entregado = precio − costo del producto − flete − costo de devolución prorrateado.
+   - CPA máximo por compra del píxel = ese número × tasa de entrega × (pedidos reales ÷ compras del píxel).
+   - Sin esto, ninguna regla de la hoja se puede aplicar. Hacen falta tu precio, el costo y la tasa de entrega de Nicaragua.
+2. **Cuadrar el píxel con los pedidos.** Contar los pedidos reales de Nuvia del 11 y 12 dic y compararlos con las 13 compras del píxel. Si no coinciden, el píxel cuenta mal o hay pedidos duplicados.
+3. **Esperar 3 días de datos antes de tocar presupuestos.** Los testeos empezaron el 11 dic, así que la primera decisión sería el 14 dic, con la regla de §28 aplicada al CPA de pedido entregado.
+4. **Atacar la fuga de la página primero.** 12,1 % de visitas que llegan a pago, con CTR de 7 a 9 %, quiere decir que la gente entra con interés y no avanza. Las piezas de §33B (combos de 1, 2 y 3, precio por día, reseña junto al botón, "pagas al recibir") van antes que más videos.
+5. **Nombrar cada anuncio con concepto y gancho** (por ejemplo `BS-C01-G03-REEL`), para poder contar las líneas 4, 7 y 8 sin adivinar.
+6. **Sumar un tercer formato** en el siguiente testeo, con la regla de riesgo de §27: persona y ángulo probados, y solo el formato nuevo.
+7. **Mantener el anuncio que más gasta mientras venda.** Pausar solo los que lleguen a 3 veces el CPA objetivo sin venta.
+
+### 35.6 Qué medir para saber si funcionó
+
+| Métrica | Fuente | Cada cuánto | Señal buena |
+|---|---|---|---|
+| CPA por pedido **entregado** | iComfly de Nuvia + gasto de Meta | Semanal | Por debajo del CPA máximo del paso 1 |
+| Visitas → inicio de pago | Meta (visitas e inicios de pago) | Semanal | Sube desde 12,1 % después de cambiar la página |
+| Compras del píxel ÷ pedidos reales | Meta contra iComfly | Semanal | Cerca de 1 |
+| Tasa de entrega en Nicaragua | iComfly de Nuvia | Semanal | Sube o se mantiene al escalar |
+| Porcentaje del anuncio top | Meta, por cuenta y por conjunto | Semanal | 5 a 15 % |
+| Conceptos nuevos y cuántos llegan al top 4 | Nombres de anuncios + Meta | Mensual | 10 o más y al menos 1 al top 4 |
+| Formatos y el peso del mayor | Meta | Mensual | 3 o más, ninguno sobre 40 % |
+
+## 36. Ryoru: 8 patrones de agentes con Claude · análisis profundo (30)
+
+**Fuente:** post de @Ryorugg (649 me gusta y 850 guardados al bajarlo), con 8 láminas en español: `30-ryoru-patrones-agentes-claude/pagina_1..8.jpg`.
+- El pie de cada lámina dice "basada en la documentación de Anthropic". Es un resumen hecho por un tercero.
+- **[mi lectura]** Los patrones 2 a 6 coinciden con el artículo de Anthropic "Building effective agents" (dic 2024): encadenar prompts, enrutar, paralelizar, orquestador con trabajadores y evaluador-optimizador. Lo sé de memoria; no lo abrí ahora.
+- Los nombres de modelos de cada lámina (Haiku, Sonnet y Opus 5.5) son la sugerencia del autor.
+- El post cita otro de @Nozelcode con 14 recursos gratis; la lista está en el .txt y no abrí esos enlaces.
+
+### 36.1 Qué dice cada lámina
+
+| # | Patrón | Qué es | Modelos que sugiere | Regla de oro (textual en lo esencial) |
 |---|---|---|---|---|
-| 1 | Agente único | Un modelo, pocas herramientas y un prompt completo. Empezar aquí y sumar agentes solo cuando un prompt ya no alcance | Sonnet; Opus solo para planear cuando el plan no cabe en un prompt | El resultado de la herramienta vuelve como resultado de herramienta, no como mensaje del usuario. Bucle con límite de pasos |
-| 2 | Encadenar prompts | Pasos fijos en orden, la salida de uno es la entrada del otro, con un control en el medio | Sonnet | Si el orden es fijo, va en el código; no hacer que el modelo lo decida cada vez |
-| 3 | Enrutamiento | Un clasificador barato lee la entrada y la manda al prompt o modelo correcto | Haiku clasifica, Sonnet atiende | Guardar la clase de cada caso para ajustar el reparto |
-| 4 | Paralelizar | Partes independientes a la vez, y luego se unen o se vota | Sonnet | Si las partes no dependen entre sí, nunca en serie; limitar cuántas para no gastar de más |
-| 5 | Orquestador | Opus divide en 3–5 enfoques, un trabajador por enfoque en su propia ventana, y una síntesis | Opus orquesta, Sonnet trabaja | Los trabajadores devuelven resúmenes, no todo el contexto |
-| 6 | Evaluador-optimizador | Uno escribe, otro puntúa con criterios claros, se corrige y se repite | Sonnet escribe, Opus evalúa | Condición de parada y límite de rondas; puntuar con criterios, nunca a ojo. Ejemplo: puntuar de 1 a 5, corregir si es menos de 5, máximo 3 rondas |
-| 7 | El harness | Lo que rodea al modelo: herramientas mínimas, contexto corto que se carga cuando hace falta, hooks y sandbox | Los tres | Antes de usar una herramienta, bloquear secretos; después de cada edición, revisar. Leer nunca pide permiso. (Es la página que, según el post, "ahorra dinero") |
-| 8 | Evals | Un set fijo de tareas reales: se corre antes y después de cada cambio y solo se queda lo que sube la nota | Opus | Guardar cada corrida para poder reproducir un fallo; nunca fiarse de una sola corrida |
+| 1 | Agente único | Un modelo, pocas herramientas y un prompt completo; "empieza aquí y añade agentes solo cuando un único prompt ya no pueda con el trabajo" | Sonnet; Opus solo para planear | El resultado de la herramienta vuelve como resultado de herramienta, no como turno del usuario; bucle acotado (ejemplo: tope de 8 pasos) |
+| 2 | Encadenar prompts | Pasos fijos; la salida de uno es la entrada del siguiente, con un control barato en el medio | Sonnet | "Si el orden es fijo, ponlo en el código" |
+| 3 | Enrutamiento | Un clasificador barato manda cada entrada a su prompt o modelo | Haiku clasifica, Sonnet atiende | Guardar la clase de cada caso para ajustar el reparto |
+| 4 | Paralelizar | Partes independientes a la vez; se unen o se vota (ejecutar 3 veces y votar) | Sonnet | Si no dependen entre sí, nunca en serie; limitar el reparto |
+| 5 | Orquestador | Opus divide en 3–5 enfoques; cada trabajador en su ventana; síntesis al final | Opus y Sonnet | Los trabajadores devuelven resúmenes, no el contexto en bruto |
+| 6 | Evaluador-optimizador | Uno escribe, otro puntúa con criterios claros, se corrige y se repite | Sonnet escribe, Opus evalúa | Condición de parada y tope de rondas; puntuar de 1 a 5, máximo 3 rondas |
+| 7 | El harness | Herramientas mínimas, contexto corto bajo demanda, hooks y sandbox | Los tres | Bloquear secretos antes de cada herramienta; revisar después de cada edición; leer nunca pide permiso |
+| 8 | Evals | Un set fijo de tareas reales, antes y después de cada cambio; solo se queda lo que sube la nota | Opus | Guardar cada corrida; nunca fiarse de una sola |
 
-**[mi lectura] Dónde ya está cada patrón en lo tuyo y qué le falta**
-- **Bot de WhatsApp de iComfly (patrón 3):** los mensajes de Nuvia y LUVIEN mezclan intenciones: comprar, confirmar, novedad de entrega, queja. Enrutarlos por tipo, cada uno con su respuesta, es lo que propone la lámina 3. No sé cómo está armado hoy el asistente por dentro, así que antes de proponer un cambio hay que mirarlo (solo lectura) con tu permiso.
-- **Copys y guiones con tus skills (patrón 6):** escribir con la skill y luego puntuar con una lista fija; por ejemplo, la revisión de la primera línea de copys-meta y las 20 leyes de §32. Corregir hasta aprobar, máximo 3 rondas.
-- **El radar semanal (patrones 4 y 5):** ya trabaja así, con búsquedas en paralelo de TikTok y Meta que se unen en un informe.
-- **Evals para el bot (patrón 8):** las pruebas A/B de autorespuesta de iComfly son la versión práctica. Un set fijo de 20 conversaciones reales de Nicaragua, sin datos personales, para probar cada cambio del asistente antes de activarlo.
-- **Nuvia nica en particular:** el enrutamiento por tipo de mensaje y un set de pruebas con conversaciones de Nicaragua (sus palabras, sus ciudades, su moneda) evitan que el bot responda con el tono o los datos de Colombia.
+### 36.2 Por qué funciona: el mecanismo
+
+- **Agente único primero.** Cada agente que sumas es otra llamada, otra latencia y otro punto donde algo se rompe. Si un prompt basta, cualquier otra estructura solo agrega costo y errores.
+- **Encadenar y enrutar.** Un prompt que hace una sola cosa tiene menos instrucciones que se contradicen, y el modelo se equivoca menos. Si la decisión de "qué hacer ahora" va en el código o la toma un clasificador barato, el modelo caro no gasta tokens decidiendo el camino.
+- **Paralelizar y votar.** Las respuestas de un modelo varían de una corrida a otra. Si se corre 3 veces y se vota, los errores sueltos se cancelan. Cuesta 3 veces más, por eso es solo para lo que importa.
+- **Orquestador.** Cuanto más larga la ventana de contexto, peor atiende el modelo a lo que está en el medio. Si cada trabajador ve solo su parte y devuelve un resumen, cada ventana queda chica y la síntesis ve solo lo necesario.
+- **Evaluador.** Juzgar contra una lista concreta es más fácil que crear desde cero. Por eso un segundo paso con criterios explícitos detecta fallas que el primero no vio. El tope de rondas evita que corrija para siempre.
+- **Harness y evals.** La mayoría de los tokens que se pagan son de **entrada**: todo lo que se le manda al modelo en cada llamada. Recortar ese contexto baja el costo y mejora la atención. Como el modelo no responde igual dos veces, solo un set fijo de casos dice si un cambio mejoró o fue suerte.
+
+### 36.3 Contraste y dónde no aplica
+
+- **Con Nicolò Ricci y Greg Isenberg (§18):** ellos dicen lo mismo en otro lenguaje. Una skill por tarea es el patrón 3. Las correcciones que se vuelven reglas, y probar antes de cambiar, son el patrón 8.
+- **Con CEO_Vlad (§29):** su "cada revisión se vuelve una regla" y el brief separado del guion son los patrones 7 y 2 aplicados a la edición de video.
+- **Dónde no aplica o falla:**
+  - Las láminas hablan de agentes de **código** (PR, lint, typecheck). En un bot de WhatsApp, los "hooks" son otra cosa: reglas que bloquean, por ejemplo, prometer una fecha de entrega que la transportadora no cumple.
+  - **Los modelos que sugieren no son los de tu bot.** El iComfly de LUVIEN corre casi todo con `deepseek-v4-flash` (37.048 de 37.972 llamadas en 30 días). La lógica de "barato para clasificar, caro para lo difícil" sí se traslada; los nombres no.
+  - Cuando el mismo modelo escribe y evalúa, tiende a aprobarse a sí mismo. El evaluador necesita criterios escritos y, si se puede, otro modelo.
+  - Los evals necesitan casos con respuesta "correcta" conocida. En confirmación de pedidos, lo que se quiere al final es que el pedido se entregue, y eso se sabe días después.
+
+### 36.4 Tus datos reales: el bot de iComfly
+
+Consulta de solo lectura del 12 dic 2026. **Ojo: el iComfly conectado aquí es LUVIEN (Colombia), creada el 4 nov 2026.** Nuvia nica no está conectada a esta sesión, así que no veo su bot; lo de abajo es LUVIEN, que sirve de molde.
+
+**Uso del bot, últimos 30 días** (`stats_ia`, del 12 nov al 12 dic)
+
+| Agente | Llamadas | Respuestas | Chats | Porcentaje de llamadas |
+|---|---|---|---|---|
+| Logística | 31.705 | 31.705 | 5.494 | 82,2 % |
+| Ventas | 3.677 | 3.677 | 735 | 9,5 % |
+| Carritos | 2.774 | 2.774 | 618 | 7,2 % |
+| Visión | 437 | 0 | 0 | 1,1 % |
+| **Total** | **38.593** | **38.156** | **6.298** | |
+
+- **Costo:** USD 91,09 en 30 días, con 952.716.525 tokens. Son cerca de USD 0,0145 por chat atendido.
+- **Errores:** 0 llamadas con error. La latencia sale en 0 ms, lo que parece un dato que no se registra, no un valor real.
+- **Tokens:** en `get_bot_metrics` (30 días) fueron 930.116.448 de entrada contra 9.085.646 de salida. Son unas **102 veces más tokens de entrada que de salida**, y cerca de **24.500 tokens de entrada por llamada**.
+- **Respuestas fijas:** el bot tiene **0 intents** (`intents_chatbot`). Todo lo resuelve el modelo; no hay respuestas fijas para las preguntas repetidas.
+- **Ventas atribuidas al bot:** 4.469 pedidos y COP 496.144.284. No sé cómo las calcula iComfly; no las tomaría como ventas que el bot generó por sí solo.
+
+**Entregas, últimos 30 días** (`tasa_entrega`)
+
+| Total | Entregados | Cancelados | Devoluciones | Sin cerrar (el resto) |
+|---|---|---|---|---|
+| 6.246 | 1.730 | 1.574 | 486 | 2.456 |
+
+- iComfly reporta una tasa de entrega de 27,7 %, pero la calcula sobre el total, incluidos los 2.456 sin cerrar.
+- Entre los pedidos ya cerrados: 45,6 % entregados (1.730 de 3.790), 41,5 % cancelados y 12,8 % devueltos.
+- Entre los despachados ya cerrados: 78,1 % entregados (1.730 de 2.216).
+- **La fuga más grande son las cancelaciones antes de despachar (1.574)**, justo el trabajo del agente de logística.
+
+### 36.5 Cómo se ve cada patrón en tu bot y qué falta
+
+- **Patrón 3: ya está.** iComfly reparte entre logística, ventas, carritos y visión. Lo que falta es lo que dice la regla de oro: **guardar por qué cancela cada pedido**, para ajustar el reparto y las respuestas.
+- **Patrón 7: el contexto pesa.** 24.500 tokens de entrada por llamada con un modelo barato no es un problema de plata (USD 91 al mes), pero sí puede serlo de calidad.
+  - **[mi lectura, no medido]** Con mucho contexto, el modelo atiende peor las reglas clave de la confirmación.
+  - Para saber qué se le manda en cada llamada hay que ver la configuración del asistente de logística. Es una lectura sensible y no la hice sin tu permiso.
+- **Patrón 2: no hay pasos fijos.** Con 0 intents, preguntas como "¿cuándo llega?" o "¿puedo pagar al recibir?" pasan siempre por el modelo. Una respuesta fija para las más repetidas sería la parte del camino que "va en el código".
+- **Patrón 8: no hay set de pruebas.** Es lo que más falta, porque cada cambio al bot de logística mueve 5.494 chats al mes.
+
+### 36.6 Qué hacer, en orden (propuesta; no cambié nada)
+
+1. **Conectar Nuvia nica.** Sin su iComfly en esta sesión, todo lo de Nicaragua sale de LUVIEN. Lo haces tú, desde el conector de iComfly.
+2. **Medir la línea base de cancelación por motivo**, en LUVIEN y en Nuvia por separado: cuántas cancelaciones son "no contestó", "ya no lo quiere", "no tiene plata" o "dirección mala". Sin esto no se sabe qué cambiar.
+3. **Armar el set de pruebas (patrón 8):**
+   - 20 conversaciones reales de confirmación, 10 entregadas y 10 canceladas, sin nombres ni teléfonos.
+   - Para Nuvia, conversaciones de Nicaragua.
+   - Cada cambio al asistente se corre contra ese set antes de activarlo.
+4. **Escribir la lista de evaluación del mensaje de confirmación (patrón 6),** con los 6 puntos de §33C:
+   - "SÍ, lo recibo" escrito.
+   - El porqué del mensaje.
+   - "Ya está separado a tu nombre".
+   - El monto exacto.
+   - El tiempo real de entrega.
+   - Un buen cierre.
+   - Se puntúa de 1 a 5 y se corrige hasta aprobar, con un máximo de 3 rondas.
+5. **Probar en real con la prueba A/B de autorespuesta de iComfly,** midiendo entrega y cancelación, no respuestas.
+6. **Solo después, recortar el contexto (patrón 7),** con tu permiso para leer la configuración del asistente de logística.
+
+### 36.7 Qué medir para saber si funcionó
+
+| Métrica | Hoy en LUVIEN (30 días) | Señal buena |
+|---|---|---|
+| Cancelados ÷ pedidos cerrados | 41,5 % (1.574 de 3.790) | Baja |
+| Entregados ÷ pedidos cerrados | 45,6 % (1.730 de 3.790) | Sube |
+| Devoluciones ÷ despachados cerrados | 21,9 % (486 de 2.216) | Baja |
+| Tokens de entrada por llamada | ~24.500 | Baja sin que suban las cancelaciones |
+| Nota del set de 20 conversaciones | No existe todavía | Sube en cada cambio que se deja |
+| Lo mismo para Nuvia nica | No lo veo | Hay que conectar su iComfly |
