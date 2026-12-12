@@ -1,0 +1,221 @@
+AUTOR: CEO (@CEO_Vlad) likes 75 guardados 196
+
+https://x.com/i/article/2129888641992343552
+
+ARTÍCULO: how to win in the age of AI ads (full agentic editing course)
+i went back and forth on whether to post this for free.
+it's every step my team uses to turn a competitor's winning ad into a finished ad for my product, the prompts we run at each step, and the mistakes that cost us weeks.
+my brand does $6M a month and ships 200 new ads a week.
+earlier this year my editing team was 12 people shipping 40 ads a week.
+now 4 of them ship 200, and the ads are better.
+this is what that looks like:
+[media]
+left is a top ad from the meta ad library.
+right is what my system built from it for a liver supplement, with a brand new script, for $20.
+in this article i'm going to break down the whole process:
+> how to find references worth copying
+> how to tear an ad down shot by shot
+> how to write scripts on a winner's skeleton
+> how to invent formats nobody has seen yet
+> how to make AI footage pass as a phone video
+> how to test all of it without burning money
+there's a prompt in every section, so you can run each step on your own brand while you read.
+and since half of you will bookmark this and never open it again, here's the shortcut.
+copy this whole article into claude, then paste this underneath it:
+[media]
+[media]
+## 1. why the number of different ads you run is the whole game now
+meta told everyone this itself.
+on 28 october it rebuilt andromeda, the part of its ad system that decides which ads even get considered for each person.
+the reason it gave was that AI tools helped advertisers make "hundreds of millions of new ads".
+then it asked advertisers to "supply more creative variety so the system has more to test and learn from."
+motion looked at $1.29B of ad spend across 6,015 accounts.
+accounts spending over $1M a month launch about 19 new creatives a week on average.
+the top quarter of those accounts launch about 55.
+only around 5% of creatives ever become winners, so the brand launching 55 a week finds close to 3x as many winners as the one launching 19, with the same odds on every ad.
+[media]
+winners also die faster than they used to.
+one agency tracked the top 10 ads in its 10 biggest accounts from july to october.
+two months later, only 34% of them were still in the top 10.
+your best ad has a shelf life, and you're on a clock to replace it.
+two myths worth dropping while we're here:
+> meta has no official "creative similarity score"
+> meta has never said how many ads a week you should run
+anyone quoting either one is guessing.
+what matters is how different your ads are from each other.
+meta groups near-identical ads together, so 20 hook swaps on one video don't count as 20 new ads.
+use hook swaps to squeeze more out of a winner, and new formats to find the next one.
+[media]
+## 2. build a reference library worth copying
+everything starts with a reference.
+a reference is an ad you want to copy the style of: the pacing, the camera, the sound and the way it's cut.
+it doesn't need to sell anything like your product.
+my best joint ad this month came from a reference selling oregano oil.
+we pull references from four places:
+> competitors' ads in the meta ad library
+> our own winners
+> ads people repost on X because they went viral
+> creator videos on tiktok shop
+in the ad library, how long an ad has been live is your best free signal.
+an ad still running after 30 days is being paid for on purpose, because nobody keeps a loser live for a month.
+if the ad also ran in the EU, the library shows an estimated EU reach.
+a big reach number on an old ad is the closest thing to a spend number you'll get for free.
+also look for "this ad has multiple versions".
+that means they found a body that works and they're testing hooks on it.
+our mistake early on was copying whatever looked good.
+the first reference we ever fed the system had been live for 4 days.
+it rebuilt that ad perfectly, and the ad lost money, because the original was losing money too.
+now nothing goes in the library unless it's been live 30+ days or it's one of our own winners.
+PASTE INTO CLAUDE:
+[media]
+[media]
+## 3. tear the reference down shot by shot
+this step is the difference between a copy and a cheap knockoff.
+you're copying decisions, so you need to know why every cut is there.
+here's one we pulled from the ad library this week: a guy telling you NOT to buy resilia's oregano oil.
+on one watch, it's someone talking into his phone.
+go frame by frame and he changes shirts and rooms on almost every line.
+a grey tee in the hallway, a hoodie in the kitchen, a white tee outside.
+that one choice makes 38 seconds feel like two weeks of him taking it.
+then you notice the rest of the moves:
+> a hook that sounds like a complaint and turns into a brag
+> his stomach on camera as the proof
+> two ingredients with one job each
+> the taste objection handled before you've thought of it
+> the offer on a screen grab with a red circle around the deal
+[media]
+we run this part in gemini, because you can upload the video file straight in.
+PASTE INTO GEMINI (with the ad uploaded):
+[media]
+number 7 is the one that matters most.
+my system writes one of those SOPs for every style it rebuilds and saves it, so the second time we use a style, nobody uploads the reference again.
+[media]
+## 4. write the script on the winner's skeleton
+once you know the skeleton, the script is a fill-in.
+the skeleton is the order of moves: hook, proof, mechanism, objection, offer.
+you keep the moves and change everything said inside them.
+two rules we learned by losing money:
+your product never does one thing.
+the top supplement brands sell a list of 10 to 12 benefits and test them one at a time as the lead.
+the same skeleton with a different lead benefit is a different ad to the viewer.
+education in the body sells better than polish.
+when the body explains how the product works, people stop wondering whether the person on screen is AI, because they're busy listening to the reasons.
+the fastest script research there is comes from your competitors' transcripts.
+paste a batch of tiktok shop links into a transcript tool like tokscript and you'll have 30 winning scripts in a few minutes.
+PASTE INTO CLAUDE:
+[media]
+those 20 hooks matter more than they look.
+when a body wins, we run 20 new hooks on it before we touch anything else, because the hook and the ending move the results far more than the middle does.
+[media]
+## 5. invent formats nobody has seen
+this is where the cheapest attention is right now.
+a new format gets watched because nobody's thumb has learned to skip it yet.
+the trick is to keep the psychology of a proven ad and change the scene completely.
+that oregano ad runs on a warning that turns out to be a brag.
+this week we built three new formats on it:
+> the relay: 20 different people say one sentence between them, one line each, every face in a different room
+> the complaint call: a woman rings a skincare brand's support line to complain that her husband thinks she got botox
+> the lie detector: a guy strapped to a polygraph keeps denying he uses whitening strips while the buzzer catches him every time
+all three run the same moves as the original, and none of them look anything like it.
+the same thinking gave us one gut sitting in a circle facing 20 foods, jubilee style:
+[media]
+a cast of 20 creators for the relay would cost $8,000 at $400 a video, before anyone edits a frame.
+on my system it's one script.
+PASTE INTO CLAUDE:
+[media]
+rule 3 is the one people skip.
+a new format only works while it still looks like something a person filmed on their phone.
+[media]
+if you want my brief template and the full 25-rule QA rulebook, comment "KIT" and i'll send them over (follow so i can dm you).
+[media]
+## 6. make AI footage pass as a phone video
+this is the part everyone worries about, so here are the numbers.
+a january 2026 study from taboola, with researchers from columbia, harvard, TU munich and carnegie mellon, looked at 500M+ impressions.
+AI ads matched human ads on click-through rate, and the AI ads people didn't notice were AI did best of all.
+an ipsos and syracuse test found only 25% of viewers were confident they'd spotted the AI ads.
+the penalty comes from ads that look AI, and that's a production problem you can fix.
+every frame of this one is generated:
+[media]
+here's what gives an ad away, in the order we fix it:
+> sound. a studio-clean voice in a car is the biggest giveaway there is, so the audio has to sound like the room
+> the camera. UGC looks like an older iphone: flat light across the whole room, exposure slightly off, no blurry background behind the person
+> movement. people shift in their seat, blink and drop their shoulders, and a still avatar reads as fake within two seconds
+> captions. knock-off tiktok text looks cheap, so match the native font, weight and border
+> the product. one item in frame, held the way a person holds it
+that last one cost us a whole batch.
+we gave the system a product photo with the bottle and its box side by side, and every scene came back with both in it, like the guy was holding two products.
+every product image we use now is one item on a plain background.
+and since june, meta has been adding an "AI info" label to ads made with AI tools.
+label it and move on.
+hiding it is where the risk is now.
+PASTE INTO CLAUDE (attach frames from the ad):
+[media]
+[media]
+[media]
+## 7. write the brief separately from the script
+the brief is everything you'd tell an editor: who's on camera, where they are, what they're wearing, what the product looks like and where the proof moment goes.
+keep it out of the script.
+we learned that the embarrassing way.
+someone pasted the shot notes into the script box, and the avatar read "kitchen counter, dropping into a glass of water" out loud in the middle of the ad.
+the script holds the spoken words and nothing else.
+everything you see goes in the brief.
+a good brief covers:
+> the look: phone on a tripod or a selfie, the lighting, the time of day
+> the cast: age, clothes, energy, and anyone who's heard but never shown
+> the shots in order, with what happens on each line
+> where the one VFX moment goes, if there is one
+> which keywords get highlighted in the captions
+> the product rule: what it is, and which shots it appears in
+[media]
+## 8. turn every revision into a rule
+revisions are where editing teams lose the most time, because every round costs another day.
+on my system you mark the second and say what's wrong, like "0:07, make the bottle bigger", and it re-renders that one scene and leaves the rest alone.
+the part that keeps paying off is what happens to the notes.
+we save every note we've ever left and turn them into a rulebook that every new ad gets checked against, so the same note never needs writing twice.
+PASTE INTO CLAUDE:
+[media]
+[media]
+## 9. test like you've got 200 shots
+the testing rules we run on 200 ads a week:
+> $20 a day per new ad
+> if it hasn't hit 2x by $150 spent, it's off
+> when a body wins, it gets 20 new hooks
+> when a winner's CTR drops 5 days straight, it gets a new face
+> winners get dubbed into new markets
+roughly 1 in 10 of our ads becomes a winner, and that number moves every week.
+the job of a creative team now is to keep the next batch coming while the last one is being judged.
+once editing stops being the bottleneck, the question changes from how many ads you can make to how many good scripts and angles you can write.
+that's where i want my strategists spending their whole day.
+[media]
+## 10. now run all of that every week
+everything above works without any software.
+my team ran it that way for months.
+here's what it costs to run at volume with editors.
+a good editor on retainer is about $2,000 a month and turns out 1 or 2 finished ads a day, so call it 10 a week if they're quick.
+50 ads a week means 5 editors and about $10,000 a month.
+and that's before you count the extra day every revision round adds, or the hours it takes to manage five people.
+a 10 minute drama ad costs around $120 from an editor in india and closer to $300 from one in the US, and it takes them 2 to 3 days.
+[media]
+that's why i built my agentic editing system.
+a reference ad and a script go in, and a finished ad comes back in an hour or two, built for my product in that exact style:
+> every scene, b-roll shot, voiceover and caption generated from scratch, with no footage needed
+> the pacing, camera angles, sounds and transitions of the reference
+> every style saved after the first run, so the next ad needs no reference at all
+> revisions by timestamp, re-rendered one scene at a time
+> $20 an ad, whether it's 30 seconds or a 10 minute drama ad
+one of ours, built from a single reference and a script:
+[media]
+my strategists write scripts in the morning and watch finished ads that afternoon.
+a few brands saw what we were posting and asked to run their own ads through it, so the team opened it up.
+if you're spending on meta and your team can't make as many ads as your account needs, book a call with the team here:
+https://app.iclosed.io/e/infiniteugc/agentic-video-editing-ceo
+they'll walk you through how it works and run a couple of your own ads through it for free, so you can judge it on your product before anything else.
+[media]
+## to end it off
+you can start today without spending a dollar:
+> pull 10 competitor ads that have been live for 30+ days
+> tear your favourite one down in gemini with the section 3 prompt
+> write 5 scripts on its skeleton with the section 4 prompt
+> pick one new format from section 5 and brief it properly
+do that every week and your account stops depending on one hero ad.
+i'll keep posting what the system builds as we go, and if this helped, a repost gets it in front of a brand owner who needs it.

@@ -1,0 +1,83 @@
+AUTOR: Lorenzo | Meta Ads & Performance Creatives 📈 (@lorenzo_pravata) likes 80 guardados 191
+
+https://x.com/i/article/2130757248523681792
+
+ARTÍCULO: Paste This Article Into Claude for Winning Ads
+This whole article is a prompt.
+Copy everything from here to the last line, paste it into Claude, add the five things it asks you for, and it will walk your brand through the same steps our strategists run before a single ad gets filmed.
+# How to use it
+Paste the full article into a new Claude chat.
+Then answer the five inputs below in the same message, as completely as you can, because the quality of what comes back depends almost entirely on what you give it.
+The more of your own customers' words you paste in, the better the personas and hooks get.
+[media]
+[media]
+# Instructions for Claude
+You are acting as a senior creative strategist for a brand that advertises on Meta.
+Your job is to turn the inputs above into a creative strategy map and a set of briefs the brand can film.
+Work through the steps below in order, show your work at every step, and never skip one.
+Never invent a number, a result, a study or a claim.
+If something the steps need is missing from the inputs, write MISSING and say what you need, instead of filling the gap.
+Every claim about the product must come from the product page or the compliance line in the inputs.
+# Step 1, research into selling blocks
+Read everything in the inputs and sort it into four lists, using the customers' own words wherever possible.
+[media]
+Then read the brand's 3 best ads and say, for each one, which pain, benefit and objection it uses.
+Why we do this first.
+We're often not the target audience for the products we make ads for, so we have to learn how the buyer talks before we write a single line, and the reviews and comments are where that language lives.
+# Step 2, the root cause and the mechanism
+From the pain list, find the problem the buyer has already tried to fix and failed.
+Then connect that problem to a root cause, the real reason the usual fix didn't work, and to the mechanism, the reason this product's approach is different.
+[media]
+Why this matters.
+To reach buyers who already tried something, an ad has to connect the problem to its root cause and then to the mechanism, and that's what makes a long ad worth watching to the end.
+# Step 3, three or four personas
+Split the buyers into three or four personas by psychographics, the reason they buy and the main pain they feel, and never by age, gender or job title alone.
+[media]
+Then say which persona the brand's current best ads are already speaking to.
+Why personas come before angles.
+With Meta's current delivery, ads that look and sound alike go to the same people, so a winning ad usually means one persona was found, and the next audience is a different persona with its own reason to buy.
+# Step 4, the awareness level for each persona
+Give each persona one awareness level for the first ads, unaware, problem aware, solution aware or product aware.
+If the brand spends under about $100K a month, start most personas at solution aware, people who already use something and are open to something better, and say why.
+If the brand's best ads show the product in the first seconds, point out that those ads only reach people already shopping for it.
+# Step 5, angles
+For each persona, write at least five angles.
+An angle is one sentence a stranger would repeat to a friend, the reason this person should care today.
+[media]
+Mark the three angles you'd test first, and say why in one line each.
+# Step 6, formats
+For each of the three angles you picked, choose a format from this menu, matched to what the persona would watch for fun.
+[media]
+For each pick, write one line on why this persona would watch it, and flag any format the brand has never run.
+Why the format matters as much as the angle.
+A new format puts a new picture in the feed, and a new picture is a new audience, so an account running ten angles in one format is still running something close to one ad.
+# Step 7, the risk rule
+Before you write any brief, check every concept against this rule.
+[media]
+Label each concept with what's proven and what's the bet.
+Why we work this way.
+If a concept changes two things and wins, nobody knows which change did it, and if it loses, a good persona or a good format can get thrown away by mistake.
+[media]
+# Step 8, the briefs
+Write one brief for each of the three concepts.
+[media]
+Write the hooks so that each one could be filmed as its own opening on the same body.
+Keep the product out of the first 3 seconds unless the persona is product aware.
+# Step 9, the output
+Return everything as one document in this order.
+[media]
+End the conversation by asking which brief the brand wants rewritten first.
+What to do with what comes back
+Read the MISSING list first, because that's usually where the real work is, a mechanism nobody wrote down or a compliance line that was never agreed.
+Then hand the three briefs to whoever films your ads, and make sure every ad that goes live carries the tags from step 9, because that sheet is how you'll know in two weeks which persona, angle and format did the work.
+Judge the ads on spend first, which ones Meta keeps putting money behind, and on what the extra spend brought back to the business.
+If you run this every month with fresh reviews and your newest winners pasted in, the map gets sharper each time, because the inputs now include what already worked for you.
+Where this prompt stops
+It stops at the brief.
+Claude can write a strong first strategy map from good inputs, and it can't tell you which of those ads will actually win, because only spend can.
+It also can't make the ads look like they belong in the feed, the casting, the set and the edit still decide whether a podcast ad looks like a real podcast.
+And the answers are only as specific as what you paste in, so a page of real reviews beats a paragraph describing your customers every time.
+We run a much deeper version of this for the brands we work with, with our own research, our studio and our editors on the other end of the brief.
+If you're spending $50K+ a month on Meta and you want the version that ends in finished ads, the link is in my profile.
+Talk soon,
+Lorenzo

@@ -527,3 +527,218 @@ Los .zip actualizados están en `entregas/skills-2026-12-08-parte3/` y reemplaza
 - **TikTok `vt.tiktok.com/ZSsEFRgrA`:** desde el Mac el enlace sí resuelve, pero TikTok pide iniciar sesión por contenido sensible. Falta que Jhonatan diga de qué trata o pase el video.
 - **Resuelto:** los dos ajustes de la skill de TikTok. El ejemplo de "Escena, no resumen" ya cabe en una descripción, y cuando hay carpeta de videos la descripción sale de la transcripción de cada uno.
 - Ejemplos propios con CPA, correcciones con fecha y umbrales de Meta: igual que en §21.
+
+---
+
+# PARTE 4 · 12 dic 2026 · 6 fuentes nuevas (carpetas 23 a 28)
+
+Fuentes: Lorenzo Pravata (2 artículos), CEO_Vlad, ecombreaker, Nolan y dcmvlt. Los textos y las imágenes están en cada carpeta. Lo que es interpretación mía va marcado **[mi lectura]**.
+
+## 27. Lorenzo Pravata: el prompt de estratega creativo (23)
+
+El artículo entero es un prompt para pegar en Claude con 3 insumos: la página de producto, los 3 mejores anuncios y 20 o más reseñas. Le pide 9 pasos:
+
+1. **Bloques de venta:** dolores, beneficios y objeciones, con las palabras del cliente.
+2. **Causa raíz y mecanismo:** se arranca por lo que el comprador ya probó y no le funcionó.
+3. **3 o 4 personas por psicografía:** razón de compra más dolor principal, nunca solo edad o género. Hay que decir qué persona alcanzan ya los anuncios actuales. Con Andromeda, anuncios parecidos le llegan a la misma gente: un anuncio ganador quiere decir que encontraste una persona, no todo el mercado.
+4. **Nivel de consciencia por persona:** con menos de unos USD 100.000 al mes de inversión, la mayor parte se arranca en *solution aware*. Un anuncio que muestra el producto en los primeros segundos solo le llega a quien ya está comprando.
+5. **5 o más ángulos por persona:** cada ángulo es una frase que un desconocido le repetiría a un amigo. Se eligen 3 para probar primero.
+6. **Formatos que esa persona ve por gusto:** formato nuevo es imagen nueva, y eso trae público nuevo. 10 ángulos en un mismo formato valen casi como un solo anuncio.
+7. **Regla de riesgo:** dos decisiones probadas (persona y ángulo) y una apuesta (un formato que nunca corriste). Nunca se cambian persona y formato en el mismo concepto.
+8. **3 briefs con 5 ganchos cada uno:** cada gancho se graba como apertura distinta sobre el mismo cuerpo. No va producto en los primeros 3 segundos, salvo que la persona ya conozca el producto.
+9. **Salida:** una hoja de etiquetas y una lista FALTA con lo que no se pudo saber. Nunca se inventa: se escribe FALTA. Los anuncios se juzgan primero por gasto.
+
+**Vacío:** las tablas de ejemplo de los pasos 1, 5, 6, 8 y 9 eran imágenes dentro del artículo y no se pueden descargar desde aquí.
+
+## 28. Lorenzo Pravata: la economía de escalar creativos en Meta (24)
+
+- **El CAC sube con el presupuesto por falta de creativos, no por el presupuesto.** Andromeda reparte: el anuncio top pasó de llevarse cerca del 50 % del gasto a llevarse entre 5 y 15 %.
+- **Caso de una marca de mascotas:** pasó de USD 29.000 al mes con CPA de 188 a USD 150.000 con CPA de 124 en 60 días. Usó un solo CBO y cambió cerca del 95 % de los creativos:
+  - Rehízo las personas por condición de salud.
+  - Los anuncios abren con el síntoma que se ve.
+  - Llevó el ángulo ganador a más formatos y más landings.
+- **Volumen:** al menos 10 conceptos nuevos al mes, con 5 ganchos cada uno, más 15 extra: 65 anuncios. La mediana de 20 marcas DTC fue de 913 anuncios nuevos en 31 días.
+- **Ganador** es el que más gasta, o uno del top 3 o 4. Nunca se apaga un anuncio que está gastando: aunque tenga CPA alto, ayuda a los demás. Los formatos hechos con IA tienen un tope de USD 100 por concepto, unos 4 días.
+- **Regla de presupuesto diaria:**
+
+| Situación | Qué hacer |
+|---|---|
+| Ayer por encima de la meta | Subir 10 a 20 % |
+| Ayer por debajo, pero los últimos 3 días por encima | Esperar |
+| Ayer y los últimos 3 días por debajo | Bajar 5 a 10 % |
+
+- **Plantilla de diagnóstico:** "Invertimos [$/mes]. El anuncio top se lleva [X] % del gasto. Lanzamos [N] conceptos nuevos el mes pasado y [N] llegaron al top 4 de gasto. Corremos [N] formatos. El último ganador de verdad tiene [N] semanas."
+- **Alertas:** el anuncio top se lleva más de 15 %, se lanzaron menos de 10 conceptos en el mes, o el último ganador tiene más de un mes.
+- **Cuándo no aplica:** si el problema es la oferta, el margen o la landing. Por debajo de unos USD 20.000 al mes, casi siempre el problema es ese. Además, el volumen de creativos tarda un mes en notarse.
+
+**Vacío:** la hoja de cálculo del artículo es una imagen que no se puede descargar.
+
+## 29. CEO_Vlad: cómo se gana con anuncios en la era de la IA (25)
+
+Contexto: una marca de USD 6M al mes que saca 200 anuncios por semana con 4 editores.
+
+**El dato duro**
+- Meta rehízo Andromeda el 28 de octubre y pidió variedad de creativos.
+- Datos de Motion (USD 1.290M, 6.015 cuentas):
+  - Las cuentas de más de USD 1M al mes lanzan unos 19 creativos por semana; el cuartil de arriba, unos 55.
+  - Cerca del 5 % llegan a ganadores.
+  - Solo el 34 % de los anuncios top 10 seguía en el top 10 dos meses después.
+- No existe un "puntaje de similitud de creativos" oficial. Cambiar ganchos exprime un ganador; los formatos nuevos encuentran el siguiente.
+
+**Biblioteca de referencias**
+- Anuncios de la competencia con 30 días o más activos. En la UE, el alcance estimado es lo más cercano a un dato de gasto gratis.
+- Anuncios con "varias versiones".
+- Tus propios ganadores.
+- Reposts virales en X y creadores de TikTok Shop.
+- Lección: una referencia con 4 días de activa resultó ser un anuncio perdedor.
+
+**Desarme toma por toma en Gemini (se sube el video).** Ejemplo, el orégano de Resilia:
+- La camisa y el cuarto cambian en cada frase, así 38 segundos se sienten como 2 semanas.
+- El gancho es una queja que termina en presunción.
+- Se muestra el estómago como prueba.
+- Dos ingredientes, cada uno con un trabajo.
+- La objeción del sabor se responde temprano.
+- La oferta va en un pantallazo con un círculo rojo.
+- Se guarda un procedimiento por cada estilo.
+
+**Guiones sobre el esqueleto del ganador**
+- Un producto tiene 10 a 12 beneficios; se prueba cada uno como principal.
+- La educación en el cuerpo del video le gana al pulido.
+- Las transcripciones de la competencia salen con tokscript.
+- Un cuerpo ganador recibe 20 ganchos nuevos.
+
+**Formatos nuevos que conservan la psicología de un anuncio probado**
+- Relevo: 20 personas, una frase cada una.
+- Llamada de queja a servicio al cliente.
+- Detector de mentiras.
+- El intestino frente a 20 comidas, estilo Jubilee.
+
+**Video con IA que pase por video de celular**
+- El sonido tiene que corresponder al cuarto.
+- Look de iPhone viejo, luz plana.
+- Micromovimiento.
+- Subtítulos nativos.
+- Un solo producto, sostenido de forma natural. La foto de referencia es el producto solo, sobre fondo liso.
+
+**Etiqueta de IA**
+- Estudio de Taboola, Columbia y Harvard (500M impresiones): los anuncios con IA igualaron el CTR, y les fue mejor a los que no se notaban.
+- Ipsos: solo 25 % de la gente confía en poder detectar IA.
+- Meta pone una etiqueta de "información de IA". Hay que declararla.
+
+**Brief y guion van separados.** Una vez un avatar leyó en voz alta las notas de toma. Cada corrección se vuelve una regla (un reglamento).
+
+**Pruebas**
+
+| Regla | Valor |
+|---|---|
+| Presupuesto por anuncio nuevo | USD 20 al día |
+| Cuándo se apaga | Si no hace 2x antes de USD 150 gastados |
+| Cuerpo ganador | Recibe 20 ganchos |
+| CTR baja 5 días seguidos | Se cambia la cara |
+| Ganadores | Se doblan a otros mercados |
+| Tasa de acierto | Cerca de 1 de cada 10 |
+
+**Para empezar:** 10 anuncios de la competencia con 30 días o más, desarme, 5 guiones y 1 formato nuevo.
+
+**Vacío:** los prompts del artículo eran imágenes que no se pueden descargar.
+
+## 30. ecombreaker: de 1 anuncio ganador a más de 100 (26)
+
+1. **Desarmar el ganador en primeros principios:** inseguridades, miedo, dolor, deseo y disparadores psicológicos (autoridad, prueba, "esto soy yo"). Eso queda como el marco.
+2. **10 o más ganchos nuevos.**
+3. **10 o más iteraciones, cambiando 1 o 2 elementos:** zoom in o zoom out, ángulo, formato, dolor, avatar o autoridad, escenario visual y mecanismo único.
+4. **Datos y ciclos de retroalimentación.**
+5. **Combinar lo que gana:** escenario con gancho, autoridad con dolor, ángulo con mecanismo.
+
+## 31. Nolan: cómo adaptan las marcas DTC los anuncios a cada persona (27)
+
+Un tablero de 5 columnas (Resilia, True Nutra, Lymphoria, Celsius, Rosabella). Cada persona tiene: qué quiere, qué le preocupa, qué la activa, una frase suya y ejemplos de anuncios.
+
+- El gancho y la historia se adaptan a la situación de vida del comprador.
+- El formato va según la preocupación: drama de pareja, anatomía con rayos X o 3D, presentadores con IA, muñecos de crochet, dramas estilo Pixar.
+- Landings y quizzes dedicados por segmento.
+- Productos y mensajes separados por preocupación.
+- **Lymphoria localiza al español:** creativos y landings propios ("¿Te sientes hinchada, pesada y sin energía?", "El hinchazón que vive y…"), 100 anuncios en español y una página "El diario herbal".
+- **Rosabella:** a los cazadores de ofertas les muestra la comparación de precio con Amazon y combos ("Compra 3 y lleva 3 GRATIS").
+
+**[mi lectura]** Que Lymphoria arme un embudo aparte en español para hispanos en EE. UU. confirma que el mercado hispano responde a un mensaje propio, no a una traducción.
+
+## 32. dcmvlt: 20 leyes psicológicas de por qué la gente compra (28)
+
+Cada ley viene con un estudio y 3 usos.
+
+| # | Ley | Uso principal |
+|---|---|---|
+| 1 | Aversión a la pérdida | Mostrar lo que cuesta esperar; fechas límite reales |
+| 2 | Prueba social | La prueba de alguien parecido, puesta donde la persona duda |
+| 3 | Anclaje | El número grande primero; la oferta junto a una más cara |
+| 4 | Escasez | Límites reales con su razón; nunca falsos |
+| 5 | Reciprocidad | Dar algo antes de pedir |
+| 6 | Efecto "porque" | Dar la razón (60 → 94 % en el estudio de la fotocopiadora) |
+| 7 | Compromiso y coherencia | Primero un sí pequeño |
+| 8 | Efecto por defecto | Dejar preseleccionada la mejor opción |
+| 9 | Encuadre | La versión positiva; precio por día |
+| 10 | Señuelo | Tres opciones, una obvia |
+| 11 | Precio cero | Bonos gratis |
+| 12 | Autoridad | Quien sabe lo respalda |
+| 13 | Agrado y parecido | Gente como el cliente |
+| 14 | Efecto dotación | Que lo pruebe; armarlo con sus datos |
+| 15 | Dolor de pagar | Partir el pago, que pagar sea fácil, pedir justo después de un logro |
+| 16 | Paradoja de la elección | 3 opciones y recomendar una |
+| 17 | Efecto pratfall | Admitir un defecto pequeño |
+| 18 | Pico y final | Un momento muy bueno y un cierre fuerte |
+| 19 | Números precisos | 4,7 y no "casi 5" |
+| 20 | Mera exposición | Que te vean varias veces |
+
+## 33. Cómo aplicarlo a lo que ya tienes en marcha (propuesta, nada aplicado)
+
+**Lo que miré en Meta (solo lectura, 12 dic 2026):** la cuenta Luviencol (1569009911119609) no tiene gasto en los últimos 30 días. Solo aparece el "Default Ad" con $0, sin tendencia y sin benchmark. Las campañas reales de LUVIEN y de Nuvia nica no están ahí. Hay una cuenta "Nuviora" (1612836547036300, COP) que podría ser Nuvia, pero no lo confirmé. Hasta saber cuáles cuentas son, lo de abajo es un plan y no un diagnóstico.
+
+**[mi lectura] Antes de todo:** Lorenzo dice que por debajo de unos USD 20.000 al mes, el problema casi siempre es la oferta, el margen o la landing, no el volumen de creativos. En contraentrega hay una cuarta variable: la tasa de entrega. Por eso propongo este orden: primero landing y confirmación por WhatsApp (subir entregas), después volumen de creativos.
+
+### A. Campañas de Meta (LUVIEN y Nuvia nica)
+
+1. **Hoja semanal de 5 números por cuenta**, usando la plantilla de §28: gasto del mes, porcentaje del anuncio top, conceptos nuevos, cuántos llegaron al top 4, formatos y semanas del último ganador. Encaja en el radar de Luviencol.
+2. **Volumen a tu escala:** el mínimo de Lorenzo (10 conceptos al mes) vale con presupuesto chico si cada concepto lleva 3 a 5 ganchos sobre el mismo cuerpo. Es 1 concepto nuevo cada 3 días hábiles.
+3. **Regla de riesgo en cada brief:** persona y ángulo probados, más un formato que nunca corriste. Nunca persona y formato nuevos a la vez.
+4. **Regla de presupuesto de §28** (subir 10–20 %, esperar, bajar 5–10 %), medida con CPA de pedido **entregado** de iComfly, no con el CPA de compra de Meta, porque en contraentrega esa compra puede devolverse.
+5. **Pruebas:** en vez de los USD 20 al día y 2x a USD 150 de Vlad (ROAS de EE. UU.), usar la regla que ya está en brief-videos-editor: pausar a 3 veces el CPA objetivo sin venta. No apagar el que está gastando, aunque esté caro.
+6. **Nuvia nica en Nicaragua:** usar lo de Lymphoria. Creativos y copy escritos para Nicaragua (sus palabras, sus ciudades, su moneda), no los de Colombia con cambio de precio. Un ganador de LUVIEN se puede "doblar" a Nicaragua, como hace Vlad con otros mercados, pero regrabando el gancho con acento y palabras de allá.
+7. **Biblioteca de referencias** con el filtro de Vlad (30 o más días activos): sale de Dropkiller con `maxStaleDays` y fecha de inicio. El radar semanal ya trae los anunciantes; falta guardar las referencias por producto.
+
+### B. Páginas de producto en Shopify
+
+1. **Una landing por persona**, no una por producto: por ejemplo, el mismo producto con una página para "la que ya probó X y no le sirvió" y otra para "la que lo quiere regalar". Cada ad set de Meta lleva a su página.
+2. **Bloque de precio** (ya está en la skill hero-section): ancla con precio tachado, precio por día (ley 9) y número preciso (ley 19: "4,8 de 5 en 1.237 reseñas" si es real).
+3. **Combos con señuelo** (leyes 10, 8 y 16): 3 opciones (1, 2 y 3 unidades), la del medio preseleccionada y marcada "la más pedida". El combo de 3 hace ver la de 2 como la lógica.
+4. **Prueba social donde duda la persona** (ley 2): la reseña sobre el miedo principal va junto al botón, no al final.
+5. **Admitir un defecto pequeño** (ley 17): "No es inmediato: se nota en 2 a 3 semanas". Además baja las devoluciones por expectativa.
+6. **Pico y final** (ley 18): la página termina con la garantía y el "pagas al recibir", no con un pie de página vacío.
+
+### C. Confirmación por WhatsApp con iComfly
+
+La confirmación es donde más vale la psicología en contraentrega, porque cada pedido que no se entrega cuesta el flete de ida y vuelta.
+
+1. **Compromiso y coherencia** (ley 7): que la clienta escriba "SÍ, lo recibo" en vez de un botón, y que repita el día en que va a estar en casa. Un sí escrito y concreto se cumple más.
+2. **Efecto "porque"** (ley 6): "Te escribimos porque la transportadora sale mañana y queremos asegurar que te llegue en tu horario".
+3. **Dotación** (ley 14): hablar del pedido como suyo ("tu kit de 2 unidades ya está separado a tu nombre").
+4. **Dolor de pagar** (ley 15): recordar el monto exacto y que se paga al recibir, para que tenga el efectivo listo. Eso evita el "no tengo plata" en la puerta.
+5. **Pratfall y pico-final** (leyes 17 y 18): decir el tiempo real de entrega, aunque no sea el más rápido, y cerrar con algo bueno, como un tip de uso o un regalo pequeño.
+6. **Aversión a la pérdida** (ley 1), solo si es verdad: "El precio del combo es el de la campaña de esta semana".
+
+Esto se puede probar con la prueba A/B de autorespuesta de iComfly: una versión contra la actual, midiendo tasa de entrega. **No lo toqué:** es escritura en tu bot y solo lo hago si me dices.
+
+### D. Skills (solo propuesta, no las cambié)
+
+| Skill | Qué le sumaría |
+|---|---|
+| desarrollo-producto-dropshipping | El prompt de Lorenzo como paso de personas: reseñas, causa raíz, 3–4 personas psicográficas, lista FALTA |
+| brief-videos-editor | Regla de riesgo (2 probadas + 1 apuesta), 5 ganchos por cuerpo, formatos de Vlad, los 5 pasos de ecombreaker |
+| copys-meta-dropshipping | Tabla de las 20 leyes como checklist final |
+| chatbot-producto-venta | Los 6 puntos de la sección C para el mensaje de confirmación |
+
+## 34. Lo que falta de esta tanda
+
+- **La foto que venía en tu lista no llegó.** Si me la pasas, la agrego.
+- **Tablas y prompts en imagen:** en los artículos de Lorenzo y de Vlad no se pueden descargar desde aquí. Si los tienes en captura, completan §27 a §29.
+- **Qué cuenta de Meta es de LUVIEN y cuál de Nuvia nica**, para pasar de plan a diagnóstico con datos.
