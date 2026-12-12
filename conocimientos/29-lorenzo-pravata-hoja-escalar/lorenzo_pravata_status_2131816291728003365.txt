@@ -1,0 +1,65 @@
+AUTOR: Lorenzo | Meta Ads & Performance Creatives 📈 (@lorenzo_pravata) likes 10 guardados 10
+
+"Each time we increase the budget, our acquisition costs rise."
+
+A brand wrote that when they booked a call last week. On Meta that's almost always a creative supply problem.
+
+The one-page sheet we fill in before any budget increase, below.
+
+CITA de @lorenzo_pravata: https://x.com/i/article/2131762254219542529
+ARTÍCULO CITADO: The Economics of Scaling Creative on Meta
+"Each time we increase the budget, our acquisition costs rise."
+A brand owner wrote that as the reason they booked a call with us last week, and another one, a bigger account, wrote "increase the spend on Facebook" as theirs.
+It's the same problem from two sides, and on Meta in 2026 it's almost always a creative supply problem showing up as a cost problem.
+This is the one-page version of how we think about it: why CAC climbs when you push budget, what the numbers on the creative side have to look like for it not to, and the sheet we'd fill in for your account.
+It's written for brands spending $100K+ a month, where the next budget increase is the decision on the table.
+# Why CAC climbs when you raise the budget
+When you raise the budget, Meta has to find more buyers, and it finds them through your ads.
+On one pet account we manage, the top ad used to hold about 50% of the spend.
+Now the top ad holds 5 to 15%.
+That's Andromeda: the budget gets spread across more ads, and ads that look alike get treated as one, so one hero ad can't carry an account anymore.
+So when you push budget into an account with only a few genuinely different ads, the extra money goes to the same buyers those ads already reached, and each extra purchase costs more.
+That's the curve in the booker's sentence.
+The fix is giving Meta more different ads to spread the money across, so the extra budget reaches buyers your current ads never reached.
+# The case that shows it
+The same pet account went from $29,000 a month at a $188 cost per purchase to $150,000 a month at $124, in 60 days.
+Spend went up about five times and the cost per purchase went down, which is the opposite of the curve everyone expects.
+About 95% of what changed was the creative, and the campaign structure stayed the same: one CBO.
+What changed in the creative was the input: the persona map got rebuilt by health condition, the ads opened on the symptom the owner can see, and one winning angle got pushed into more formats, pages and landing pages.
+That's the whole economics in one account: the spend scaled because the number of different ads Meta could use scaled with it.
+# The one-page sheet
+These are the lines we fill in for an account before we talk about a budget increase.
+[media]
+The line most accounts skip is the one in the middle: new concepts, counted separately from hook variations.
+If you're testing 100 or 200 ads a month and not growing, what you need is more winning ads, and winners come from new concepts.
+# How many concepts a scaling account needs
+There's no single number, and anyone who gives you one without seeing your account is guessing.
+What we can tell you is where we start and what the market does.
+We plan at least 10 new concepts per brand per month, with 5 hook iterations each and 15 bonus ads on top, which is the 65.
+On some of our case-study accounts the volume that worked was 5 to 10 concepts a week, and on an app account it was 5 to 10 concepts per week for each buyer persona.
+And the brands you compete with test every day: when me and Claude counted the new ads 20 DTC brands launched on Meta in 31 days, the median was 913.
+You don't need to match that number, but it tells you how many new ads Meta is seeing in your category every month while yours stays flat.
+# The cost side
+The fear behind "our acquisition costs rise" is usually that more creative means a bigger bill with no guarantee.
+Three things change that math.
+Winners pay for the losers. A winner for us is an ad that becomes the top spender, or one of the top three or four, and one of those in a month covers a lot of tests that didn't make it.
+Ads that look expensive on paper still help. We never turn off an ad that's spending, because a high-CPA ad often helps the others convert.
+AI changed the cost per concept. AI formats run alongside the shoots, cut production to about 4 days, and we cap them at $100 per concept, which means more concepts for the same budget.
+Bigger brands can also afford a higher CPA than the rest of the category, and that's part of why they can keep scaling while a smaller competitor stops.
+# The budget rule we pair with it
+Creative supply decides how far you can scale, and the budget rule decides how fast.
+Above target yesterday, raise 10 to 20%.
+Below yesterday but above target over the last 3 days, wait.
+Below on both, cut 5 to 10%.
+Read it in Triple Whale or a sheet, never only in Meta.
+Pushing budget faster than the account gets new concepts is how you end up writing "each time we increase the budget, our acquisition costs rise".
+# Fill it in for your account
+Here's the template.
+"We spend [$ a month]. Our top ad takes [X]% of the spend. We launched [N] new concepts last month, and [N] of them became top-4 spenders. We run [N] formats. Our last true winner is [N] weeks old."
+If the top ad takes more than 15%, if fewer than 10 new concepts went live, or if your last winner is more than a month old, the next budget increase will cost you more per purchase, and the fix is on the creative side.
+# What this doesn't cover
+If your offer, margins or landing page are the problem, more concepts won't fix them, and below about $20K a month that's usually where the problem is.
+Creative volume also takes a month to show up, because the first month is the build.
+If you're spending $50K+ a month on Meta and every budget increase pushes your CAC up, the link is in my profile and we'll fill this sheet in with you.
+Talk soon,
+Lorenzo

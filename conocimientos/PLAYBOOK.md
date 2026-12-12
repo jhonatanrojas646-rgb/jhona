@@ -571,7 +571,7 @@ El artículo entero es un prompt para pegar en Claude con 3 insumos: la página 
 - **Alertas:** el anuncio top se lleva más de 15 %, se lanzaron menos de 10 conceptos en el mes, o el último ganador tiene más de un mes.
 - **Cuándo no aplica:** si el problema es la oferta, el margen o la landing. Por debajo de unos USD 20.000 al mes, casi siempre el problema es ese. Además, el volumen de creativos tarda un mes en notarse.
 
-**Vacío:** la hoja de cálculo del artículo es una imagen que no se puede descargar.
+**Hoja completa:** llegó en otro post de Lorenzo, ver §35 (carpeta 29).
 
 ## 29. CEO_Vlad: cómo se gana con anuncios en la era de la IA (25)
 
@@ -740,5 +740,57 @@ Esto se puede probar con la prueba A/B de autorespuesta de iComfly: una versión
 ## 34. Lo que falta de esta tanda
 
 - **La foto que venía en tu lista no llegó.** Si me la pasas, la agrego.
-- **Tablas y prompts en imagen:** en los artículos de Lorenzo y de Vlad no se pueden descargar desde aquí. Si los tienes en captura, completan §27 a §29.
+- **Tablas y prompts en imagen:** las del prompt de Lorenzo (§27) y las de Vlad (§29) no se pueden descargar desde aquí. Si los tienes en captura, los agrego. La hoja de §28 ya está completa en §35.
 - **Qué cuenta de Meta es de LUVIEN y cuál de Nuvia nica**, para pasar de plan a diagnóstico con datos.
+
+## 35. Lorenzo Pravata: la hoja de una página antes de subir presupuesto (29)
+
+Post del 12 dic 2026: cita el mismo artículo de §28 y trae la hoja completa como imagen (`29-lorenzo-pravata-hoja-escalar/hoja_una_pagina.jpg`). El post abre con la frase de una marca: "Cada vez que subimos el presupuesto, el costo de adquisición sube". Según Lorenzo, en Meta eso casi siempre es falta de creativos.
+
+**Lo que agrega la imagen a §28**
+
+| # | Línea | Qué mide | Dónde la quiere | Alerta |
+|---|---|---|---|---|
+| 1 | Gasto | Gasto mensual en Meta | Tu número | |
+| 2 | ¿El creativo es el cuello de botella? | Con menos de USD 20–30K al mes suele ser la economía unitaria o el producto | Por encima de eso, sí | |
+| 3 | Porcentaje del anuncio top | Cuánto carga un solo anuncio | 5 a 15 % | Más de 15 % |
+| 4 | Conceptos nuevos al mes | Anuncios de verdad distintos; cambiar el gancho no cuenta | 10 mínimo, algunos hacen 16 | Menos de 10 |
+| 5 | Anuncios nuevos al mes | Conceptos × ganchos + extras | 65 mínimo | |
+| 6 | Formatos activos | Cuántas apariencias distintas corre la cuenta | 3 o más por tanda | Ningún formato con más del 40 % |
+| 7 | Ganadores al mes | Anuncios que llegan al top 3 o 4 de gasto | Los que pagan el resto | |
+| 8 | Último ganador | Edad del más nuevo en el top 4 | Menos de un mes | Si es más viejo |
+| 9 | Costo por concepto nuevo | Producción por concepto | Conceptos con IA con tope de USD 100 | |
+
+**Otros datos de la imagen**
+- Volumen de referencia: el piso por cliente es 10 al mes. Las cuentas de los casos de estudio hicieron 20 a 40 al mes, y la app hizo 20 a 40 al mes por persona.
+- El caso de mascotas: el mapa de personas se rehízo por la condición de salud del perro.
+- La regla de presupuesto se lee en Triple Whale o en una hoja, nunca solo en Meta.
+- Fuente que cita: una cuenta de mascotas de Growthhub (datos de Meta, 60 días), su plan de conceptos por cliente y un conteo de 31 días de anuncios nuevos de 20 marcas DTC, noviembre 2026.
+
+**La hoja con datos reales de la cuenta eXtreme Variety** (1147766923328300, COP, solo lectura, últimos 30 días hasta el 12 dic 2026)
+- Las campañas activas son 2 testeos ABO creados el 11 dic 2026, con "NI" en el nombre (Nicaragua):
+  - "Testeo #1 / Blood Sugar NI": 11 anuncios con gasto, todos reels.
+  - "Testeo #1 / Beet Root NI": 4 imágenes y 4 reels "Rosabella".
+- Además gasta poco una campaña vieja "CBO / ADVANTAGE+ | Combo 2x1", de noviembre de 2024, con estado "WITH_ISSUES".
+- Gasto del período: COP 174.427 (testeos COP 136.210 y campaña vieja COP 38.217).
+- Anuncio top: "(REELS) AD 2 - bs2 c2" con COP 27.327, es decir 15,7 % del gasto, 5 compras de píxel y COP 5.465 por compra.
+- Compras de píxel en los testeos: 13. Son compras de Meta, no pedidos entregados.
+
+| Línea | eXtreme Variety | Lectura |
+|---|---|---|
+| 1. Gasto | COP 174.427 en 30 días, casi todo en 1 o 2 días | Muy por debajo del umbral de Lorenzo |
+| 2. ¿Cuello de botella creativo? | No según Lorenzo: por debajo de USD 20–30K al mes, lo que manda es oferta, margen y producto | |
+| 3. Anuncio top | 15,7 % | Justo en el límite, pero con 1 día de datos no dice nada |
+| 4. Conceptos nuevos | No se puede contar desde Meta: los nombres (bs1–bs9, r1–r4, imágenes) no dicen qué es concepto y qué es gancho | Hay que etiquetarlo en el nombre |
+| 6. Formatos | 2 (reel e imagen) | Por debajo de 3 |
+| 7–8. Ganadores | Todavía no hay: los testeos tienen 1 día | |
+
+**[mi lectura] Cómo aplicarlo a Nuvia nica**
+- Con este gasto, lo primero de la hoja que importa es la línea 2: oferta, margen, landing y tasa de entrega. Los 65 anuncios al mes son para cuando un producto ya vende.
+- Lo que sí sirve ya:
+  - Nombrar cada anuncio con concepto y gancho (por ejemplo `BS-C1-G3`), para poder contar las líneas 4 y 7.
+  - Sumar un tercer formato.
+  - No apagar el anuncio que más gasta solo porque su CPA se ve alto.
+  - Aplicar la regla de presupuesto con pedidos entregados de iComfly, no con las compras del píxel.
+- Antes de subir presupuesto en un testeo, que el anuncio tenga al menos 3 días de datos: la regla compara ayer contra los últimos 3 días.
+- La campaña vieja de Combo 2x1 de 2024 está "WITH_ISSUES" y sigue gastando. No la toqué; revísala.
