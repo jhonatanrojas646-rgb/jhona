@@ -1,0 +1,101 @@
+AUTOR: Ryoru 𒌐 (@Ryorugg) likes 649 guardados 850
+
+🚨 ANTHROPIC TE ENSEÑA A CREAR TU PROPIO EQUIPO DE AGENTES DE IA.
+
+Y la mayoría de la gente sigue utilizando Claude como un simple chatbot.
+
+He condensado la documentación de Anthropic en 8 guías visuales que explican:
+
+→ Cómo construir tus propios agentes.
+→ Cómo hacer que trabajen entre ellos.
+→ Qué modelo utilizar para cada tarea.
+→ Cómo reducir el consumo de tokens.
+→ Qué prompts utilizar para empezar.
+
+La página 7 por sí sola puede ahorrarte bastante dinero si utilizas Claude Code a diario.
+
+Lo mejor es que no necesitas aprenderte nada de memoria.
+
+Guarda estas 8 imágenes, súbelas a Claude y pídele que te ayude a construir tu primer equipo de agentes.
+
+Aquí tienes todo lo que necesitas para empezar:
+
+CITA de @Nozelcode: 🚨 ESTO ES UNA LOCURA
+
+ EL CEO DE ANTHROPIC ACABA DE DAR EL CONSEJO QUE TODO ESTUDIANTE DEBERÍA ESCUCHAR.
+
+Le preguntaron a Dario Amodei qué debería hacer hoy un joven que acaba de terminar el bachillerato.
+
+Su respuesta no fue estudiar una carrera concreta:
+
+“La IA ya hace el trabajo de un abogado junior. El de un analista financiero junior. El de un consultor junior. No podemos negar que también eliminará puestos de trabajo, y quizá muchos”.
+
+¿Su consejo? Aprender a utilizar la inteligencia artificial.
+
+Y no, aprender a utilizar la IA no es saber hacerle cuatro preguntas a ChatGPT.
+
+Es saber automatizar tareas, crear agentes, desarrollar aplicaciones y resolver problemas reales.
+
+Lo mejor de todo es que las propias empresas que están construyendo esta tecnología han publicado material gratuito para aprender a utilizarla.
+
+He recopilado 14 de los mejores recursos y los he ordenado por nivel:
+
+**NIVEL 1 — Aprende a comunicarte con la IA**
+
+1. Anthropic — Tutorial interactivo de ingeniería de prompts.
+https://github.com/anthropics/prompt-eng-interactive-tutorial
+
+2. Anthropic — Cursos para aprender a trabajar con Claude.
+https://github.com/anthropics/courses
+
+3. Anthropic Cookbook — Ejemplos prácticos y código reutilizable.
+https://github.com/anthropics/anthropic-cookbook
+
+4. OpenAI Cookbook — Aprende a integrar modelos de IA en proyectos reales.
+https://github.com/openai/openai-cookbook
+
+5. Prompt Engineering Guide — Una guía completa de ingeniería de prompts.
+https://github.com/dair-ai/Prompt-Engineering-Guide
+
+**NIVEL 2 — Aprende a construir con IA**
+
+6. Microsoft — Curso de inteligencia artificial generativa con 21 lecciones.
+https://github.com/microsoft/generative-ai-for-beginners
+
+7. Google — Ejercicios prácticos de IA generativa.
+https://github.com/GoogleCloudPlatform/generative-ai
+
+8. Claude Academy — Formación oficial de Anthropic sobre Claude, Claude Code, API y MCP.
+https://academy.claude.com/
+
+**NIVEL 3 — Crea tus propios agentes de IA**
+
+9. Microsoft — Curso de agentes de inteligencia artificial.
+https://github.com/microsoft/ai-agents-for-beginners
+
+10. Hugging Face — Curso completo de creación de agentes.
+https://github.com/huggingface/agents-course
+
+11. CrewAI — Crea equipos de agentes que trabajen de forma coordinada.
+https://github.com/crewAIInc/crewAI
+
+12. Microsoft AutoGen — Aprende a conectar múltiples agentes.
+https://github.com/microsoft/autogen
+
+13. Awesome LLM Apps — Una colección enorme de proyectos prácticos con IA.
+https://github.com/Shubhamsaboo/awesome-llm-apps
+
+**NIVEL 4 — Entiende cómo funciona realmente la IA**
+
+14. Andrej Karpathy, exdirector de IA de Tesla — Aprende a construir redes neuronales desde cero.
+https://github.com/karpathy/nn-zero-to-hero
+
+Todos estos recursos son de acceso gratuito.
+
+Si yo tuviera 18 años ahora mismo, dedicaría unas horas cada fin de semana a estudiar estos repositorios, ejecutar el código, modificarlo y construir mis propios proyectos.
+
+No me limitaría a ver tutoriales.
+
+Nadie sabe exactamente cómo será el mercado laboral dentro de cinco años, pero aprender a utilizar la tecnología que lo está transformando me parece una de las mejores inversiones que puedes hacer ahora mismo.
+
+🔖 Guarda este post. Tienes material para aprender durante meses.

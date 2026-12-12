@@ -794,3 +794,25 @@ Post del 12 dic 2026: cita el mismo artículo de §28 y trae la hoja completa co
   - Aplicar la regla de presupuesto con pedidos entregados de iComfly, no con las compras del píxel.
 - Antes de subir presupuesto en un testeo, que el anuncio tenga al menos 3 días de datos: la regla compara ayer contra los últimos 3 días.
 - La campaña vieja de Combo 2x1 de 2024 está "WITH_ISSUES" y sigue gastando. No la toqué; revísala.
+
+## 36. Ryoru: 8 patrones de agentes con Claude (30)
+
+Post de @Ryorugg (649 me gusta y 850 guardados al bajarlo). Son 8 láminas en español que, según el pie de cada una, están "basadas en la documentación de Anthropic". Es un resumen de un tercero, no un documento oficial. El post cita otro de @Nozelcode con 14 recursos gratis para aprender IA; la lista quedó en el .txt de la carpeta, pero no abrí esos enlaces.
+
+| # | Patrón | Qué es | Modelo que sugiere | Regla de oro |
+|---|---|---|---|---|
+| 1 | Agente único | Un modelo, pocas herramientas y un prompt completo. Empezar aquí y sumar agentes solo cuando un prompt ya no alcance | Sonnet; Opus solo para planear cuando el plan no cabe en un prompt | El resultado de la herramienta vuelve como resultado de herramienta, no como mensaje del usuario. Bucle con límite de pasos |
+| 2 | Encadenar prompts | Pasos fijos en orden, la salida de uno es la entrada del otro, con un control en el medio | Sonnet | Si el orden es fijo, va en el código; no hacer que el modelo lo decida cada vez |
+| 3 | Enrutamiento | Un clasificador barato lee la entrada y la manda al prompt o modelo correcto | Haiku clasifica, Sonnet atiende | Guardar la clase de cada caso para ajustar el reparto |
+| 4 | Paralelizar | Partes independientes a la vez, y luego se unen o se vota | Sonnet | Si las partes no dependen entre sí, nunca en serie; limitar cuántas para no gastar de más |
+| 5 | Orquestador | Opus divide en 3–5 enfoques, un trabajador por enfoque en su propia ventana, y una síntesis | Opus orquesta, Sonnet trabaja | Los trabajadores devuelven resúmenes, no todo el contexto |
+| 6 | Evaluador-optimizador | Uno escribe, otro puntúa con criterios claros, se corrige y se repite | Sonnet escribe, Opus evalúa | Condición de parada y límite de rondas; puntuar con criterios, nunca a ojo. Ejemplo: puntuar de 1 a 5, corregir si es menos de 5, máximo 3 rondas |
+| 7 | El harness | Lo que rodea al modelo: herramientas mínimas, contexto corto que se carga cuando hace falta, hooks y sandbox | Los tres | Antes de usar una herramienta, bloquear secretos; después de cada edición, revisar. Leer nunca pide permiso. (Es la página que, según el post, "ahorra dinero") |
+| 8 | Evals | Un set fijo de tareas reales: se corre antes y después de cada cambio y solo se queda lo que sube la nota | Opus | Guardar cada corrida para poder reproducir un fallo; nunca fiarse de una sola corrida |
+
+**[mi lectura] Dónde ya está cada patrón en lo tuyo y qué le falta**
+- **Bot de WhatsApp de iComfly (patrón 3):** los mensajes de Nuvia y LUVIEN mezclan intenciones: comprar, confirmar, novedad de entrega, queja. Enrutarlos por tipo, cada uno con su respuesta, es lo que propone la lámina 3. No sé cómo está armado hoy el asistente por dentro, así que antes de proponer un cambio hay que mirarlo (solo lectura) con tu permiso.
+- **Copys y guiones con tus skills (patrón 6):** escribir con la skill y luego puntuar con una lista fija; por ejemplo, la revisión de la primera línea de copys-meta y las 20 leyes de §32. Corregir hasta aprobar, máximo 3 rondas.
+- **El radar semanal (patrones 4 y 5):** ya trabaja así, con búsquedas en paralelo de TikTok y Meta que se unen en un informe.
+- **Evals para el bot (patrón 8):** las pruebas A/B de autorespuesta de iComfly son la versión práctica. Un set fijo de 20 conversaciones reales de Nicaragua, sin datos personales, para probar cada cambio del asistente antes de activarlo.
+- **Nuvia nica en particular:** el enrutamiento por tipo de mensaje y un set de pruebas con conversaciones de Nicaragua (sus palabras, sus ciudades, su moneda) evitan que el bot responda con el tono o los datos de Colombia.
