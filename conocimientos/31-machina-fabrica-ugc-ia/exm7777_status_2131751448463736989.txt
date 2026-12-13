@@ -1,0 +1,28 @@
+AUTOR: Machina (@EXM7777) likes 358 guardados 662
+
+how to build an end-to-end AI UGC factory that prints hyper-realistic ads (step by step):
+
+everyone is busy making AI memes and movie clips while AI UGC ads already make e-com brands MILLIONS each month
+
+one-shot prompts always fail with plastic faces and drifting voices - here is the full 4-phase system i use instead:
+
+phase 1 - scrape winning ads and tear them down first:
+- plug ugcformats․com into Gemini or Claude Code (it's free and built for AI agents to search thousands of winning hooks, formats, captions, and guides on ideal ad length)
+- wire Apify MCP to scrape TikTok, Instagram, and Pinterest for narrow niche keywords, comments, and video links
+- feed winning ads into Gemini 4 Neon (vision) so it extracts the script, hook, payoff-first structure, and visual contrast
+
+phase 2 - create hyper-realistic humans with zero stolen faces:
+- save 2 or 3 creator photos from Pinterest, TikTok, or Instagram that fit your brand and room vibe
+- have Gemini convert the pose, lighting, skin texture, hair, colors, and background into pure text
+- generate brand-new people from text alone on VidLab Image 1.5 (zero copied faces), then repeat for your product shots and room backgrounds
+
+phase 3 - lock the face, room, and voice across every cut:
+- use your character, product, and room images to nail ONE clean opening clip first
+- lock clip 1 as your anchor and pass that video, the character shot, and audio into every follow-up clip on Seedance 2.5
+- if the voice ever slips, mute it and drop in ElevenLabs or Minimax plus a light Suno track underneath
+
+phase 4 - let Claude match viral competitor pacing:
+- keep organic UGC simple (clean subtitles, tight jump cuts, light emojis)
+- feed Claude winning competitor ads from your swipe bank so it scans them frame by frame to match their exact subtitle fonts, icons, and cut rhythm, and slices out dead silence whenever the AI speaker drags
+
+scrape first, build second - your swipe bank feeds every single step: character, script, clips, audio, and edit pacing

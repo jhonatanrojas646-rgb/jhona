@@ -956,3 +956,117 @@ Consulta de solo lectura del 12 dic 2026. **Ojo: el iComfly conectado aquí es L
 | Tokens de entrada por llamada | ~24.500 | Baja sin que suban las cancelaciones |
 | Nota del set de 20 conversaciones | No existe todavía | Sube en cada cambio que se deja |
 | Lo mismo para Nuvia nica | No lo veo | Hay que conectar su iComfly |
+
+## 37. Machina (@EXM7777): la "fábrica de UGC con IA" en 4 fases · análisis profundo (31)
+
+**Conclusión:** la fábrica resuelve la falta de creativos, y Nuvia nica no tiene ese problema hoy.
+- Sus anuncios ya atraen: CTR de 5,8 a 19 % por anuncio.
+- Lo que pierde plata está después del clic: 16 pedidos reales en 3 días, solo 7 confirmados (44 %), y 6 de los 9 no confirmados son clientes que no se pudieron contactar.
+- De la fábrica sirve ya la fase 1 (biblioteca y desarme de ganadores) y la fase 4 (ritmo de edición). Las personas creadas con IA quedan para después, y nunca como testimonios de salud.
+
+**Fuente:** post de @EXM7777 (358 me gusta y 662 guardados al bajarlo), con 4 láminas, una por fase: `31-machina-fabrica-ugc-ia/lamina_1..4.jpg`. No trae enlaces ni hilo.
+
+### 37.1 Qué propone, fase por fase
+
+| Fase | Qué se hace | Herramientas que nombra |
+|---|---|---|
+| 1. Bajar ganadores y desarmarlos | Buscar ganchos, formatos, captions y duración ideal. Raspar TikTok, Instagram y Pinterest por palabras de nicho, comentarios y videos. Con un modelo de visión, sacar de cada ganador: gancho (0–3 s), estructura "el resultado primero", contraste visual y guion textual. Todo se guarda en una biblioteca (`hooks.md`, `formats.json`, `scripts.md`, `competitor-ads/`) | ugcformats.com ("gratis, hecho para agentes"), Apify MCP, "Gemini 4 Neon" |
+| 2. Personas hiperrealistas sin rostros robados | 2 o 3 fotos de creadores reales que calcen con la marca. La IA describe en texto 6 rasgos (pose, luz, piel, pelo, colores, cuarto), sin copiar pixeles de la cara. Con ese texto se genera una persona nueva, y se repite para la foto del producto y el cuarto: 3 imágenes fijas | Gemini, "VidLab Image 1.5" |
+| 3. Fijar cara, cuarto y voz en todos los cortes | Pulir el clip 1 hasta que quede perfecto y usarlo como ancla. Cada clip siguiente recibe el video ancla, el personaje y el audio. Si la voz se desvía, se silencia y se pone una voz generada más una música suave | El texto dice Seedance 2.5 y ElevenLabs o Minimax; las láminas dicen "VidLab o Vidra 3.0 · hasta 30 s · 4K", "MiniMax Speech 02" y Suno |
+| 4. Que Claude copie el ritmo de los ganadores | Claude mira cuadro por cuadro los anuncios de la biblioteca y copia la fuente de subtítulos, los íconos, los emojis livianos y el ritmo de cortes. También corta los silencios donde la voz de IA se arrastra | Claude |
+
+Regla del post: **"primero raspar, después construir"**. La biblioteca alimenta personaje, guion, clips, audio y ritmo.
+
+### 37.2 Por qué funciona: el mecanismo
+
+1. **Empezar por lo que ya ganó baja el azar.** Cerca del 5 % de lo que se lanza llega a ganador (§29, datos de Motion). Copiar la estructura de algo que ya superó ese filtro parte de una tasa de acierto más alta que inventar desde cero.
+2. **"El resultado primero" retiene.** El que mira decide en 1 a 3 segundos si se queda (§12 y §15). Mostrar el resultado arriba le da una razón para quedarse a ver el "cómo".
+3. **Del texto sale una persona nueva.** Si se describe solo el estilo y se genera a alguien nuevo, se evita copiar la cara de una persona real, que es un riesgo legal y sale con aspecto de plástico.
+4. **El clip ancla resuelve la falla principal del video con IA.** Cada generación sale de cero, así que la cara, el cuarto y el producto cambian un poco de un clip a otro. Ese cambio es lo que delata que el video es falso. Si cada clip parte de las mismas imágenes y el mismo audio, no se mueve nada. Es el mismo punto 6 del checklist de realismo de §19: el producto idéntico en todos los clips.
+5. **El ritmo es retención.** La voz de IA mete pausas que una persona no hace. Cortar los silencios y copiar el ritmo de un ganador evita la curva de "pérdida lenta" que muestra la lámina 4.
+
+### 37.3 Contraste con otras fuentes y dónde no aplica
+
+- **La evidencia es floja.**
+  - El post no muestra un solo resultado: ni CPA, ni ventas, ni pruebas comparadas.
+  - El texto y las láminas no coinciden en las herramientas (Seedance 2.5 contra VidLab o Vidra 3.0; ElevenLabs contra MiniMax).
+  - "Gemini 4 Neon", "VidLab" y ugcformats.com no los pude verificar.
+  - Léelo como un flujo de trabajo, no como prueba de que vende.
+- **Contra CEO_Vlad (§29):** Vlad también genera video con IA que pase por video de celular, pero exige declararlo. Meta pone la etiqueta "información de IA". Machina vende "un anuncio que nadie puede detectar como IA". Esos dos objetivos chocan.
+- **Lo más grave para tus productos:** "Blood Sugar" (azúcar en la sangre) y "Beet Root" (remolacha) son productos de salud.
+  - Una persona inventada con IA que cuenta "a mí me bajó el azúcar" es un testimonio falso.
+  - Es engañoso para el comprador y entra en las políticas de salud y de atributos personales de Meta.
+  - Tu skill copys-tiktok-dropshipping ya lo prohíbe: "No inventes hechos del video ni testimonios".
+  - Con IA, úsala solo para manos con el producto, el producto, el cuarto o un presentador declarado que explica el ingrediente, nunca alguien que dice que se curó.
+- **Contra Lorenzo (§28 y §35):** con menos de unos USD 20.000 al mes, el freno casi nunca son los creativos. Nuvia gasta unos COP 100.000 a 140.000 al día.
+- **Contra Bogdan (§4):** si se nota que es un anuncio, se pierde. La fábrica ataca ese problema bien: subtítulos nativos, poca edición y cortes al ritmo del ganador.
+
+### 37.4 Datos reales de Nuvia nica
+
+**Meta, eXtreme Variety (1147766923328300).** Solo lectura, del 11 al 13 dic 2026; el 13 es un día incompleto.
+
+| Día | Gasto COP | Visitas a la página | Inicio de pago | Compras del píxel |
+|---|---|---|---|---|
+| 11 dic | 136.478 | 281 | 34 | 13 |
+| 12 dic | 104.461 | 288 | 28 | 2 |
+| 13 dic (parcial) | 62.203 | 159 | 24 | 6 |
+| **Total** | **303.142** | **728** | **86** | **21** |
+
+- **Gasto:** la otra sesión pasó COP 301.789; yo leo COP 303.142 un rato después. La diferencia es gasto del día en curso.
+- **Entrega del presupuesto:** el 12 dic se gastaron COP 104.461 de COP 140.000 de presupuesto (75 %).
+- **Visitas a inicio de pago:** 86 de 728 (11,8 %). Sigue siendo la fuga de la página que vimos en §35.
+
+**Pedidos.** Estos datos los pasó la otra sesión; no los veo porque el iComfly de Nuvia no está conectado aquí.
+- 16 pedidos reales y 7 confirmados (44 %). 6 de los 9 no confirmados no se pudieron contactar.
+- **El píxel cuenta 21 compras contra 16 pedidos reales:** reporta 5 de más (31 % por encima). No se puede leer el CPA desde Meta.
+- **Costo de publicidad:** COP 18.946 por pedido real y **COP 43.306 por pedido confirmado**.
+
+**Economía del pack** (precio y costo según la otra sesión)
+- Pack de 3 a C$2.500. Costo de 3 frascos a C$277: C$831. Queda **C$1.669** antes de flete, comisión de recaudo, devoluciones y publicidad.
+- Para comparar con los COP 43.306 por confirmado hace falta la tasa COP/C$ y el flete en Nicaragua. No los tengo y no los supuse.
+- **Fórmula:** se gana si C$1.669 − flete − (costo de devolución × tasa de devolución) es mayor que los COP 43.306, pasados a córdobas. Además, ese costo por confirmado sube si los confirmados no se entregan.
+
+**Qué anuncios ganan** (11 al 13 dic, ordenados por gasto)
+
+| Anuncio | Gasto COP | CTR | Visitas | Inicio de pago | Compras píxel | Retención (25 % ÷ reproducciones) | Tiempo promedio visto |
+|---|---|---|---|---|---|---|---|
+| (REELS) AD 2 - bs2 c2 | 62.117 | 7,65 % | 129 | 14 | 6 | 21 % | 18 s |
+| (REELS) AD 5 - bs5 | 47.591 | 6,26 % | 85 | 20 | 4 | 29 % | 12 s |
+| **(REELS) AD 7 - bs7** | 42.539 | **11,21 %** | **155** | **25** | **7** | 19 % | 26 s |
+| (REELS) AD 2 - r2 | 37.066 | 5,80 % | 71 | 4 | 1 | 7 % | 19 s |
+| (REELS) AD 3 - r3 | 27.447 | **19,36 %** | 151 | 14 | 1 | 12 % | 127 s (dato raro: revisar la duración del video) |
+| (IMG) AD 1 - Pedi 2 lleva 3 | 24.710 | 2,82 % | 16 | 0 | 0 | imagen | |
+| (IMG) AD 4 - Remolachas | 15.170 | 12,24 % | 50 | 2 | 2 | imagen | |
+| (IMG) AD 2 - Recupera tu vitalidad | 14.922 | 2,92 % | 11 | 1 | 0 | imagen | |
+
+Cómo se lee:
+- **bs7** es el mejor de todo el embudo: más visitas, más inicios de pago y más compras con menos gasto que bs2 c2.
+- **bs2 c2** carga el 20,5 % del gasto (por encima del 15 % de Lorenzo).
+- **r3** atrae muchísimo (19,36 % de CTR) pero convierte poco: 151 visitas, 1 compra. Su gancho promete algo que la página no cumple.
+- **"Pedi 2 lleva 3"** gastó COP 24.710 sin un solo inicio de pago. Es más que el costo actual por pedido real (COP 18.946).
+
+### 37.5 Qué hacer en Nuvia nica, en orden (propuesta; no cambié nada)
+
+1. **Contacto primero: es la fuga más cara.** Con 6 de 9 sin contactar, cada pedido perdido cuesta publicidad (COP 18.946 por pedido real) sin dejar nada.
+   - Revisar cómo se pide el teléfono en el formulario: que obligue al formato de Nicaragua (+505 y 8 dígitos) y pregunte si es WhatsApp.
+   - Primer contacto en los primeros minutos después del pedido.
+   - Al menos 3 intentos a horas distintas, por WhatsApp y llamada.
+   - No sé cómo se hace hoy, así que esto hay que contrastarlo con tu proceso actual.
+2. **Separar los no contactados por causa:** número malo, no contesta, o contesta y no quiere. Cada causa se arregla distinto: formulario, horario o mensaje.
+3. **Fase 1 con lo tuyo:** desarmar bs7 y bs2 c2 con la plantilla de la lámina 1 (gancho de 0 a 3 s, resultado primero, contraste y guion) y guardarlos en una biblioteca del producto. Sumar 10 anuncios de Nicaragua o Centroamérica con 30 días o más activos, sacados de Dropkiller.
+4. **Arreglar el gancho de r3:** CTR de 19 % con 1 compra. Hay que alinear lo que promete con lo que muestra la página. Es más barato que hacer videos nuevos.
+5. **Fase 4 en los videos que ya tienes:** cortar silencios y ajustar el ritmo de bs5 (CTR 6,26 %), que ya retiene mejor que los demás (29 %). No hace falta IA para esto.
+6. **Fases 2 y 3 como "formato nuevo", con la regla de riesgo de §27:** el mismo ángulo que bs7 y solo el formato cambia. Con IA, solo el producto, las manos, el cuarto o un presentador declarado, con la etiqueta de IA de Meta. Nada de testimonios de resultados de salud.
+7. **Revisar las 2 imágenes que no arrancan** ("Pedi 2 lleva 3" y "Recupera tu vitalidad") con la regla de pausa de 3 veces el CPA objetivo, una vez que tengas el CPA objetivo del paso 1 de §35.
+
+### 37.6 Qué medir para saber si funcionó
+
+| Métrica | Hoy (11–13 dic) | Señal buena |
+|---|---|---|
+| Pedidos confirmados ÷ pedidos reales | 44 % (7 de 16) | Sube después del paso 1 |
+| No contactados ÷ no confirmados | 67 % (6 de 9) | Baja |
+| Costo de publicidad por pedido confirmado | COP 43.306 | Baja |
+| Compras del píxel ÷ pedidos reales | 1,31 (21 ÷ 16) | Cerca de 1 |
+| Visitas → inicio de pago | 11,8 % (86 de 728) | Sube |
+| Por anuncio nuevo con IA contra humano: CTR, retención al 25 % y costo por pedido confirmado | No existe aún | Igual o mejor que bs7 para quedárselo |
+| Tasa de entrega en Nicaragua | No la veo | Hay que conectar el iComfly de Nuvia |
